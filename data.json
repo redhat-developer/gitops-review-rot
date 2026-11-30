@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:06:35.37693987Z",
+  "generated_at": "2026-11-30T14:06:47.510596054Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1752,7 +1752,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-11-19T09:51:17Z",
-      "updated_at": "2026-11-30T11:16:40Z",
+      "updated_at": "2026-11-30T13:43:28Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1762,7 +1762,7 @@
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 3,
+      "unresolved_conversations": 2,
       "labels": [
         "kind/cleanup"
       ]
@@ -1868,31 +1868,6 @@
       ]
     },
     {
-      "title": "chore(deps): bump image-updater from 1.5.0 to 1.5.1",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1590",
-      "number": 1590,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "chengfang",
-        "avatar_url": "https://avatars.githubusercontent.com/u/2079251?u=12d9b80c1b4326526af95ed23bac78e073f4bf4a\u0026v=4"
-      },
-      "created_at": "2026-11-25T02:09:45Z",
-      "updated_at": "2026-11-27T20:05:00Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 4,
-        "approved_count": 3,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/enhancement"
-      ]
-    },
-    {
       "title": "fix(argocd): stop no-op updates on every reconcile",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1591",
       "number": 1591,
@@ -1954,7 +1929,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-25T11:06:18Z",
-      "updated_at": "2026-11-25T11:06:34Z",
+      "updated_at": "2026-11-30T13:44:16Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -2008,19 +1983,19 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-25T11:06:29Z",
-      "updated_at": "2026-11-25T11:06:48Z",
+      "updated_at": "2026-11-30T13:59:20Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
-        "needs-ok-to-test",
+        "ok-to-test",
         "dependencies",
         "go"
       ]
@@ -2035,13 +2010,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-25T11:06:34Z",
-      "updated_at": "2026-11-26T17:23:17Z",
+      "updated_at": "2026-11-30T14:01:23Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
         "has_new_commits": false
       },
@@ -2062,7 +2037,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-11-25T11:06:37Z",
-      "updated_at": "2026-11-26T11:26:58Z",
+      "updated_at": "2026-11-30T13:44:17Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -2070,7 +2045,7 @@
       "reviews": {
         "count": 1,
         "approved_count": 0,
-        "has_new_commits": false
+        "has_new_commits": true
       },
       "unresolved_conversations": 0,
       "labels": [
@@ -2089,10 +2064,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/2079251?u=12d9b80c1b4326526af95ed23bac78e073f4bf4a\u0026v=4"
       },
       "created_at": "2026-11-25T16:53:53Z",
-      "updated_at": "2026-11-26T16:59:07Z",
+      "updated_at": "2026-11-30T13:51:11Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
@@ -2102,31 +2077,6 @@
       "unresolved_conversations": 0,
       "labels": [
         "kind/enhancement"
-      ]
-    },
-    {
-      "title": "chore(deps): bump image-updater from 1.2.3 to 1.2.4 and argocd from 3.4.13 to 3.4.14",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1605",
-      "number": 1605,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "chengfang",
-        "avatar_url": "https://avatars.githubusercontent.com/u/2079251?u=12d9b80c1b4326526af95ed23bac78e073f4bf4a\u0026v=4"
-      },
-      "created_at": "2026-11-25T17:05:39Z",
-      "updated_at": "2026-11-26T13:58:28Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/cleanup"
       ]
     },
     {
@@ -2152,32 +2102,6 @@
       "unresolved_conversations": 1,
       "labels": [
         "kind/enhancement"
-      ]
-    },
-    {
-      "title": "v1.23- Fix test failures in BeforeSuite",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1608",
-      "number": 1608,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "varshab1210",
-        "avatar_url": "https://avatars.githubusercontent.com/u/60093147?u=6957230fa810734013212d32ccdc6fd13c659775\u0026v=4"
-      },
-      "created_at": "2026-11-26T10:52:30Z",
-      "updated_at": "2026-11-30T12:54:57Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 1,
-      "labels": [
-        "lgtm",
-        "kind/failing-test"
       ]
     },
     {
@@ -3264,6 +3188,29 @@
       "size": null,
       "reviews": {
         "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix: deliver a refresh to an application without annotations in autonomous mode",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1280",
+      "number": 1280,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "alex00010",
+        "avatar_url": "https://avatars.githubusercontent.com/u/58906848?u=19a7582d3c5cf3c15f3af3c9356069c7d5117430\u0026v=4"
+      },
+      "created_at": "2026-11-30T13:30:27Z",
+      "updated_at": "2026-11-30T13:34:40Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
         "approved_count": 0,
         "has_new_commits": false
       },
@@ -5730,7 +5677,7 @@
       "updated_at": "2026-11-30T10:58:35Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -5841,7 +5788,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-01T13:04:28Z",
+    "since": "2026-09-01T14:04:37Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -7131,7 +7078,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 125,
+        "reviews": 124,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -8124,14 +8071,6 @@
             "number": 1253,
             "author": "olivergondza",
             "engaged_at": "2026-09-02T01:33:43Z"
-          },
-          {
-            "title": "Update OWNERS - add chengfang as an approver",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1266",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1266,
-            "author": "wtam2018",
-            "engaged_at": "2026-09-01T13:41:24Z"
           }
         ]
       },
@@ -9047,15 +8986,31 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 110,
+        "reviews": 111,
         "prs": [
+          {
+            "title": "chore(deps): bump sigs.k8s.io/controller-runtime in /",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1600",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1600,
+            "author": "dependabot",
+            "engaged_at": "2026-11-30T14:01:23Z"
+          },
+          {
+            "title": "chore(deps): bump github.com/operator-framework/api in /",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1599",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1599,
+            "author": "dependabot",
+            "engaged_at": "2026-11-30T13:59:16Z"
+          },
           {
             "title": "v1.23- Fix test failures in BeforeSuite",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1608",
             "repo": "redhat-developer/gitops-operator",
             "number": 1608,
             "author": "varshab1210",
-            "engaged_at": "2026-11-26T13:42:35Z"
+            "engaged_at": "2026-11-30T13:16:59Z"
           },
           {
             "title": "docs: proposal for multiple drySources in source hydrator (#26804)",
@@ -9920,14 +9875,6 @@
             "number": 27638,
             "author": "dnl50",
             "engaged_at": "2026-09-03T07:53:28Z"
-          },
-          {
-            "title": "Update OWNERS - add chengfang as an approver",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1266",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1266,
-            "author": "wtam2018",
-            "engaged_at": "2026-09-01T13:47:02Z"
           }
         ]
       },
