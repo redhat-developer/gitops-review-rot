@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:06:28.241965406Z",
+  "generated_at": "2026-11-30T18:07:48.967348354Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -959,17 +959,40 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-11-24T20:21:03Z",
-      "updated_at": "2026-11-27T17:54:57Z",
+      "updated_at": "2026-11-30T17:48:32Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
-        "approved_count": 1,
-        "has_new_commits": false
+        "approved_count": 0,
+        "has_new_commits": true
       },
       "unresolved_conversations": 3,
+      "labels": []
+    },
+    {
+      "title": "feat: ArgoCD instances list and detail pages",
+      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/364",
+      "number": 364,
+      "repo": "redhat-developer/gitops-console-plugin",
+      "author": {
+        "login": "dkarpele",
+        "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
+      },
+      "created_at": "2026-11-30T17:18:53Z",
+      "updated_at": "2026-11-30T17:26:44Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -2166,10 +2189,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/81048645?v=4"
       },
       "created_at": "2026-11-30T16:18:22Z",
-      "updated_at": "2026-11-30T16:19:56Z",
+      "updated_at": "2026-11-30T17:08:59Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 0,
@@ -2651,7 +2674,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
       },
       "created_at": "2026-10-02T21:54:47Z",
-      "updated_at": "2026-11-30T03:20:32Z",
+      "updated_at": "2026-11-30T17:29:16Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -3241,6 +3264,110 @@
       },
       "unresolved_conversations": 0,
       "labels": []
+    },
+    {
+      "title": "build(deps): Bump github.com/redis/go-redis/v9 from 9.24.0 to 9.24.1",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1281",
+      "number": 1281,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-11-30T17:13:04Z",
+      "updated_at": "2026-11-30T17:13:16Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "go"
+      ]
+    },
+    {
+      "title": "build(deps): Bump github.com/spiffe/go-spiffe/v2 from 2.9.0 to 2.10.0",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1282",
+      "number": 1282,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-11-30T17:13:16Z",
+      "updated_at": "2026-11-30T17:13:25Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "go"
+      ]
+    },
+    {
+      "title": "build(deps): Bump github.com/alicebob/miniredis/v2 from 2.40.0 to 2.41.0",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1283",
+      "number": 1283,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-11-30T17:13:21Z",
+      "updated_at": "2026-11-30T17:13:30Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "go"
+      ]
+    },
+    {
+      "title": "build(deps): Bump github.com/wI2L/jsondiff from 0.7.1 to 0.7.2",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1284",
+      "number": 1284,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-11-30T17:13:26Z",
+      "updated_at": "2026-11-30T17:13:35Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "go"
+      ]
     },
     {
       "title": "Add OAuth support. It is need for access to Azure CR",
@@ -5786,11 +5913,34 @@
         "dependencies",
         "go"
       ]
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-01T17:04:20Z",
+    "since": "2026-09-01T18:05:37Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -11134,7 +11284,7 @@
             "repo": "redhat-developer/gitops-console-plugin",
             "number": 349,
             "author": "dkarpele",
-            "engaged_at": "2026-11-27T17:54:57Z"
+            "engaged_at": "2026-11-27T15:59:49Z"
           },
           {
             "title": "chore(deps): bump image-updater from 1.5.0 to 1.5.1",
