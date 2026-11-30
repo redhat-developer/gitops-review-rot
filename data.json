@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:05:53.37790768Z",
+  "generated_at": "2026-11-30T20:07:04.802211096Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -982,7 +982,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-11-30T17:18:53Z",
-      "updated_at": "2026-11-30T17:26:44Z",
+      "updated_at": "2026-11-30T19:53:04Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -990,7 +990,7 @@
       "reviews": {
         "count": 1,
         "approved_count": 0,
-        "has_new_commits": false
+        "has_new_commits": true
       },
       "unresolved_conversations": 0,
       "labels": []
@@ -2112,17 +2112,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/46766610?u=1b4a6ea1d1fb1cfded2ea3afc4ba955c1f868e0f\u0026v=4"
       },
       "created_at": "2026-11-25T19:37:35Z",
-      "updated_at": "2026-11-30T15:46:29Z",
+      "updated_at": "2026-11-30T19:41:41Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
         "has_new_commits": false
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 3,
       "labels": [
         "kind/enhancement"
       ]
@@ -4945,7 +4945,7 @@
       "updated_at": "2026-07-27T10:47:01Z",
       "is_draft": true,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -5940,7 +5940,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-01T19:03:50Z",
+    "since": "2026-09-01T20:05:00Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -12064,7 +12064,7 @@
       },
       {
         "login": "keithchong",
-        "reviews": 45,
+        "reviews": 46,
         "prs": [
           {
             "title": "feat(ui): add source integrity to project settings",
@@ -12072,7 +12072,15 @@
             "repo": "argoproj/argo-cd",
             "number": 29411,
             "author": "kuci-JK",
-            "engaged_at": "2026-11-26T16:05:41Z"
+            "engaged_at": "2026-11-30T19:55:53Z"
+          },
+          {
+            "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1607",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1607,
+            "author": "ranakan19",
+            "engaged_at": "2026-11-30T19:41:41Z"
           },
           {
             "title": "fix(ui): select apps by identity in Sync/Refresh Apps panels (#20695,#22178) (#30557)",
