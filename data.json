@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:07:23.241619231Z",
+  "generated_at": "2026-11-30T11:05:55.870145629Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1918,33 +1918,6 @@
       ]
     },
     {
-      "title": "chore(deps): bump actions/setup-go from 7.0.0 to 7.1.0",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1593",
-      "number": 1593,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-11-25T11:05:54Z",
-      "updated_at": "2026-11-26T11:35:11Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": true
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "ok-to-test",
-        "dependencies",
-        "github_actions"
-      ]
-    },
-    {
       "title": "chore(deps): bump github.com/argoproj-labs/gitops-promoter from 0.35.1 to 0.50.0",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1595",
       "number": 1595,
@@ -2205,33 +2178,6 @@
       "labels": [
         "lgtm",
         "kind/failing-test"
-      ]
-    },
-    {
-      "title": "chore(deps): bump codecov/codecov-action from 5 to 7",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1612",
-      "number": 1612,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-11-26T19:14:53Z",
-      "updated_at": "2026-11-27T13:57:19Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "ok-to-test",
-        "dependencies",
-        "github_actions"
       ]
     },
     {
@@ -3199,7 +3145,7 @@
       "updated_at": "2026-11-26T12:27:16Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
@@ -3403,29 +3349,6 @@
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "chore: upgrade golangci-lint version in the Makefile",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1278",
-      "number": 1278,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "chetan-rns",
-        "avatar_url": "https://avatars.githubusercontent.com/u/21128732?u=4c36eed8613d77ab5740609fa73286ab4945e169\u0026v=4"
-      },
-      "created_at": "2026-11-30T09:08:28Z",
-      "updated_at": "2026-11-30T09:26:11Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "PENDING",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 1,
       "labels": []
     },
     {
@@ -5885,10 +5808,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/34443651?u=73a97604db6687fcb859258572a183ba9fcc8bb2\u0026v=4"
       },
       "created_at": "2026-11-27T19:33:53Z",
-      "updated_at": "2026-11-27T19:50:18Z",
+      "updated_at": "2026-11-30T10:58:35Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
@@ -5931,17 +5854,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7594762?u=cc2e94a7b0179ab5da214f8065544c403343bb61\u0026v=4"
       },
       "created_at": "2026-11-25T08:19:20Z",
-      "updated_at": "2026-11-26T14:51:34Z",
+      "updated_at": "2026-11-30T10:58:44Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 1,
       "labels": []
     },
     {
@@ -6022,11 +5945,11 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-01T10:05:18Z",
+    "since": "2026-09-01T11:03:45Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 156,
+        "reviews": 157,
         "prs": [
           {
             "title": "chore(deps): bump codecov/codecov-action from 5 to 7",
@@ -6034,7 +5957,15 @@
             "repo": "redhat-developer/gitops-operator",
             "number": 1612,
             "author": "dependabot",
-            "engaged_at": "2026-11-27T13:57:14Z"
+            "engaged_at": "2026-11-30T10:35:06Z"
+          },
+          {
+            "title": "chore: upgrade golangci-lint version in the Makefile",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1278",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1278,
+            "author": "chetan-rns",
+            "engaged_at": "2026-11-30T10:31:55Z"
           },
           {
             "title": "feat(ci): Move unittests to GH actions (v1.21)",
@@ -9196,7 +9127,7 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 113,
+        "reviews": 112,
         "prs": [
           {
             "title": "v1.23- Fix test failures in BeforeSuite",
@@ -10093,14 +10024,6 @@
             "number": 27741,
             "author": "aali309",
             "engaged_at": "2026-09-01T11:09:02Z"
-          },
-          {
-            "title": "feat(dex): Making Dex storage type and config configurable from argocd-cm configmap",
-            "url": "https://github.com/argoproj/argo-cd/pull/28624",
-            "repo": "argoproj/argo-cd",
-            "number": 28624,
-            "author": "akhilnittala",
-            "engaged_at": "2026-09-01T10:55:52Z"
           }
         ]
       },
