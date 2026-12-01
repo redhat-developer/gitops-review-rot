@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:07:04.456487435Z",
+  "generated_at": "2026-12-01T18:09:08.165459907Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2750,7 +2750,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
       },
       "created_at": "2026-10-02T21:54:47Z",
-      "updated_at": "2026-12-01T12:10:03Z",
+      "updated_at": "2026-12-01T17:28:33Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6117,7 +6117,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-02T17:04:54Z",
+    "since": "2026-09-02T18:06:59Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -7407,7 +7407,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 119,
+        "reviews": 118,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -8352,14 +8352,6 @@
             "number": 1788,
             "author": "dependabot",
             "engaged_at": "2026-09-03T15:34:46Z"
-          },
-          {
-            "title": "chore(deps): bump google.golang.org/grpc from 1.82.1 to 1.83.1",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1794",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1794,
-            "author": "dependabot",
-            "engaged_at": "2026-09-02T18:05:55Z"
           }
         ]
       },
@@ -11389,7 +11381,7 @@
       },
       {
         "login": "aali309",
-        "reviews": 51,
+        "reviews": 50,
         "prs": [
           {
             "title": "chore(ci): Adapt to new release branch naming pattern (release-1.23)",
@@ -11790,14 +11782,6 @@
             "number": 299,
             "author": "dipakkarde",
             "engaged_at": "2026-09-03T13:10:22Z"
-          },
-          {
-            "title": "Add unit tests for health \u0026 application set status",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/290",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 290,
-            "author": "trdoyle81",
-            "engaged_at": "2026-09-02T17:11:56Z"
           }
         ]
       },
@@ -12209,7 +12193,7 @@
       },
       {
         "login": "keithchong",
-        "reviews": 39,
+        "reviews": 38,
         "prs": [
           {
             "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
@@ -12514,14 +12498,6 @@
             "number": 299,
             "author": "dipakkarde",
             "engaged_at": "2026-09-03T12:24:39Z"
-          },
-          {
-            "title": "cherry-pick Add unit tests for health \u0026 application set status to release-4.18 branch",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/298",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 298,
-            "author": "aali309",
-            "engaged_at": "2026-09-02T17:50:09Z"
           }
         ]
       },
