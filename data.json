@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:09:03.025208722Z",
+  "generated_at": "2026-12-01T07:13:42.223449919Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -704,7 +704,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-05-06T02:41:51Z",
-      "updated_at": "2026-11-30T00:55:47Z",
+      "updated_at": "2026-12-01T06:39:02Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -2181,6 +2181,56 @@
       ]
     },
     {
+      "title": "chore: update Rollouts E2E test script [1.23]",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1617",
+      "number": 1617,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "jgwest",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7594762?u=cc2e94a7b0179ab5da214f8065544c403343bb61\u0026v=4"
+      },
+      "created_at": "2026-12-01T06:50:47Z",
+      "updated_at": "2026-12-01T06:57:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/failing-test"
+      ]
+    },
+    {
+      "title": "chore: update Rollouts E2E test script [master]",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1618",
+      "number": 1618,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "jgwest",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7594762?u=cc2e94a7b0179ab5da214f8065544c403343bb61\u0026v=4"
+      },
+      "created_at": "2026-12-01T06:54:11Z",
+      "updated_at": "2026-12-01T07:02:09Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": [
+        "kind/failing-test"
+      ]
+    },
+    {
       "title": "feat: Add helm charts for principal",
       "url": "https://github.com/argoproj-labs/argocd-agent/pull/512",
       "number": 512,
@@ -3344,6 +3394,29 @@
         "dependencies",
         "go"
       ]
+    },
+    {
+      "title": "feat: create cluster secrets with shared client cert",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1285",
+      "number": 1285,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "jparsai",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63054462?u=0e71050b9ab69fa1912cebaf197ad66db3f9f422\u0026v=4"
+      },
+      "created_at": "2026-12-01T06:18:57Z",
+      "updated_at": "2026-12-01T06:36:23Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": []
     },
     {
       "title": "Add OAuth support. It is need for access to Azure CR",
@@ -5939,7 +6012,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-02T06:07:08Z",
+    "since": "2026-09-02T07:11:41Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -13141,7 +13214,7 @@
       },
       {
         "login": "jparsai",
-        "reviews": 15,
+        "reviews": 14,
         "prs": [
           {
             "title": "chore: update dependencies to latest",
@@ -13254,14 +13327,6 @@
             "number": 1272,
             "author": "jgwest",
             "engaged_at": "2026-09-08T09:10:49Z"
-          },
-          {
-            "title": "chore: add test fixes and additional debugging",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1270",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1270,
-            "author": "jgwest",
-            "engaged_at": "2026-09-02T06:28:14Z"
           }
         ]
       },
