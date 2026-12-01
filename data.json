@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:06:57.606126304Z",
+  "generated_at": "2026-12-01T21:06:24.898925482Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1028,17 +1028,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56743004?u=3222329a3b1c66ff034ce7e0d4fbca2285ea848e\u0026v=4"
       },
       "created_at": "2026-12-01T18:31:41Z",
-      "updated_at": "2026-12-01T18:35:10Z",
+      "updated_at": "2026-12-01T20:36:47Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
         "has_new_commits": false
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 5,
       "labels": []
     },
     {
@@ -1846,7 +1846,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/46766610?u=1b4a6ea1d1fb1cfded2ea3afc4ba955c1f868e0f\u0026v=4"
       },
       "created_at": "2026-11-21T00:01:59Z",
-      "updated_at": "2026-11-27T14:16:30Z",
+      "updated_at": "2026-12-01T20:10:32Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2108,13 +2108,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/46766610?u=1b4a6ea1d1fb1cfded2ea3afc4ba955c1f868e0f\u0026v=4"
       },
       "created_at": "2026-11-25T19:37:35Z",
-      "updated_at": "2026-12-01T16:53:44Z",
+      "updated_at": "2026-12-01T20:37:58Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 2,
+        "count": 3,
         "approved_count": 2,
         "has_new_commits": false
       },
@@ -2773,7 +2773,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
       },
       "created_at": "2026-10-02T21:54:47Z",
-      "updated_at": "2026-12-01T17:28:33Z",
+      "updated_at": "2026-12-01T20:12:54Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6113,34 +6113,11 @@
         "dependencies",
         "go"
       ]
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-02T20:04:49Z",
+    "since": "2026-09-02T21:04:27Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -12216,8 +12193,16 @@
       },
       {
         "login": "keithchong",
-        "reviews": 38,
+        "reviews": 39,
         "prs": [
+          {
+            "title": "fix: Console-like list toolbar spacing/alignment and Rollout status filter",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/365",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 365,
+            "author": "aali309",
+            "engaged_at": "2026-12-01T20:36:46Z"
+          },
           {
             "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1607",
@@ -13837,6 +13822,20 @@
             "number": 1215,
             "author": "tzprograms",
             "engaged_at": "2026-09-18T06:20:55Z"
+          }
+        ]
+      },
+      {
+        "login": "wtam2018",
+        "reviews": 1,
+        "prs": [
+          {
+            "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1607",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1607,
+            "author": "ranakan19",
+            "engaged_at": "2026-12-01T20:37:09Z"
           }
         ]
       }
