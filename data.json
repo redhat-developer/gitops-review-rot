@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:06:36.158529544Z",
+  "generated_at": "2026-12-02T11:08:07.494707138Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2208,10 +2208,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-12-02T09:14:26Z",
-      "updated_at": "2026-12-02T09:16:57Z",
+      "updated_at": "2026-12-02T10:34:22Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 0,
@@ -5969,7 +5969,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/34443651?u=73a97604db6687fcb859258572a183ba9fcc8bb2\u0026v=4"
       },
       "created_at": "2026-11-27T19:33:53Z",
-      "updated_at": "2026-12-01T11:44:04Z",
+      "updated_at": "2026-12-02T10:26:42Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6083,11 +6083,11 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-03T10:04:25Z",
+    "since": "2026-09-03T11:05:57Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 160,
+        "reviews": 159,
         "prs": [
           {
             "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
@@ -7360,14 +7360,6 @@
             "number": 1275,
             "author": "chengfang",
             "engaged_at": "2026-09-04T10:41:20Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.1 to 3.5.2 and ghcr.io/dexidp/dex from 2.45.0 to 2.45.1",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2353",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2353,
-            "author": "chengfang",
-            "engaged_at": "2026-09-03T10:15:00Z"
           }
         ]
       },
