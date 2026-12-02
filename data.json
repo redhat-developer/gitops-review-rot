@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:13:17.391423623Z",
+  "generated_at": "2026-12-02T08:08:26.533573278Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -6134,11 +6134,34 @@
         "dependencies",
         "go"
       ]
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-03T07:11:16Z",
+    "since": "2026-09-03T08:06:13Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -9296,7 +9319,7 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 114,
+        "reviews": 113,
         "prs": [
           {
             "title": "Add UI test for Monitoring observibility and test harness",
@@ -10201,14 +10224,6 @@
             "number": 2359,
             "author": "PhuocOng",
             "engaged_at": "2026-09-07T07:47:55Z"
-          },
-          {
-            "title": "fix: modify GPG regex to support additional key algorithms",
-            "url": "https://github.com/argoproj/argo-cd/pull/27638",
-            "repo": "argoproj/argo-cd",
-            "number": 27638,
-            "author": "dnl50",
-            "engaged_at": "2026-09-03T07:53:28Z"
           }
         ]
       },
