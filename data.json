@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:07:27.167405739Z",
+  "generated_at": "2026-12-02T15:07:20.615064188Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1031,7 +1031,7 @@
       "updated_at": "2026-12-02T14:00:44Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -1619,7 +1619,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/1478202?v=4"
       },
       "created_at": "2026-11-05T14:02:47Z",
-      "updated_at": "2026-12-02T13:52:21Z",
+      "updated_at": "2026-12-02T14:39:09Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2724,7 +2724,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
       },
       "created_at": "2026-10-02T21:54:47Z",
-      "updated_at": "2026-12-02T06:05:05Z",
+      "updated_at": "2026-12-02T14:47:59Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2917,29 +2917,6 @@
         "count": 2,
         "approved_count": 0,
         "has_new_commits": false
-      },
-      "unresolved_conversations": 1,
-      "labels": []
-    },
-    {
-      "title": "fix(agent): reconnect when the event stream ends with any error",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1208",
-      "number": 1208,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "azilberberg-dn",
-        "avatar_url": "https://avatars.githubusercontent.com/u/268171960?v=4"
-      },
-      "created_at": "2026-11-09T10:21:49Z",
-      "updated_at": "2026-12-02T04:11:28Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 0,
-        "has_new_commits": true
       },
       "unresolved_conversations": 1,
       "labels": []
@@ -3352,6 +3329,29 @@
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "release: init 0.7.8 release on branch release-0.7",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1290",
+      "number": 1290,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "github-actions",
+        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4"
+      },
+      "created_at": "2026-12-02T14:49:36Z",
+      "updated_at": "2026-12-02T15:01:53Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
@@ -5729,7 +5729,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/315658242?v=4"
       },
       "created_at": "2026-10-16T06:33:08Z",
-      "updated_at": "2026-12-02T12:23:23Z",
+      "updated_at": "2026-12-02T15:02:50Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -6084,11 +6084,34 @@
         "dependencies",
         "go"
       ]
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-03T14:05:11Z",
+    "since": "2026-09-03T15:05:15Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -9305,6 +9328,14 @@
         "reviews": 114,
         "prs": [
           {
+            "title": "fix(agent): reconnect when the event stream ends with any error",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1208",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1208,
+            "author": "azilberberg-dn",
+            "engaged_at": "2026-12-02T14:06:47Z"
+          },
+          {
             "title": "fix(replication): do not hold the forwarder lock while sending to a replica",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1201",
             "repo": "argoproj-labs/argocd-agent",
@@ -9423,14 +9454,6 @@
             "number": 1205,
             "author": "Gabrielandre02",
             "engaged_at": "2026-11-13T15:32:11Z"
-          },
-          {
-            "title": "fix(agent): reconnect when the event stream ends with any error",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1208",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1208,
-            "author": "azilberberg-dn",
-            "engaged_at": "2026-11-13T14:21:47Z"
           },
           {
             "title": "test(kube): add unit coverage for the kubernetes client helpers",
@@ -11822,7 +11845,7 @@
       },
       {
         "login": "aali309",
-        "reviews": 49,
+        "reviews": 48,
         "prs": [
           {
             "title": "chore(ci): Adapt to new release branch naming pattern (release-1.23)",
@@ -12207,14 +12230,6 @@
             "number": 307,
             "author": "dkarpele",
             "engaged_at": "2026-10-16T13:29:42Z"
-          },
-          {
-            "title": "release-4.18: return null from rollout decorator so Topology URL links render (#11176)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/300",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 300,
-            "author": "keithchong",
-            "engaged_at": "2026-09-03T14:10:07Z"
           }
         ]
       },
