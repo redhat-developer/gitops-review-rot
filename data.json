@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:08:26.533573278Z",
+  "generated_at": "2026-12-02T09:08:42.791583695Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2174,32 +2174,6 @@
       ]
     },
     {
-      "title": "chore(ci): Adapt to new release branch naming pattern (release-1.23)",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1616",
-      "number": 1616,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "olivergondza",
-        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
-      },
-      "created_at": "2026-11-30T20:24:20Z",
-      "updated_at": "2026-12-01T13:41:53Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "lgtm",
-        "kind/failing-ci"
-      ]
-    },
-    {
       "title": "chore: update Rollouts E2E test script [1.23]",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1617",
       "number": 1617,
@@ -2284,7 +2258,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
       },
       "created_at": "2026-12-01T09:53:11Z",
-      "updated_at": "2026-12-02T06:25:19Z",
+      "updated_at": "2026-12-02T09:04:04Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6161,7 +6135,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-03T08:06:13Z",
+    "since": "2026-09-03T09:06:41Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -9322,20 +9296,20 @@
         "reviews": 113,
         "prs": [
           {
+            "title": "[release-1.23] v1.23- Fix test failures in BeforeSuite",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1620",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1620,
+            "author": "openshift-cherrypick-robot",
+            "engaged_at": "2026-12-02T09:04:04Z"
+          },
+          {
             "title": "Add UI test for Monitoring observibility and test harness",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1586",
             "repo": "redhat-developer/gitops-operator",
             "number": 1586,
             "author": "trdoyle81",
             "engaged_at": "2026-12-01T13:49:06Z"
-          },
-          {
-            "title": "[release-1.23] v1.23- Fix test failures in BeforeSuite",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1620",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1620,
-            "author": "openshift-cherrypick-robot",
-            "engaged_at": "2026-12-01T12:39:11Z"
           },
           {
             "title": "docs: fix the docs links so make serve-docs works",
