@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:07:15.841813349Z",
+  "generated_at": "2026-12-02T20:08:07.151787818Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1019,29 +1019,6 @@
       "labels": []
     },
     {
-      "title": "fix: Console-like list toolbar spacing/alignment and Rollout status filter",
-      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/365",
-      "number": 365,
-      "repo": "redhat-developer/gitops-console-plugin",
-      "author": {
-        "login": "aali309",
-        "avatar_url": "https://avatars.githubusercontent.com/u/56743004?u=3222329a3b1c66ff034ce7e0d4fbca2285ea848e\u0026v=4"
-      },
-      "created_at": "2026-12-01T18:31:41Z",
-      "updated_at": "2026-12-02T18:58:16Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 0,
-        "has_new_commits": true
-      },
-      "unresolved_conversations": 5,
-      "labels": []
-    },
-    {
       "title": "fix: Argo CD Link uses ApplicationSet Webhook Route (#10452)",
       "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/366",
       "number": 366,
@@ -1051,14 +1028,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
       },
       "created_at": "2026-12-02T04:54:37Z",
-      "updated_at": "2026-12-02T04:56:20Z",
+      "updated_at": "2026-12-02T19:41:55Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
-        "approved_count": 0,
+        "count": 2,
+        "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -2804,7 +2781,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
       },
       "created_at": "2026-10-02T21:54:47Z",
-      "updated_at": "2026-12-02T14:47:59Z",
+      "updated_at": "2026-12-02T20:03:35Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6272,7 +6249,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-03T19:05:01Z",
+    "since": "2026-09-03T20:06:06Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -7570,7 +7547,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 120,
+        "reviews": 118,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -8515,22 +8492,6 @@
             "number": 2357,
             "author": "anandrkskd",
             "engaged_at": "2026-09-04T17:01:13Z"
-          },
-          {
-            "title": "chore(deps): bump github.com/prometheus/client_golang from 1.23.2 to 1.24.1",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1786",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1786,
-            "author": "dependabot",
-            "engaged_at": "2026-09-03T19:44:02Z"
-          },
-          {
-            "title": "chore(deps): bump github.com/onsi/ginkgo/v2 from 2.32.0 to 2.32.1",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1785",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1785,
-            "author": "dependabot",
-            "engaged_at": "2026-09-03T19:09:18Z"
           }
         ]
       },
@@ -11583,6 +11544,404 @@
         ]
       },
       {
+        "login": "aali309",
+        "reviews": 49,
+        "prs": [
+          {
+            "title": "fix: Argo CD Link uses ApplicationSet Webhook Route (#10452)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/366",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 366,
+            "author": "keithchong",
+            "engaged_at": "2026-12-02T19:41:54Z"
+          },
+          {
+            "title": "chore(ci): Adapt to new release branch naming pattern (release-1.23)",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1616",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1616,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-01T13:41:53Z"
+          },
+          {
+            "title": "Add UI test for Monitoring observibility and test harness",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1586",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1586,
+            "author": "trdoyle81",
+            "engaged_at": "2026-12-01T00:17:22Z"
+          },
+          {
+            "title": "fix: 1.21: Revisions tab not rendered due to undefined RS (#12243)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/363",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 363,
+            "author": "keithchong",
+            "engaged_at": "2026-11-27T21:10:45Z"
+          },
+          {
+            "title": "fix: v1.23-release-4.18: Revisions not rendered due to undefined RS (#12243)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/362",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 362,
+            "author": "keithchong",
+            "engaged_at": "2026-11-27T21:09:51Z"
+          },
+          {
+            "title": "fix: 1.23: Revisions tab not rendered due to undefined RS (#12243)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/361",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 361,
+            "author": "keithchong",
+            "engaged_at": "2026-11-27T21:07:52Z"
+          },
+          {
+            "title": "fix: v1.22-release-4.18: Revisions not rendered due to undefined RS (#12243)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/360",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 360,
+            "author": "keithchong",
+            "engaged_at": "2026-11-27T17:58:29Z"
+          },
+          {
+            "title": "fix: 1.22: Revisions tab not rendered due to undefined RS (#12243)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/359",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 359,
+            "author": "keithchong",
+            "engaged_at": "2026-11-27T17:58:02Z"
+          },
+          {
+            "title": "fix: release-4.18: Revisions tab not rendered due to undefined RS (#12243)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/358",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 358,
+            "author": "keithchong",
+            "engaged_at": "2026-11-27T17:57:38Z"
+          },
+          {
+            "title": "fix: Revisions tab not rendered due to undefined RS (#12243)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/357",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 357,
+            "author": "keithchong",
+            "engaged_at": "2026-11-27T17:57:15Z"
+          },
+          {
+            "title": "feat: align ImageUpdater pages with prototypes",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/349",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 349,
+            "author": "dkarpele",
+            "engaged_at": "2026-11-27T15:59:49Z"
+          },
+          {
+            "title": "chore(deps): bump image-updater from 1.5.0 to 1.5.1",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1590",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1590,
+            "author": "chengfang",
+            "engaged_at": "2026-11-27T15:17:48Z"
+          },
+          {
+            "title": "fix(applicationset): log application names when refreshing",
+            "url": "https://github.com/argoproj/argo-cd/pull/31228",
+            "repo": "argoproj/argo-cd",
+            "number": 31228,
+            "author": "joshbarros",
+            "engaged_at": "2026-11-25T17:32:07Z"
+          },
+          {
+            "title": "docs: note that deleting a child Application from the resource tree needs get and delete on the child (#26364)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31268",
+            "repo": "argoproj/argo-cd",
+            "number": 31268,
+            "author": "ppapapetrou76",
+            "engaged_at": "2026-11-25T17:00:27Z"
+          },
+          {
+            "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30965",
+            "repo": "argoproj/argo-cd",
+            "number": 30965,
+            "author": "blakepettersson",
+            "engaged_at": "2026-11-23T22:42:02Z"
+          },
+          {
+            "title": "feat(sourceintegrity): verify Helm chart provenance (#3833)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30964",
+            "repo": "argoproj/argo-cd",
+            "number": 30964,
+            "author": "blakepettersson",
+            "engaged_at": "2026-11-23T21:35:18Z"
+          },
+          {
+            "title": "fix: Bump up the version for 1.22.z",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/346",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 346,
+            "author": "keithchong",
+            "engaged_at": "2026-11-20T23:14:21Z"
+          },
+          {
+            "title": "fix: @types/jest is needed to build. Bump up version.",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/345",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 345,
+            "author": "keithchong",
+            "engaged_at": "2026-11-20T21:47:43Z"
+          },
+          {
+            "title": "Missing @types/jest dev dependency for v1.21",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/344",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 344,
+            "author": "keithchong",
+            "engaged_at": "2026-11-20T21:44:51Z"
+          },
+          {
+            "title": "Rollouts extention UI test",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1572",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1572,
+            "author": "trdoyle81",
+            "engaged_at": "2026-11-20T21:21:05Z"
+          },
+          {
+            "title": "fix: Incorrect link to resource 1.21.z (#12074)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/342",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 342,
+            "author": "keithchong",
+            "engaged_at": "2026-11-20T00:12:46Z"
+          },
+          {
+            "title": "fix: Incorrect link to resource 1.22.z (#12074)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/341",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 341,
+            "author": "keithchong",
+            "engaged_at": "2026-11-20T00:11:55Z"
+          },
+          {
+            "title": "fix: normalize app name handling for RBAC and update related tests",
+            "url": "https://github.com/argoproj/argo-cd/pull/31001",
+            "repo": "argoproj/argo-cd",
+            "number": 31001,
+            "author": "afzal442",
+            "engaged_at": "2026-11-18T23:58:37Z"
+          },
+          {
+            "title": "feat: add cluster metadata labels and annotations to ApplicationSet p…",
+            "url": "https://github.com/argoproj/argo-cd/pull/30330",
+            "repo": "argoproj/argo-cd",
+            "number": 30330,
+            "author": "afzal442",
+            "engaged_at": "2026-11-18T23:41:31Z"
+          },
+          {
+            "title": "fix: Incorrect link to resource (#12074)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/337",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 337,
+            "author": "keithchong",
+            "engaged_at": "2026-11-18T03:53:25Z"
+          },
+          {
+            "title": "chore: Update translated files (#11831)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/331",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 331,
+            "author": "keithchong",
+            "engaged_at": "2026-11-17T17:32:30Z"
+          },
+          {
+            "title": "chore: Update translated files (#11831)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/330",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 330,
+            "author": "keithchong",
+            "engaged_at": "2026-11-17T17:32:08Z"
+          },
+          {
+            "title": "fix: 4.18 - Encode the link to the metrics dashboard",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/328",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 328,
+            "author": "keithchong",
+            "engaged_at": "2026-11-16T22:28:14Z"
+          },
+          {
+            "title": "Gitops 9691 filter at scale",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1522",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1522,
+            "author": "trdoyle81",
+            "engaged_at": "2026-11-16T15:05:23Z"
+          },
+          {
+            "title": "fix: Encode the link to the metrics dashboard (#11491)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/327",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 327,
+            "author": "keithchong",
+            "engaged_at": "2026-11-13T21:48:38Z"
+          },
+          {
+            "title": "fix: backport access related fixes",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/326",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 326,
+            "author": "keithchong",
+            "engaged_at": "2026-11-13T19:01:45Z"
+          },
+          {
+            "title": "fix: Make access logic more readable and fix a bug (#11491)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/325",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 325,
+            "author": "keithchong",
+            "engaged_at": "2026-11-13T19:00:25Z"
+          },
+          {
+            "title": "fix: Add get AGR access check and simplify code (#11491)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/324",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 324,
+            "author": "keithchong",
+            "engaged_at": "2026-11-13T17:07:00Z"
+          },
+          {
+            "title": "fix(helm): use configured proxy for Azure ACR workload identity auth",
+            "url": "https://github.com/argoproj/argo-cd/pull/29675",
+            "repo": "argoproj/argo-cd",
+            "number": 29675,
+            "author": "Pratik-Redhat-Tech",
+            "engaged_at": "2026-11-13T16:58:07Z"
+          },
+          {
+            "title": "task: Backport dashboard overview changes to release-4.18 branch",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/322",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 322,
+            "author": "keithchong",
+            "engaged_at": "2026-11-12T21:22:07Z"
+          },
+          {
+            "title": "fix(ui): select apps by identity in Sync/Refresh Apps panels (#20695, #22178)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30557",
+            "repo": "argoproj/argo-cd",
+            "number": 30557,
+            "author": "discostur",
+            "engaged_at": "2026-11-12T16:24:15Z"
+          },
+          {
+            "title": "feat: Add View AI Recommendation link to agentic run (#11491)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/317",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 317,
+            "author": "keithchong",
+            "engaged_at": "2026-11-10T20:55:19Z"
+          },
+          {
+            "title": "ci(renovate): allow storage.googleapis.com egress",
+            "url": "https://github.com/argoproj/argo-cd/pull/30919",
+            "repo": "argoproj/argo-cd",
+            "number": 30919,
+            "author": "rumstead",
+            "engaged_at": "2026-11-10T19:01:10Z"
+          },
+          {
+            "title": "App-history-and-ui-rollback-ui-test",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1497",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1497,
+            "author": "trdoyle81",
+            "engaged_at": "2026-11-10T15:39:09Z"
+          },
+          {
+            "title": "feat: Add Needs Attention, Recent Operations, Infrastructure cards to Dashboard (#11627)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/313",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 313,
+            "author": "keithchong",
+            "engaged_at": "2026-11-09T17:41:51Z"
+          },
+          {
+            "title": "fix: E2E tests failure improvements",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1509",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1509,
+            "author": "jgwest",
+            "engaged_at": "2026-11-09T13:47:46Z"
+          },
+          {
+            "title": "fix: Incorrect icon for Unknown sync status",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/312",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 312,
+            "author": "keithchong",
+            "engaged_at": "2026-11-02T23:13:15Z"
+          },
+          {
+            "title": "Create Dashboard with Sync and Health Status cards, Operational, Sync Activity and Reconciliation Metrics Cards (#11387)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/309",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 309,
+            "author": "keithchong",
+            "engaged_at": "2026-10-26T20:42:56Z"
+          },
+          {
+            "title": "feat(ui): add source integrity to project settings",
+            "url": "https://github.com/argoproj/argo-cd/pull/29411",
+            "repo": "argoproj/argo-cd",
+            "number": 29411,
+            "author": "kuci-JK",
+            "engaged_at": "2026-10-23T17:18:54Z"
+          },
+          {
+            "title": "fix(ImageUpdater): GITOPS-11648 zombie Git processes when the operator starts /manager as PID 1",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1352",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1352,
+            "author": "chengfang",
+            "engaged_at": "2026-10-22T18:16:42Z"
+          },
+          {
+            "title": "feat(syncPolicy): Allow to define prune by default for manual sync applications.",
+            "url": "https://github.com/argoproj/argo-cd/pull/30028",
+            "repo": "argoproj/argo-cd",
+            "number": 30028,
+            "author": "akhilnittala",
+            "engaged_at": "2026-10-22T14:40:24Z"
+          },
+          {
+            "title": "fix(repository): resolve race condition for same repo and revision in concurrent operations",
+            "url": "https://github.com/argoproj/argo-cd/pull/30346",
+            "repo": "argoproj/argo-cd",
+            "number": 30346,
+            "author": "afzal442",
+            "engaged_at": "2026-10-22T14:00:12Z"
+          },
+          {
+            "title": "fix(repo-server): Correctly inherit resources for init-container",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1397",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1397,
+            "author": "olivergondza",
+            "engaged_at": "2026-10-21T12:35:09Z"
+          },
+          {
+            "title": "feat: add OCI Generator for AppSet",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/307",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 307,
+            "author": "dkarpele",
+            "engaged_at": "2026-10-16T13:29:42Z"
+          }
+        ]
+      },
+      {
         "login": "ranakan19",
         "reviews": 49,
         "prs": [
@@ -11981,396 +12340,6 @@
         ]
       },
       {
-        "login": "aali309",
-        "reviews": 48,
-        "prs": [
-          {
-            "title": "chore(ci): Adapt to new release branch naming pattern (release-1.23)",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1616",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1616,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-01T13:41:53Z"
-          },
-          {
-            "title": "Add UI test for Monitoring observibility and test harness",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1586",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1586,
-            "author": "trdoyle81",
-            "engaged_at": "2026-12-01T00:17:22Z"
-          },
-          {
-            "title": "fix: 1.21: Revisions tab not rendered due to undefined RS (#12243)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/363",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 363,
-            "author": "keithchong",
-            "engaged_at": "2026-11-27T21:10:45Z"
-          },
-          {
-            "title": "fix: v1.23-release-4.18: Revisions not rendered due to undefined RS (#12243)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/362",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 362,
-            "author": "keithchong",
-            "engaged_at": "2026-11-27T21:09:51Z"
-          },
-          {
-            "title": "fix: 1.23: Revisions tab not rendered due to undefined RS (#12243)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/361",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 361,
-            "author": "keithchong",
-            "engaged_at": "2026-11-27T21:07:52Z"
-          },
-          {
-            "title": "fix: v1.22-release-4.18: Revisions not rendered due to undefined RS (#12243)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/360",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 360,
-            "author": "keithchong",
-            "engaged_at": "2026-11-27T17:58:29Z"
-          },
-          {
-            "title": "fix: 1.22: Revisions tab not rendered due to undefined RS (#12243)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/359",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 359,
-            "author": "keithchong",
-            "engaged_at": "2026-11-27T17:58:02Z"
-          },
-          {
-            "title": "fix: release-4.18: Revisions tab not rendered due to undefined RS (#12243)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/358",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 358,
-            "author": "keithchong",
-            "engaged_at": "2026-11-27T17:57:38Z"
-          },
-          {
-            "title": "fix: Revisions tab not rendered due to undefined RS (#12243)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/357",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 357,
-            "author": "keithchong",
-            "engaged_at": "2026-11-27T17:57:15Z"
-          },
-          {
-            "title": "feat: align ImageUpdater pages with prototypes",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/349",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 349,
-            "author": "dkarpele",
-            "engaged_at": "2026-11-27T15:59:49Z"
-          },
-          {
-            "title": "chore(deps): bump image-updater from 1.5.0 to 1.5.1",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1590",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1590,
-            "author": "chengfang",
-            "engaged_at": "2026-11-27T15:17:48Z"
-          },
-          {
-            "title": "fix(applicationset): log application names when refreshing",
-            "url": "https://github.com/argoproj/argo-cd/pull/31228",
-            "repo": "argoproj/argo-cd",
-            "number": 31228,
-            "author": "joshbarros",
-            "engaged_at": "2026-11-25T17:32:07Z"
-          },
-          {
-            "title": "docs: note that deleting a child Application from the resource tree needs get and delete on the child (#26364)",
-            "url": "https://github.com/argoproj/argo-cd/pull/31268",
-            "repo": "argoproj/argo-cd",
-            "number": 31268,
-            "author": "ppapapetrou76",
-            "engaged_at": "2026-11-25T17:00:27Z"
-          },
-          {
-            "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
-            "url": "https://github.com/argoproj/argo-cd/pull/30965",
-            "repo": "argoproj/argo-cd",
-            "number": 30965,
-            "author": "blakepettersson",
-            "engaged_at": "2026-11-23T22:42:02Z"
-          },
-          {
-            "title": "feat(sourceintegrity): verify Helm chart provenance (#3833)",
-            "url": "https://github.com/argoproj/argo-cd/pull/30964",
-            "repo": "argoproj/argo-cd",
-            "number": 30964,
-            "author": "blakepettersson",
-            "engaged_at": "2026-11-23T21:35:18Z"
-          },
-          {
-            "title": "fix: Bump up the version for 1.22.z",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/346",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 346,
-            "author": "keithchong",
-            "engaged_at": "2026-11-20T23:14:21Z"
-          },
-          {
-            "title": "fix: @types/jest is needed to build. Bump up version.",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/345",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 345,
-            "author": "keithchong",
-            "engaged_at": "2026-11-20T21:47:43Z"
-          },
-          {
-            "title": "Missing @types/jest dev dependency for v1.21",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/344",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 344,
-            "author": "keithchong",
-            "engaged_at": "2026-11-20T21:44:51Z"
-          },
-          {
-            "title": "Rollouts extention UI test",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1572",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1572,
-            "author": "trdoyle81",
-            "engaged_at": "2026-11-20T21:21:05Z"
-          },
-          {
-            "title": "fix: Incorrect link to resource 1.21.z (#12074)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/342",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 342,
-            "author": "keithchong",
-            "engaged_at": "2026-11-20T00:12:46Z"
-          },
-          {
-            "title": "fix: Incorrect link to resource 1.22.z (#12074)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/341",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 341,
-            "author": "keithchong",
-            "engaged_at": "2026-11-20T00:11:55Z"
-          },
-          {
-            "title": "fix: normalize app name handling for RBAC and update related tests",
-            "url": "https://github.com/argoproj/argo-cd/pull/31001",
-            "repo": "argoproj/argo-cd",
-            "number": 31001,
-            "author": "afzal442",
-            "engaged_at": "2026-11-18T23:58:37Z"
-          },
-          {
-            "title": "feat: add cluster metadata labels and annotations to ApplicationSet p…",
-            "url": "https://github.com/argoproj/argo-cd/pull/30330",
-            "repo": "argoproj/argo-cd",
-            "number": 30330,
-            "author": "afzal442",
-            "engaged_at": "2026-11-18T23:41:31Z"
-          },
-          {
-            "title": "fix: Incorrect link to resource (#12074)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/337",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 337,
-            "author": "keithchong",
-            "engaged_at": "2026-11-18T03:53:25Z"
-          },
-          {
-            "title": "chore: Update translated files (#11831)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/331",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 331,
-            "author": "keithchong",
-            "engaged_at": "2026-11-17T17:32:30Z"
-          },
-          {
-            "title": "chore: Update translated files (#11831)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/330",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 330,
-            "author": "keithchong",
-            "engaged_at": "2026-11-17T17:32:08Z"
-          },
-          {
-            "title": "fix: 4.18 - Encode the link to the metrics dashboard",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/328",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 328,
-            "author": "keithchong",
-            "engaged_at": "2026-11-16T22:28:14Z"
-          },
-          {
-            "title": "Gitops 9691 filter at scale",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1522",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1522,
-            "author": "trdoyle81",
-            "engaged_at": "2026-11-16T15:05:23Z"
-          },
-          {
-            "title": "fix: Encode the link to the metrics dashboard (#11491)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/327",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 327,
-            "author": "keithchong",
-            "engaged_at": "2026-11-13T21:48:38Z"
-          },
-          {
-            "title": "fix: backport access related fixes",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/326",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 326,
-            "author": "keithchong",
-            "engaged_at": "2026-11-13T19:01:45Z"
-          },
-          {
-            "title": "fix: Make access logic more readable and fix a bug (#11491)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/325",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 325,
-            "author": "keithchong",
-            "engaged_at": "2026-11-13T19:00:25Z"
-          },
-          {
-            "title": "fix: Add get AGR access check and simplify code (#11491)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/324",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 324,
-            "author": "keithchong",
-            "engaged_at": "2026-11-13T17:07:00Z"
-          },
-          {
-            "title": "fix(helm): use configured proxy for Azure ACR workload identity auth",
-            "url": "https://github.com/argoproj/argo-cd/pull/29675",
-            "repo": "argoproj/argo-cd",
-            "number": 29675,
-            "author": "Pratik-Redhat-Tech",
-            "engaged_at": "2026-11-13T16:58:07Z"
-          },
-          {
-            "title": "task: Backport dashboard overview changes to release-4.18 branch",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/322",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 322,
-            "author": "keithchong",
-            "engaged_at": "2026-11-12T21:22:07Z"
-          },
-          {
-            "title": "fix(ui): select apps by identity in Sync/Refresh Apps panels (#20695, #22178)",
-            "url": "https://github.com/argoproj/argo-cd/pull/30557",
-            "repo": "argoproj/argo-cd",
-            "number": 30557,
-            "author": "discostur",
-            "engaged_at": "2026-11-12T16:24:15Z"
-          },
-          {
-            "title": "feat: Add View AI Recommendation link to agentic run (#11491)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/317",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 317,
-            "author": "keithchong",
-            "engaged_at": "2026-11-10T20:55:19Z"
-          },
-          {
-            "title": "ci(renovate): allow storage.googleapis.com egress",
-            "url": "https://github.com/argoproj/argo-cd/pull/30919",
-            "repo": "argoproj/argo-cd",
-            "number": 30919,
-            "author": "rumstead",
-            "engaged_at": "2026-11-10T19:01:10Z"
-          },
-          {
-            "title": "App-history-and-ui-rollback-ui-test",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1497",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1497,
-            "author": "trdoyle81",
-            "engaged_at": "2026-11-10T15:39:09Z"
-          },
-          {
-            "title": "feat: Add Needs Attention, Recent Operations, Infrastructure cards to Dashboard (#11627)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/313",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 313,
-            "author": "keithchong",
-            "engaged_at": "2026-11-09T17:41:51Z"
-          },
-          {
-            "title": "fix: E2E tests failure improvements",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1509",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1509,
-            "author": "jgwest",
-            "engaged_at": "2026-11-09T13:47:46Z"
-          },
-          {
-            "title": "fix: Incorrect icon for Unknown sync status",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/312",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 312,
-            "author": "keithchong",
-            "engaged_at": "2026-11-02T23:13:15Z"
-          },
-          {
-            "title": "Create Dashboard with Sync and Health Status cards, Operational, Sync Activity and Reconciliation Metrics Cards (#11387)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/309",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 309,
-            "author": "keithchong",
-            "engaged_at": "2026-10-26T20:42:56Z"
-          },
-          {
-            "title": "feat(ui): add source integrity to project settings",
-            "url": "https://github.com/argoproj/argo-cd/pull/29411",
-            "repo": "argoproj/argo-cd",
-            "number": 29411,
-            "author": "kuci-JK",
-            "engaged_at": "2026-10-23T17:18:54Z"
-          },
-          {
-            "title": "fix(ImageUpdater): GITOPS-11648 zombie Git processes when the operator starts /manager as PID 1",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1352",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1352,
-            "author": "chengfang",
-            "engaged_at": "2026-10-22T18:16:42Z"
-          },
-          {
-            "title": "feat(syncPolicy): Allow to define prune by default for manual sync applications.",
-            "url": "https://github.com/argoproj/argo-cd/pull/30028",
-            "repo": "argoproj/argo-cd",
-            "number": 30028,
-            "author": "akhilnittala",
-            "engaged_at": "2026-10-22T14:40:24Z"
-          },
-          {
-            "title": "fix(repository): resolve race condition for same repo and revision in concurrent operations",
-            "url": "https://github.com/argoproj/argo-cd/pull/30346",
-            "repo": "argoproj/argo-cd",
-            "number": 30346,
-            "author": "afzal442",
-            "engaged_at": "2026-10-22T14:00:12Z"
-          },
-          {
-            "title": "fix(repo-server): Correctly inherit resources for init-container",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1397",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1397,
-            "author": "olivergondza",
-            "engaged_at": "2026-10-21T12:35:09Z"
-          },
-          {
-            "title": "feat: add OCI Generator for AppSet",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/307",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 307,
-            "author": "dkarpele",
-            "engaged_at": "2026-10-16T13:29:42Z"
-          }
-        ]
-      },
-      {
         "login": "keithchong",
         "reviews": 38,
         "prs": [
@@ -12380,7 +12349,7 @@
             "repo": "redhat-developer/gitops-console-plugin",
             "number": 365,
             "author": "aali309",
-            "engaged_at": "2026-12-01T20:36:46Z"
+            "engaged_at": "2026-12-02T19:35:46Z"
           },
           {
             "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
