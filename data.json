@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:09:00.549292408Z",
+  "generated_at": "2026-12-02T07:13:17.391423623Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2122,31 +2122,6 @@
       ]
     },
     {
-      "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1607",
-      "number": 1607,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "ranakan19",
-        "avatar_url": "https://avatars.githubusercontent.com/u/46766610?u=1b4a6ea1d1fb1cfded2ea3afc4ba955c1f868e0f\u0026v=4"
-      },
-      "created_at": "2026-11-25T19:37:35Z",
-      "updated_at": "2026-12-01T20:37:58Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 3,
-        "approved_count": 2,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 2,
-      "labels": [
-        "kind/enhancement"
-      ]
-    },
-    {
       "title": "fix(namespace-management): enqueue the instance when consent is withdrawn",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1613",
       "number": 1613,
@@ -2309,20 +2284,20 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
       },
       "created_at": "2026-12-01T09:53:11Z",
-      "updated_at": "2026-12-01T12:39:11Z",
+      "updated_at": "2026-12-02T06:25:19Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 2,
+        "count": 3,
         "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
         "lgtm",
-        "needs-ok-to-test",
+        "ok-to-test",
         "kind/failing-test"
       ]
     },
@@ -3141,7 +3116,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/1692490?v=4"
       },
       "created_at": "2026-11-20T13:26:02Z",
-      "updated_at": "2026-11-29T06:58:49Z",
+      "updated_at": "2026-12-02T06:28:25Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6159,39 +6134,24 @@
         "dependencies",
         "go"
       ]
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-03T06:07:00Z",
+    "since": "2026-09-03T07:11:16Z",
     "reviewers": [
       {
         "login": "jgwest",
         "reviews": 160,
         "prs": [
+          {
+            "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1607",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1607,
+            "author": "ranakan19",
+            "engaged_at": "2026-12-02T06:21:40Z"
+          },
           {
             "title": "release: init 0.10.1 release on branch release-0.10",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1287",
@@ -6199,14 +6159,6 @@
             "number": 1287,
             "author": "github-actions",
             "engaged_at": "2026-12-01T16:04:10Z"
-          },
-          {
-            "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1607",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1607,
-            "author": "ranakan19",
-            "engaged_at": "2026-12-01T15:54:31Z"
           },
           {
             "title": "build(deps): Bump github.com/redis/go-redis/v9 from 9.24.0 to 9.24.1",
@@ -10262,8 +10214,16 @@
       },
       {
         "login": "svghadi",
-        "reviews": 80,
+        "reviews": 81,
         "prs": [
+          {
+            "title": "[release-1.23] v1.23- Fix test failures in BeforeSuite",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1620",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1620,
+            "author": "openshift-cherrypick-robot",
+            "engaged_at": "2026-12-02T06:25:07Z"
+          },
           {
             "title": "chore(ci): Adapt to new release branch naming pattern (release-1.23)",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1616",
