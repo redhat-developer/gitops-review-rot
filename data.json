@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:07:20.615064188Z",
+  "generated_at": "2026-12-02T16:08:02.243064338Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2255,6 +2255,61 @@
       ]
     },
     {
+      "title": "chore: bump argocd-operator from v0.20.0-rc1.0.20261028070022-fbe713f7edcd to  v0.20.0-rc1.0.20261126094152-be675cd71b8f",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1623",
+      "number": 1623,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "dkarpele",
+        "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
+      },
+      "created_at": "2026-12-02T15:29:29Z",
+      "updated_at": "2026-12-02T15:30:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/bug",
+        "kind/documentation",
+        "kind/enhancement",
+        "kind/failing-ci",
+        "kind/failing-test",
+        "kind/cleanup"
+      ]
+    },
+    {
+      "title": "chore: bump argocd-operator from v0.19.0-rc2.0.20260928130249-ebbd281a5634 to  v0.19.0-rc2.0.20261123015913-7df8c7c69b75",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1624",
+      "number": 1624,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "dkarpele",
+        "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
+      },
+      "created_at": "2026-12-02T16:00:17Z",
+      "updated_at": "2026-12-02T16:00:41Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/cleanup"
+      ]
+    },
+    {
       "title": "feat: Add helm charts for principal",
       "url": "https://github.com/argoproj-labs/argocd-agent/pull/512",
       "number": 512,
@@ -3329,29 +3384,6 @@
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "release: init 0.7.8 release on branch release-0.7",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1290",
-      "number": 1290,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "github-actions",
-        "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4"
-      },
-      "created_at": "2026-12-02T14:49:36Z",
-      "updated_at": "2026-12-02T15:01:53Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
@@ -6111,7 +6143,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-03T15:05:15Z",
+    "since": "2026-09-03T16:05:43Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -7409,7 +7441,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 122,
+        "reviews": 121,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -8378,14 +8410,6 @@
             "number": 1784,
             "author": "dependabot",
             "engaged_at": "2026-09-03T17:42:24Z"
-          },
-          {
-            "title": "chore(deps): bump github.com/go-logr/logr from 1.4.3 to 1.4.4",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1788",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1788,
-            "author": "dependabot",
-            "engaged_at": "2026-09-03T15:34:46Z"
           }
         ]
       },
@@ -11439,7 +11463,7 @@
       },
       {
         "login": "ranakan19",
-        "reviews": 50,
+        "reviews": 49,
         "prs": [
           {
             "title": "fix(appset): log application names instead of full objects in progressive sync (#31223)",
@@ -11832,14 +11856,6 @@
             "number": 29541,
             "author": "nandotorres",
             "engaged_at": "2026-09-03T20:32:10Z"
-          },
-          {
-            "title": "fix(ui): guard SSO redirect to stop 401 retry loop",
-            "url": "https://github.com/argoproj/argo-cd/pull/28807",
-            "repo": "argoproj/argo-cd",
-            "number": 28807,
-            "author": "geojaz",
-            "engaged_at": "2026-09-03T15:21:13Z"
           }
         ]
       },
