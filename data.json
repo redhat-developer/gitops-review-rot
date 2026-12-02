@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:08:44.326244438Z",
+  "generated_at": "2026-12-02T19:07:15.841813349Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1028,7 +1028,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56743004?u=3222329a3b1c66ff034ce7e0d4fbca2285ea848e\u0026v=4"
       },
       "created_at": "2026-12-01T18:31:41Z",
-      "updated_at": "2026-12-02T14:00:44Z",
+      "updated_at": "2026-12-02T18:58:16Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1619,7 +1619,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/1478202?v=4"
       },
       "created_at": "2026-11-05T14:02:47Z",
-      "updated_at": "2026-12-02T14:39:09Z",
+      "updated_at": "2026-12-02T18:30:42Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2307,6 +2307,31 @@
       "unresolved_conversations": 0,
       "labels": [
         "kind/cleanup"
+      ]
+    },
+    {
+      "title": "chore: Link readthedocs build status",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1625",
+      "number": 1625,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "olivergondza",
+        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
+      },
+      "created_at": "2026-12-02T18:09:19Z",
+      "updated_at": "2026-12-02T18:17:55Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/enhancement"
       ]
     },
     {
@@ -3377,10 +3402,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-02T17:15:09Z",
-      "updated_at": "2026-12-02T17:15:15Z",
+      "updated_at": "2026-12-02T18:10:57Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": null,
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -3429,7 +3454,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-02T17:15:19Z",
-      "updated_at": "2026-12-02T17:15:24Z",
+      "updated_at": "2026-12-02T18:15:48Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3455,10 +3480,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-02T17:15:22Z",
-      "updated_at": "2026-12-02T17:15:27Z",
+      "updated_at": "2026-12-02T18:15:39Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": null,
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -5865,7 +5890,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/315658242?v=4"
       },
       "created_at": "2026-10-16T06:33:08Z",
-      "updated_at": "2026-12-02T16:38:29Z",
+      "updated_at": "2026-12-02T18:45:43Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -6247,7 +6272,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-03T18:06:31Z",
+    "since": "2026-09-03T19:05:01Z",
     "reviewers": [
       {
         "login": "jgwest",
