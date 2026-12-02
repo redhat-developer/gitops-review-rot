@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:08:07.151787818Z",
+  "generated_at": "2026-12-02T21:07:06.37763573Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1036,6 +1036,29 @@
       "reviews": {
         "count": 2,
         "approved_count": 1,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix: 1.23: Console-like list toolbar spacing/alignment and Rollout status filter (#12257)",
+      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/367",
+      "number": 367,
+      "repo": "redhat-developer/gitops-console-plugin",
+      "author": {
+        "login": "aali309",
+        "avatar_url": "https://avatars.githubusercontent.com/u/56743004?u=3222329a3b1c66ff034ce7e0d4fbca2285ea848e\u0026v=4"
+      },
+      "created_at": "2026-12-02T20:58:35Z",
+      "updated_at": "2026-12-02T20:58:45Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -5867,7 +5890,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/315658242?v=4"
       },
       "created_at": "2026-10-16T06:33:08Z",
-      "updated_at": "2026-12-02T18:45:43Z",
+      "updated_at": "2026-12-02T20:10:35Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -6222,34 +6245,11 @@
         "dependencies",
         "go"
       ]
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-03T20:06:06Z",
+    "since": "2026-09-03T21:04:55Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -11943,7 +11943,7 @@
       },
       {
         "login": "ranakan19",
-        "reviews": 49,
+        "reviews": 48,
         "prs": [
           {
             "title": "fix(appset): log application names instead of full objects in progressive sync (#31223)",
@@ -12328,14 +12328,6 @@
             "number": 1289,
             "author": "jgwest",
             "engaged_at": "2026-09-15T02:51:17Z"
-          },
-          {
-            "title": "docs: document hydrator git-only repository support",
-            "url": "https://github.com/argoproj/argo-cd/pull/29541",
-            "repo": "argoproj/argo-cd",
-            "number": 29541,
-            "author": "nandotorres",
-            "engaged_at": "2026-09-03T20:32:10Z"
           }
         ]
       },
