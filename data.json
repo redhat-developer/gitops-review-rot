@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:06:42.627624459Z",
+  "generated_at": "2026-12-03T16:06:55.6215761Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -380,14 +380,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
       },
       "created_at": "2026-12-01T09:48:55Z",
-      "updated_at": "2026-12-01T16:10:16Z",
+      "updated_at": "2026-12-03T15:51:38Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
-        "approved_count": 1,
+        "count": 2,
+        "approved_count": 2,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -982,15 +982,15 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-11-24T20:21:03Z",
-      "updated_at": "2026-12-03T14:57:47Z",
+      "updated_at": "2026-12-03T15:45:11Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
-        "approved_count": 0,
-        "has_new_commits": true
+        "approved_count": 1,
+        "has_new_commits": false
       },
       "unresolved_conversations": 4,
       "labels": []
@@ -1051,14 +1051,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
       },
       "created_at": "2026-12-02T21:59:30Z",
-      "updated_at": "2026-12-02T22:01:30Z",
+      "updated_at": "2026-12-03T15:49:56Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
-        "approved_count": 0,
+        "count": 2,
+        "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -1848,7 +1848,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
       },
       "created_at": "2026-11-23T18:40:13Z",
-      "updated_at": "2026-12-03T13:56:56Z",
+      "updated_at": "2026-12-03T15:20:43Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -1858,7 +1858,7 @@
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 0,
       "labels": [
         "kind/bug"
       ]
@@ -2272,7 +2272,7 @@
       "updated_at": "2026-12-03T14:42:22Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 1,
@@ -3284,29 +3284,6 @@
       "labels": []
     },
     {
-      "title": "fix: add guards for a nil event and queue shutdown in processRecvQueue",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1279",
-      "number": 1279,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "chetan-rns",
-        "avatar_url": "https://avatars.githubusercontent.com/u/21128732?u=4c36eed8613d77ab5740609fa73286ab4945e169\u0026v=4"
-      },
-      "created_at": "2026-11-30T11:44:58Z",
-      "updated_at": "2026-11-30T11:56:28Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "fix: deliver a refresh to an application without annotations in autonomous mode",
       "url": "https://github.com/argoproj-labs/argocd-agent/pull/1280",
       "number": 1280,
@@ -3385,15 +3362,15 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-02T17:15:09Z",
-      "updated_at": "2026-12-03T11:13:37Z",
+      "updated_at": "2026-12-03T15:45:48Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
-        "has_new_commits": true
+        "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
@@ -3412,58 +3389,6 @@
       },
       "created_at": "2026-12-02T17:15:14Z",
       "updated_at": "2026-12-03T12:00:52Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": true
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ]
-    },
-    {
-      "title": "build(deps): Bump redhat-actions/push-to-registry from 2.8 to 3",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1293",
-      "number": 1293,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-02T17:15:19Z",
-      "updated_at": "2026-12-03T12:00:31Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": true
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ]
-    },
-    {
-      "title": "build(deps): Bump actions/cache from 4.2.0 to 6.1.0",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1294",
-      "number": 1294,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-02T17:15:22Z",
-      "updated_at": "2026-12-03T11:16:06Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -6278,12 +6203,36 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-04T15:04:25Z",
+    "since": "2026-09-04T16:04:41Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 169,
+        "reviews": 170,
         "prs": [
+          {
+            "title": "build(deps): Bump actions/cache from 4.2.0 to 6.1.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1294",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1294,
+            "author": "dependabot",
+            "engaged_at": "2026-12-03T15:45:23Z"
+          },
+          {
+            "title": "build(deps): Bump redhat-actions/push-to-registry from 2.8 to 3",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1293",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1293,
+            "author": "dependabot",
+            "engaged_at": "2026-12-03T15:40:34Z"
+          },
+          {
+            "title": "fix: add guards for a nil event and queue shutdown in processRecvQueue",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1279",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1279,
+            "author": "chetan-rns",
+            "engaged_at": "2026-12-03T15:22:31Z"
+          },
           {
             "title": "fix: stop closing terminal data channels on teardown",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1268",
@@ -6339,22 +6288,6 @@
             "number": 1292,
             "author": "dependabot",
             "engaged_at": "2026-12-03T11:46:23Z"
-          },
-          {
-            "title": "build(deps): Bump redhat-actions/push-to-registry from 2.8 to 3",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1293",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1293,
-            "author": "dependabot",
-            "engaged_at": "2026-12-03T11:45:56Z"
-          },
-          {
-            "title": "build(deps): Bump actions/cache from 4.2.0 to 6.1.0",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1294",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1294,
-            "author": "dependabot",
-            "engaged_at": "2026-12-03T11:15:00Z"
           },
           {
             "title": "build(deps): Bump github/codeql-action/analyze from 4.39.4 to 4.39.5",
@@ -11670,8 +11603,32 @@
       },
       {
         "login": "aali309",
-        "reviews": 49,
+        "reviews": 51,
         "prs": [
+          {
+            "title": "fix: CVE-2026-78659 HTTP/2 trailer header memory exhaustion",
+            "url": "https://github.com/redhat-developer/gitops-backend/pull/77",
+            "repo": "redhat-developer/gitops-backend",
+            "number": 77,
+            "author": "keithchong",
+            "engaged_at": "2026-12-03T15:51:38Z"
+          },
+          {
+            "title": "fix: Healthy icon and Sync icon color should be green (#12270)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/368",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 368,
+            "author": "keithchong",
+            "engaged_at": "2026-12-03T15:49:30Z"
+          },
+          {
+            "title": "feat: align ImageUpdater pages with prototypes",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/349",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 349,
+            "author": "dkarpele",
+            "engaged_at": "2026-12-03T15:45:11Z"
+          },
           {
             "title": "fix: Argo CD Link uses ApplicationSet Webhook Route (#10452)",
             "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/366",
@@ -11751,14 +11708,6 @@
             "number": 357,
             "author": "keithchong",
             "engaged_at": "2026-11-27T17:57:15Z"
-          },
-          {
-            "title": "feat: align ImageUpdater pages with prototypes",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/349",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 349,
-            "author": "dkarpele",
-            "engaged_at": "2026-11-27T15:59:49Z"
           },
           {
             "title": "chore(deps): bump image-updater from 1.5.0 to 1.5.1",
