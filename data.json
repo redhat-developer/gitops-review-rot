@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:06:31.29255876Z",
+  "generated_at": "2026-12-03T11:06:53.25000053Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1874,7 +1874,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/34443651?u=73a97604db6687fcb859258572a183ba9fcc8bb2\u0026v=4"
       },
       "created_at": "2026-11-25T07:54:37Z",
-      "updated_at": "2026-12-03T08:53:45Z",
+      "updated_at": "2026-12-03T10:55:21Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2327,14 +2327,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
       },
       "created_at": "2026-12-03T09:37:02Z",
-      "updated_at": "2026-12-03T09:39:03Z",
+      "updated_at": "2026-12-03T10:42:15Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 0,
-        "approved_count": 0,
+        "count": 1,
+        "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -6189,14 +6189,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/34443651?u=73a97604db6687fcb859258572a183ba9fcc8bb2\u0026v=4"
       },
       "created_at": "2026-11-27T19:33:53Z",
-      "updated_at": "2026-12-03T00:12:45Z",
+      "updated_at": "2026-12-03T10:23:36Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 2,
-        "approved_count": 1,
+        "count": 3,
+        "approved_count": 2,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -6303,11 +6303,11 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-04T10:04:22Z",
+    "since": "2026-09-04T11:04:26Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 161,
+        "reviews": 160,
         "prs": [
           {
             "title": "chore(coderabbit): Extend reviews to new branch pattern",
@@ -7588,14 +7588,6 @@
             "number": 1231,
             "author": "Rizwana777",
             "engaged_at": "2026-09-10T15:11:31Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.1 to 3.5.2 and ghcr.io/dexidp/dex from 2.45.0 to 2.45.1",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1275",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1275,
-            "author": "chengfang",
-            "engaged_at": "2026-09-04T10:41:20Z"
           }
         ]
       },
@@ -8551,8 +8543,16 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 116,
+        "reviews": 117,
         "prs": [
+          {
+            "title": "[v1.22] test(e2e): pin the sidecar test image instead of fedora:latest",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1627",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1627,
+            "author": "openshift-cherrypick-robot",
+            "engaged_at": "2026-12-03T10:42:15Z"
+          },
           {
             "title": "Update sidecar image for 1-070 test",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1553",
@@ -12705,8 +12705,16 @@
       },
       {
         "login": "anandf",
-        "reviews": 30,
+        "reviews": 31,
         "prs": [
+          {
+            "title": "fix: stop no-op updates on every reconcile",
+            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2433",
+            "repo": "argoproj-labs/argocd-operator",
+            "number": 2433,
+            "author": "anandrkskd",
+            "engaged_at": "2026-12-03T10:23:36Z"
+          },
           {
             "title": "bump(deps): force parse5 \u003e=8.1.1 for CVE-2026-133245",
             "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/353",
