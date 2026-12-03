@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:08:21.313108301Z",
+  "generated_at": "2026-12-03T10:06:31.29255876Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2318,6 +2318,31 @@
       ]
     },
     {
+      "title": "[v1.22] test(e2e): pin the sidecar test image instead of fedora:latest",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1627",
+      "number": 1627,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "openshift-cherrypick-robot",
+        "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
+      },
+      "created_at": "2026-12-03T09:37:02Z",
+      "updated_at": "2026-12-03T09:39:03Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "needs-ok-to-test"
+      ]
+    },
+    {
       "title": "feat: Add helm charts for principal",
       "url": "https://github.com/argoproj-labs/argocd-agent/pull/512",
       "number": 512,
@@ -3504,6 +3529,29 @@
         "dependencies",
         "github_actions"
       ]
+    },
+    {
+      "title": "feat: deprecate principal's --require-client-certs config",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1296",
+      "number": 1296,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "jparsai",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63054462?u=0e71050b9ab69fa1912cebaf197ad66db3f9f422\u0026v=4"
+      },
+      "created_at": "2026-12-03T09:24:20Z",
+      "updated_at": "2026-12-03T09:54:44Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     },
     {
       "title": "Add OAuth support. It is need for access to Azure CR",
@@ -6255,7 +6303,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-04T09:06:04Z",
+    "since": "2026-09-04T10:04:22Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -13149,8 +13197,16 @@
       },
       {
         "login": "varshab1210",
-        "reviews": 22,
+        "reviews": 23,
         "prs": [
+          {
+            "title": "test(e2e): pin the sidecar test image instead of fedora:latest",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1503",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1503,
+            "author": "AdamSaleh",
+            "engaged_at": "2026-12-03T09:36:18Z"
+          },
           {
             "title": "chore(deps): bump image-updater from 1.5.0 to 1.5.1",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1589",
