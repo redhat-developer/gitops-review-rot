@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:08:58.471270018Z",
+  "generated_at": "2026-12-03T13:09:13.727319714Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1488,19 +1488,18 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-10-29T19:14:47Z",
-      "updated_at": "2026-12-02T09:43:23Z",
+      "updated_at": "2026-12-03T12:22:48Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
         "approved_count": 0,
-        "has_new_commits": false
+        "has_new_commits": true
       },
       "unresolved_conversations": 0,
       "labels": [
-        "needs-rebase",
         "ok-to-test",
         "dependencies",
         "go"
@@ -1849,13 +1848,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
       },
       "created_at": "2026-11-23T18:40:13Z",
-      "updated_at": "2026-11-24T10:55:50Z",
+      "updated_at": "2026-12-03T12:11:32Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
@@ -1964,33 +1963,6 @@
         "has_new_commits": false
       },
       "unresolved_conversations": 1,
-      "labels": [
-        "ok-to-test",
-        "dependencies",
-        "go"
-      ]
-    },
-    {
-      "title": "chore(deps): bump github.com/operator-framework/api in /",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1599",
-      "number": 1599,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-11-25T11:06:29Z",
-      "updated_at": "2026-11-30T13:59:20Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
       "labels": [
         "ok-to-test",
         "dependencies",
@@ -2330,7 +2302,7 @@
       "updated_at": "2026-12-03T10:42:15Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -3090,15 +3062,15 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/21128732?u=4c36eed8613d77ab5740609fa73286ab4945e169\u0026v=4"
       },
       "created_at": "2026-11-16T10:33:15Z",
-      "updated_at": "2026-11-19T13:02:55Z",
+      "updated_at": "2026-12-03T12:55:39Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
-        "has_new_commits": true
+        "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": []
@@ -3366,14 +3338,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/58906848?u=19a7582d3c5cf3c15f3af3c9356069c7d5117430\u0026v=4"
       },
       "created_at": "2026-11-30T13:30:27Z",
-      "updated_at": "2026-12-01T12:14:03Z",
+      "updated_at": "2026-12-03T12:18:38Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
-        "approved_count": 0,
+        "count": 2,
+        "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -3464,7 +3436,7 @@
       "updated_at": "2026-12-03T12:00:52Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 1,
@@ -3490,7 +3462,7 @@
       "updated_at": "2026-12-03T12:00:31Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -3516,7 +3488,7 @@
       "updated_at": "2026-12-03T11:16:06Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -3539,7 +3511,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-02T17:16:00Z",
-      "updated_at": "2026-12-03T12:04:23Z",
+      "updated_at": "2026-12-03T12:07:58Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "PENDING",
@@ -6301,16 +6273,63 @@
         "dependencies",
         "go"
       ]
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-04T12:06:49Z",
+    "since": "2026-09-04T13:06:43Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 165,
+        "reviews": 167,
         "prs": [
+          {
+            "title": "fix: disconnect an agent's previous stream when it reconnects",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1231",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1231,
+            "author": "chetan-rns",
+            "engaged_at": "2026-12-03T12:55:39Z"
+          },
+          {
+            "title": "chore(deps): bump github.com/operator-framework/api in /",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1478",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1478,
+            "author": "dependabot",
+            "engaged_at": "2026-12-03T12:18:45Z"
+          },
+          {
+            "title": "fix: prevent deletion of unrelated RBAC during namespaceManagement cleanup",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1587",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1587,
+            "author": "Rizwana777",
+            "engaged_at": "2026-12-03T12:11:31Z"
+          },
           {
             "title": "build(deps): Bump taiki-e/install-action from 2.69.10 to 2.90.11",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1295",
@@ -6990,14 +7009,6 @@
             "number": 1481,
             "author": "dependabot",
             "engaged_at": "2026-10-30T14:21:46Z"
-          },
-          {
-            "title": "chore(deps): bump github.com/operator-framework/api in /",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1478",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1478,
-            "author": "dependabot",
-            "engaged_at": "2026-10-29T20:34:16Z"
           },
           {
             "title": "chore(deps): bump github.com/argoproj/argo-cd/v3 v3.3.12 -\u003e v3.3.18 to fix CVE-2026-55797",
@@ -8585,8 +8596,16 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 117,
+        "reviews": 118,
         "prs": [
+          {
+            "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30965",
+            "repo": "argoproj/argo-cd",
+            "number": 30965,
+            "author": "blakepettersson",
+            "engaged_at": "2026-12-03T12:49:52Z"
+          },
           {
             "title": "[v1.22] test(e2e): pin the sidecar test image instead of fedora:latest",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1627",
@@ -13001,8 +13020,16 @@
       },
       {
         "login": "chetan-rns",
-        "reviews": 30,
+        "reviews": 31,
         "prs": [
+          {
+            "title": "fix: deliver a refresh to an application without annotations in autonomous mode",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1280",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1280,
+            "author": "alex00010",
+            "engaged_at": "2026-12-03T12:18:38Z"
+          },
           {
             "title": "fix: send GPG key delete event to agents when ConfigMap was deleted before they connected",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1245",
