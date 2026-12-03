@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:08:44.93325191Z",
+  "generated_at": "2026-12-03T09:08:21.313108301Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1610,29 +1610,6 @@
       ]
     },
     {
-      "title": "test(e2e): pin the sidecar test image instead of fedora:latest",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1503",
-      "number": 1503,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "AdamSaleh",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1478202?v=4"
-      },
-      "created_at": "2026-11-05T14:02:47Z",
-      "updated_at": "2026-12-02T18:30:42Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "PENDING",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 1,
-      "labels": []
-    },
-    {
       "title": "cherry-pick: test: KinD E2E (for v1.22)",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1525",
       "number": 1525,
@@ -1706,31 +1683,6 @@
       "labels": [
         "kind/enhancement",
         "needs-ok-to-test"
-      ]
-    },
-    {
-      "title": "Update sidecar image for 1-070 test",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1553",
-      "number": 1553,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "varshab1210",
-        "avatar_url": "https://avatars.githubusercontent.com/u/60093147?u=6957230fa810734013212d32ccdc6fd13c659775\u0026v=4"
-      },
-      "created_at": "2026-11-13T11:08:49Z",
-      "updated_at": "2026-11-16T10:15:40Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "PENDING",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/failing-test"
       ]
     },
     {
@@ -1922,10 +1874,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/34443651?u=73a97604db6687fcb859258572a183ba9fcc8bb2\u0026v=4"
       },
       "created_at": "2026-11-25T07:54:37Z",
-      "updated_at": "2026-12-02T12:11:26Z",
+      "updated_at": "2026-12-03T08:53:45Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 3,
@@ -3134,17 +3086,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/63054462?u=0e71050b9ab69fa1912cebaf197ad66db3f9f422\u0026v=4"
       },
       "created_at": "2026-11-19T05:52:55Z",
-      "updated_at": "2026-11-19T13:57:58Z",
+      "updated_at": "2026-12-03T08:08:24Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
-        "has_new_commits": true
+        "has_new_commits": false
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 1,
       "labels": []
     },
     {
@@ -6303,7 +6255,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-04T08:06:48Z",
+    "since": "2026-09-04T09:06:04Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -8554,6 +8506,14 @@
         "reviews": 116,
         "prs": [
           {
+            "title": "Update sidecar image for 1-070 test",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1553",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1553,
+            "author": "varshab1210",
+            "engaged_at": "2026-12-03T08:45:13Z"
+          },
+          {
             "title": "test(e2e): pin the sidecar test image instead of fedora:latest",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1503",
             "repo": "redhat-developer/gitops-operator",
@@ -8776,14 +8736,6 @@
             "number": 1571,
             "author": "jgwest",
             "engaged_at": "2026-11-18T10:47:53Z"
-          },
-          {
-            "title": "Update sidecar image for 1-070 test",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1553",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1553,
-            "author": "varshab1210",
-            "engaged_at": "2026-11-16T10:15:40Z"
           },
           {
             "title": "Update to latest commit of argo-rollouts-manager 'b9d5c7863c95df6d0e49d0fd7395db5c7d265a14'",
@@ -12951,8 +12903,16 @@
       },
       {
         "login": "chetan-rns",
-        "reviews": 29,
+        "reviews": 30,
         "prs": [
+          {
+            "title": "fix: send GPG key delete event to agents when ConfigMap was deleted before they connected",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1245",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1245,
+            "author": "jparsai",
+            "engaged_at": "2026-12-03T08:08:24Z"
+          },
           {
             "title": "fix(principal): do not crash on proxy responses when the proxy is disabled",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1277",
