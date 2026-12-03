@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:09:13.727319714Z",
+  "generated_at": "2026-12-03T14:07:51.064742289Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1488,7 +1488,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-10-29T19:14:47Z",
-      "updated_at": "2026-12-03T12:22:48Z",
+      "updated_at": "2026-12-03T13:42:19Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "PENDING",
@@ -1772,7 +1772,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-11-19T09:51:17Z",
-      "updated_at": "2026-12-03T11:09:58Z",
+      "updated_at": "2026-12-03T13:20:59Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1782,7 +1782,7 @@
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 3,
+      "unresolved_conversations": 2,
       "labels": [
         "kind/cleanup"
       ]
@@ -1848,17 +1848,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
       },
       "created_at": "2026-11-23T18:40:13Z",
-      "updated_at": "2026-12-03T12:11:32Z",
+      "updated_at": "2026-12-03T13:56:56Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
         "approved_count": 0,
-        "has_new_commits": false
+        "has_new_commits": true
       },
-      "unresolved_conversations": 3,
+      "unresolved_conversations": 2,
       "labels": [
         "kind/bug"
       ]
@@ -3085,17 +3085,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
       },
       "created_at": "2026-11-17T11:26:20Z",
-      "updated_at": "2026-11-26T07:46:58Z",
+      "updated_at": "2026-12-03T13:33:37Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 2,
+        "count": 3,
         "approved_count": 0,
         "has_new_commits": false
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -3108,15 +3108,15 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/63054462?u=0e71050b9ab69fa1912cebaf197ad66db3f9f422\u0026v=4"
       },
       "created_at": "2026-11-19T05:52:55Z",
-      "updated_at": "2026-12-03T08:08:24Z",
+      "updated_at": "2026-12-03T13:51:59Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
         "approved_count": 0,
-        "has_new_commits": false
+        "has_new_commits": true
       },
       "unresolved_conversations": 1,
       "labels": []
@@ -3514,7 +3514,7 @@
       "updated_at": "2026-12-03T12:07:58Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -6300,12 +6300,20 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-04T13:06:43Z",
+    "since": "2026-09-04T14:05:36Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 167,
+        "reviews": 168,
         "prs": [
+          {
+            "title": "feat: improve Application CR annotation syncing",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1234",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1234,
+            "author": "Rizwana777",
+            "engaged_at": "2026-12-03T13:33:37Z"
+          },
           {
             "title": "fix: disconnect an agent's previous stream when it reconnects",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1231",
@@ -8599,6 +8607,14 @@
         "reviews": 118,
         "prs": [
           {
+            "title": "feat: support depth flag in repocreds",
+            "url": "https://github.com/argoproj/argo-cd/pull/27318",
+            "repo": "argoproj/argo-cd",
+            "number": 27318,
+            "author": "fm1ck3y",
+            "engaged_at": "2026-12-03T13:23:31Z"
+          },
+          {
             "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
             "url": "https://github.com/argoproj/argo-cd/pull/30965",
             "repo": "argoproj/argo-cd",
@@ -9285,14 +9301,6 @@
             "number": 1293,
             "author": "dependabot",
             "engaged_at": "2026-10-02T05:12:56Z"
-          },
-          {
-            "title": "feat: support depth flag in repocreds",
-            "url": "https://github.com/argoproj/argo-cd/pull/27318",
-            "repo": "argoproj/argo-cd",
-            "number": 27318,
-            "author": "fm1ck3y",
-            "engaged_at": "2026-09-30T12:46:58Z"
           },
           {
             "title": "fix: GITOPS-10904 ArgoCD removes unmanaged labels on resources, post upgrade to GitOps v1.21",
