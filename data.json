@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:07:18.586329676Z",
+  "generated_at": "2026-12-04T17:05:49.973868698Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2461,10 +2461,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/229764955?v=4"
       },
       "created_at": "2026-12-04T10:40:48Z",
-      "updated_at": "2026-12-04T11:06:10Z",
+      "updated_at": "2026-12-04T16:44:37Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -2486,10 +2486,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/60603980?v=4"
       },
       "created_at": "2026-12-04T10:56:15Z",
-      "updated_at": "2026-12-04T11:02:41Z",
+      "updated_at": "2026-12-04T16:53:52Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -3743,6 +3743,29 @@
         "dependencies",
         "github_actions"
       ]
+    },
+    {
+      "title": "fix: verify principal’s SPIFFE ID against the agent's allowlist",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1304",
+      "number": 1304,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "jparsai",
+        "avatar_url": "https://avatars.githubusercontent.com/u/63054462?u=0e71050b9ab69fa1912cebaf197ad66db3f9f422\u0026v=4"
+      },
+      "created_at": "2026-12-04T16:14:30Z",
+      "updated_at": "2026-12-04T16:45:22Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     },
     {
       "title": "Add OAuth support. It is need for access to Azure CR",
@@ -6471,7 +6494,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-05T16:05:11Z",
+    "since": "2026-09-05T17:03:37Z",
     "reviewers": [
       {
         "login": "jgwest",
