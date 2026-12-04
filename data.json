@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:06:40.711574279Z",
+  "generated_at": "2026-12-04T12:07:26.636787491Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2461,15 +2461,15 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/229764955?v=4"
       },
       "created_at": "2026-12-04T10:40:48Z",
-      "updated_at": "2026-12-04T11:01:02Z",
+      "updated_at": "2026-12-04T11:06:10Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
-        "approved_count": 0,
-        "has_new_commits": true
+        "approved_count": 1,
+        "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
@@ -2486,7 +2486,32 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/60603980?v=4"
       },
       "created_at": "2026-12-04T10:56:15Z",
-      "updated_at": "2026-12-04T10:58:47Z",
+      "updated_at": "2026-12-04T11:02:41Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/failing-test"
+      ]
+    },
+    {
+      "title": "tests: Fix tests for 1.23 RC",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1640",
+      "number": 1640,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "varshab1210",
+        "avatar_url": "https://avatars.githubusercontent.com/u/60093147?u=6957230fa810734013212d32ccdc6fd13c659775\u0026v=4"
+      },
+      "created_at": "2026-12-04T11:23:49Z",
+      "updated_at": "2026-12-04T11:26:10Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -6419,7 +6444,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-05T11:04:34Z",
+    "since": "2026-09-05T12:05:19Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -12981,7 +13006,7 @@
             "repo": "redhat-developer/gitops-operator",
             "number": 1638,
             "author": "akhilnittala",
-            "engaged_at": "2026-12-04T10:46:40Z"
+            "engaged_at": "2026-12-04T11:06:10Z"
           },
           {
             "title": "fix(helm): use configured proxy for Azure ACR workload identity auth (cherry-pick #29675 for 3.5)",
