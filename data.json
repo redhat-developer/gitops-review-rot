@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:06:34.588886365Z",
+  "generated_at": "2026-12-04T23:06:18.316025077Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -3794,7 +3794,7 @@
       "labels": []
     },
     {
-      "title": "fix: include agent name hash in prefixed name for autonomous mode app projects",
+      "title": "fix: include agent name hash in prefixed name for autonomous mode app projects to prevent collisions",
       "url": "https://github.com/argoproj-labs/argocd-agent/pull/1305",
       "number": 1305,
       "repo": "argoproj-labs/argocd-agent",
@@ -3803,7 +3803,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/60888380?u=35d9149c895e3350a68dd328a1d7e7ad2ffd8862\u0026v=4"
       },
       "created_at": "2026-12-04T19:42:54Z",
-      "updated_at": "2026-12-04T21:34:50Z",
+      "updated_at": "2026-12-04T22:27:52Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -3811,9 +3811,9 @@
       "reviews": {
         "count": 1,
         "approved_count": 0,
-        "has_new_commits": false
+        "has_new_commits": true
       },
-      "unresolved_conversations": 3,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -6543,7 +6543,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-05T22:04:31Z",
+    "since": "2026-09-05T23:04:19Z",
     "reviewers": [
       {
         "login": "jgwest",
