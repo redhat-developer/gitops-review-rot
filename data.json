@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:07:26.636787491Z",
+  "generated_at": "2026-12-04T13:05:56.231756119Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2511,18 +2511,19 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/60093147?u=6957230fa810734013212d32ccdc6fd13c659775\u0026v=4"
       },
       "created_at": "2026-12-04T11:23:49Z",
-      "updated_at": "2026-12-04T11:26:10Z",
+      "updated_at": "2026-12-04T12:47:48Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
+        "lgtm",
         "kind/failing-test"
       ]
     },
@@ -6444,7 +6445,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-05T12:05:19Z",
+    "since": "2026-09-05T13:03:46Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -14266,8 +14267,16 @@
       },
       {
         "login": "trdoyle81",
-        "reviews": 3,
+        "reviews": 4,
         "prs": [
+          {
+            "title": "tests: Fix tests for 1.23 RC",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1640",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1640,
+            "author": "varshab1210",
+            "engaged_at": "2026-12-04T12:47:42Z"
+          },
           {
             "title": "[release-1.23] v1.23- Fix test failures in BeforeSuite",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1620",
