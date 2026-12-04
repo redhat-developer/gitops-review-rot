@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:30:10.468155306Z",
+  "generated_at": "2026-12-04T02:09:26.230945488Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2336,7 +2336,7 @@
       "updated_at": "2026-12-03T22:26:42Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -2388,6 +2388,32 @@
       },
       "created_at": "2026-12-04T01:20:15Z",
       "updated_at": "2026-12-04T01:23:02Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "needs-ok-to-test",
+        "kind/cleanup"
+      ]
+    },
+    {
+      "title": "chore(e2e): Use DeferCleanup for namespace cleanup kept in spec variables in sequential tests",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1635",
+      "number": 1635,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "Gabrielandre02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
+      },
+      "created_at": "2026-12-04T01:26:52Z",
+      "updated_at": "2026-12-04T01:27:05Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -3034,7 +3060,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-05T19:41:34Z",
-      "updated_at": "2026-11-27T01:24:53Z",
+      "updated_at": "2026-12-04T01:46:04Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -3218,17 +3244,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-20T16:39:13Z",
-      "updated_at": "2026-11-25T00:57:17Z",
+      "updated_at": "2026-12-04T01:49:30Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
         "approved_count": 0,
-        "has_new_commits": false
+        "has_new_commits": true
       },
-      "unresolved_conversations": 1,
+      "unresolved_conversations": 4,
       "labels": []
     },
     {
@@ -6971,34 +6997,11 @@
       },
       "unresolved_conversations": 6,
       "labels": []
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-05T01:28:12Z",
+    "since": "2026-09-05T02:07:20Z",
     "reviewers": [
       {
         "login": "jgwest",
