@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:07:53.676647834Z",
+  "generated_at": "2026-12-04T10:06:43.932198073Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2266,33 +2266,6 @@
       ]
     },
     {
-      "title": "chore(deps): bump github.com/argoproj-labs/gitops-promoter from 0.35.1 to 0.51.0",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1629",
-      "number": 1629,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-03T22:19:31Z",
-      "updated_at": "2026-12-03T22:19:48Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "needs-ok-to-test",
-        "dependencies",
-        "go"
-      ]
-    },
-    {
       "title": "chore(deps): bump github.com/golang-jwt/jwt/v5 in /argocd-operator",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1630",
       "number": 1630,
@@ -2302,19 +2275,19 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-03T22:19:35Z",
-      "updated_at": "2026-12-03T22:22:02Z",
+      "updated_at": "2026-12-04T09:20:52Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
-        "needs-ok-to-test",
+        "ok-to-test",
         "dependencies",
         "go"
       ]
@@ -2410,19 +2383,19 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-04T01:20:15Z",
-      "updated_at": "2026-12-04T01:23:02Z",
+      "updated_at": "2026-12-04T09:22:09Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
-        "needs-ok-to-test",
+        "ok-to-test",
         "kind/cleanup"
       ]
     },
@@ -2436,19 +2409,19 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-04T01:26:52Z",
-      "updated_at": "2026-12-04T01:27:05Z",
+      "updated_at": "2026-12-04T09:22:46Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
-        "needs-ok-to-test",
+        "ok-to-test",
         "kind/cleanup"
       ]
     },
@@ -2476,6 +2449,32 @@
       "labels": [
         "kind/enhancement",
         "needs-ok-to-test"
+      ]
+    },
+    {
+      "title": "[release-1.23] fix(tls): let gitops-plugin httpd start on FIPS clusters",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1637",
+      "number": 1637,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "AdamSaleh",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1478202?v=4"
+      },
+      "created_at": "2026-12-04T09:25:33Z",
+      "updated_at": "2026-12-04T09:31:05Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/bug",
+        "do-not-merge/work-in-progress"
       ]
     },
     {
@@ -3491,84 +3490,6 @@
       "labels": []
     },
     {
-      "title": "build(deps): Bump github/codeql-action/analyze from 4.39.4 to 4.39.5",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1291",
-      "number": 1291,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-02T17:15:09Z",
-      "updated_at": "2026-12-03T15:45:48Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ]
-    },
-    {
-      "title": "build(deps): Bump softprops/action-gh-release from 2.6.1 to 3.0.5",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1292",
-      "number": 1292,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-02T17:15:14Z",
-      "updated_at": "2026-12-03T12:00:52Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": true
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ]
-    },
-    {
-      "title": "build(deps): Bump taiki-e/install-action from 2.69.10 to 2.90.11",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1295",
-      "number": 1295,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-02T17:16:00Z",
-      "updated_at": "2026-12-03T12:07:58Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": true
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ]
-    },
-    {
       "title": "feat: deprecate principal's --require-client-certs config",
       "url": "https://github.com/argoproj-labs/argocd-agent/pull/1296",
       "number": 1296,
@@ -3592,29 +3513,6 @@
       "labels": []
     },
     {
-      "title": "chore: switch from taiki-e/install-action to bash script",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1297",
-      "number": 1297,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "jgwest",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7594762?u=cc2e94a7b0179ab5da214f8065544c403343bb61\u0026v=4"
-      },
-      "created_at": "2026-12-03T16:06:46Z",
-      "updated_at": "2026-12-03T17:55:06Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
       "title": "build(deps): Bump github.com/golang-jwt/jwt/v5 from 5.3.1 to 5.4.0",
       "url": "https://github.com/argoproj-labs/argocd-agent/pull/1298",
       "number": 1298,
@@ -3624,10 +3522,36 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-03T17:13:24Z",
-      "updated_at": "2026-12-03T17:13:34Z",
+      "updated_at": "2026-12-04T09:19:54Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "go"
+      ]
+    },
+    {
+      "title": "build(deps): Bump anchore/sbom-action/download-syft from 0.24.3 to 0.24.4",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1299",
+      "number": 1299,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-04T09:15:19Z",
+      "updated_at": "2026-12-04T09:16:22Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 0,
@@ -3637,7 +3561,111 @@
       "unresolved_conversations": 0,
       "labels": [
         "dependencies",
-        "go"
+        "github_actions"
+      ]
+    },
+    {
+      "title": "build(deps): Bump amannn/action-semantic-pull-request from 5.5.3 to 6.1.4",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1300",
+      "number": 1300,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-04T09:15:22Z",
+      "updated_at": "2026-12-04T09:18:01Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
+    {
+      "title": "build(deps): Bump sigstore/cosign-installer from 4.1.3 to 4.1.4",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1301",
+      "number": 1301,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-04T09:15:27Z",
+      "updated_at": "2026-12-04T09:17:54Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
+    {
+      "title": "build(deps): Bump softprops/action-gh-release from 2.6.1 to 3.0.5",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1302",
+      "number": 1302,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-04T09:15:35Z",
+      "updated_at": "2026-12-04T09:18:08Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
+    {
+      "title": "build(deps): Bump peter-evans/create-pull-request from 8.1.0 to 8.1.3",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1303",
+      "number": 1303,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-04T09:16:07Z",
+      "updated_at": "2026-12-04T09:18:04Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "dependencies",
+        "github_actions"
       ]
     },
     {
@@ -6340,16 +6368,95 @@
         "dependencies",
         "go"
       ]
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-05T09:05:39Z",
+    "since": "2026-09-05T10:04:36Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 170,
+        "reviews": 174,
         "prs": [
+          {
+            "title": "chore(e2e): Use DeferCleanup for namespace cleanup kept in spec variables in sequential tests",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1635",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1635,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-04T09:22:41Z"
+          },
+          {
+            "title": "chore(e2e): Use DeferCleanup for the remaining cleanup in parallel tests",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1634",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1634,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-04T09:22:05Z"
+          },
+          {
+            "title": "chore(deps): bump github.com/golang-jwt/jwt/v5 in /argocd-operator",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1630",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1630,
+            "author": "dependabot",
+            "engaged_at": "2026-12-04T09:20:48Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/golang-jwt/jwt/v5 from 5.3.1 to 5.4.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1298",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1298,
+            "author": "dependabot",
+            "engaged_at": "2026-12-04T09:15:11Z"
+          },
+          {
+            "title": "build(deps): Bump softprops/action-gh-release from 2.6.1 to 3.0.5",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1292",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1292,
+            "author": "dependabot",
+            "engaged_at": "2026-12-04T09:14:49Z"
+          },
+          {
+            "title": "build(deps): Bump github/codeql-action/analyze from 4.39.4 to 4.39.5",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1291",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1291,
+            "author": "dependabot",
+            "engaged_at": "2026-12-04T09:14:09Z"
+          },
+          {
+            "title": "build(deps): Bump taiki-e/install-action from 2.69.10 to 2.90.11",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1295",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1295,
+            "author": "dependabot",
+            "engaged_at": "2026-12-04T09:13:27Z"
+          },
           {
             "title": "build(deps): Bump actions/cache from 4.2.0 to 6.1.0",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1294",
@@ -6413,30 +6520,6 @@
             "number": 1587,
             "author": "Rizwana777",
             "engaged_at": "2026-12-03T12:11:31Z"
-          },
-          {
-            "title": "build(deps): Bump taiki-e/install-action from 2.69.10 to 2.90.11",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1295",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1295,
-            "author": "dependabot",
-            "engaged_at": "2026-12-03T12:03:28Z"
-          },
-          {
-            "title": "build(deps): Bump softprops/action-gh-release from 2.6.1 to 3.0.5",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1292",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1292,
-            "author": "dependabot",
-            "engaged_at": "2026-12-03T11:46:23Z"
-          },
-          {
-            "title": "build(deps): Bump github/codeql-action/analyze from 4.39.4 to 4.39.5",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1291",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1291,
-            "author": "dependabot",
-            "engaged_at": "2026-12-03T11:12:26Z"
           },
           {
             "title": "chore(coderabbit): Extend reviews to new branch pattern",
