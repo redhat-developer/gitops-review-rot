@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:07:33.061638704Z",
+  "generated_at": "2026-12-07T17:06:06.322902198Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1745,7 +1745,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-11-19T09:51:17Z",
-      "updated_at": "2026-12-07T16:00:08Z",
+      "updated_at": "2026-12-07T16:20:17Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1822,10 +1822,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
       },
       "created_at": "2026-11-23T18:40:13Z",
-      "updated_at": "2026-12-07T14:11:34Z",
+      "updated_at": "2026-12-07T16:21:16Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 1,
@@ -1979,13 +1979,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7594762?u=cc2e94a7b0179ab5da214f8065544c403343bb61\u0026v=4"
       },
       "created_at": "2026-12-01T06:50:47Z",
-      "updated_at": "2026-12-01T06:57:19Z",
+      "updated_at": "2026-12-07T16:58:46Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
@@ -2004,13 +2004,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7594762?u=cc2e94a7b0179ab5da214f8065544c403343bb61\u0026v=4"
       },
       "created_at": "2026-12-01T06:54:11Z",
-      "updated_at": "2026-12-01T13:48:18Z",
+      "updated_at": "2026-12-07T16:40:49Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
@@ -2355,7 +2355,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-04T02:22:56Z",
-      "updated_at": "2026-12-04T02:26:12Z",
+      "updated_at": "2026-12-07T16:34:47Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2365,7 +2365,7 @@
         "approved_count": 0,
         "has_new_commits": false
       },
-      "unresolved_conversations": 1,
+      "unresolved_conversations": 0,
       "labels": [
         "kind/enhancement",
         "needs-ok-to-test"
@@ -3134,17 +3134,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-05T00:36:30Z",
-      "updated_at": "2026-12-04T02:17:54Z",
+      "updated_at": "2026-12-07T16:56:37Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 6,
+      "unresolved_conversations": 3,
       "labels": []
     },
     {
@@ -3157,17 +3157,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-05T17:47:59Z",
-      "updated_at": "2026-11-27T01:09:23Z",
+      "updated_at": "2026-12-07T16:46:14Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -3364,17 +3364,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-20T16:39:13Z",
-      "updated_at": "2026-12-04T01:49:30Z",
+      "updated_at": "2026-12-07T16:56:01Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 4,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -3617,17 +3617,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/60888380?u=35d9149c895e3350a68dd328a1d7e7ad2ffd8862\u0026v=4"
       },
       "created_at": "2026-12-04T19:42:54Z",
-      "updated_at": "2026-12-04T22:27:52Z",
+      "updated_at": "2026-12-07T17:00:35Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -7086,7 +7086,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-08T16:05:31Z",
+    "since": "2026-09-08T17:04:15Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -14791,6 +14791,44 @@
         ]
       },
       {
+        "login": "Rizwana777",
+        "reviews": 4,
+        "prs": [
+          {
+            "title": "chore: update Rollouts E2E test script [1.23]",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1617",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1617,
+            "author": "jgwest",
+            "engaged_at": "2026-12-07T16:58:46Z"
+          },
+          {
+            "title": "chore: update Rollouts E2E test script [master]",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1618",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1618,
+            "author": "jgwest",
+            "engaged_at": "2026-12-07T16:40:49Z"
+          },
+          {
+            "title": "fix(dex): Added support to rotate serviceaccount token as projected volume mount and not requiring a dex server restart (#2377) (#2386)",
+            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2398",
+            "repo": "argoproj-labs/argocd-operator",
+            "number": 2398,
+            "author": "anandf",
+            "engaged_at": "2026-09-25T14:54:56Z"
+          },
+          {
+            "title": "fix(dex): Added support to rotate serviceaccount token as projected volume mount and not requiring a dex server restart",
+            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2377",
+            "repo": "argoproj-labs/argocd-operator",
+            "number": 2377,
+            "author": "anandf",
+            "engaged_at": "2026-09-18T05:35:52Z"
+          }
+        ]
+      },
+      {
         "login": "kuci-JK",
         "reviews": 4,
         "prs": [
@@ -14923,28 +14961,6 @@
             "number": 1268,
             "author": "anandrkskd",
             "engaged_at": "2026-10-01T11:21:33Z"
-          }
-        ]
-      },
-      {
-        "login": "Rizwana777",
-        "reviews": 2,
-        "prs": [
-          {
-            "title": "fix(dex): Added support to rotate serviceaccount token as projected volume mount and not requiring a dex server restart (#2377) (#2386)",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2398",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2398,
-            "author": "anandf",
-            "engaged_at": "2026-09-25T14:54:56Z"
-          },
-          {
-            "title": "fix(dex): Added support to rotate serviceaccount token as projected volume mount and not requiring a dex server restart",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2377",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2377,
-            "author": "anandf",
-            "engaged_at": "2026-09-18T05:35:52Z"
           }
         ]
       },
