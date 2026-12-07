@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:06:25.433421195Z",
+  "generated_at": "2026-12-07T12:07:39.685884695Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -6961,10 +6961,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/81048645?v=4"
       },
       "created_at": "2026-08-03T11:33:34Z",
-      "updated_at": "2026-12-07T10:54:29Z",
+      "updated_at": "2026-12-07T11:20:14Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 3,
@@ -7113,34 +7113,11 @@
       },
       "unresolved_conversations": 6,
       "labels": []
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-08T11:04:28Z",
+    "since": "2026-09-08T12:05:44Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -10450,7 +10427,7 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 114,
+        "reviews": 113,
         "prs": [
           {
             "title": "feat: support depth flag in repocreds (#27317)",
@@ -11355,14 +11332,6 @@
             "number": 1283,
             "author": "alkakumari016",
             "engaged_at": "2026-09-08T12:29:58Z"
-          },
-          {
-            "title": "fix: implement the defined but unconsumed `spec.tls.ca.secretName` field",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2356",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2356,
-            "author": "dkarpele",
-            "engaged_at": "2026-09-08T11:21:51Z"
           }
         ]
       },
@@ -13940,7 +13909,7 @@
       },
       {
         "login": "chetan-rns",
-        "reviews": 31,
+        "reviews": 28,
         "prs": [
           {
             "title": "fix: send GPG key delete event to agents when ConfigMap was deleted before they connected",
@@ -14165,30 +14134,6 @@
             "number": 1076,
             "author": "jparsai",
             "engaged_at": "2026-09-09T07:58:48Z"
-          },
-          {
-            "title": "build(deps): Bump google.golang.org/grpc from 1.83.1 to 1.83.2",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1093",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1093,
-            "author": "dependabot",
-            "engaged_at": "2026-09-08T11:27:18Z"
-          },
-          {
-            "title": "build(deps): Bump github.com/sirupsen/logrus from 1.10.1 to 1.10.2",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1091",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1091,
-            "author": "dependabot",
-            "engaged_at": "2026-09-08T11:26:31Z"
-          },
-          {
-            "title": "OCPBUGS-120843: Preserve non-OLM component image defaults when bundle CSV values are missing",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1277",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1277,
-            "author": "Pratik-Redhat-Tech",
-            "engaged_at": "2026-09-08T11:18:46Z"
           }
         ]
       },
@@ -14509,116 +14454,6 @@
         ]
       },
       {
-        "login": "akhilnittala",
-        "reviews": 13,
-        "prs": [
-          {
-            "title": "fix: stop no-op updates on every reconcile",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2433",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2433,
-            "author": "anandrkskd",
-            "engaged_at": "2026-12-01T11:44:04Z"
-          },
-          {
-            "title": "fix(argocd): stop no-op updates on every reconcile",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1591",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1591,
-            "author": "anandrkskd",
-            "engaged_at": "2026-12-01T11:43:47Z"
-          },
-          {
-            "title": "test(dex): use an unknown TLS group in the unsupported curves case",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1569",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1569,
-            "author": "Gabrielandre02",
-            "engaged_at": "2026-11-18T03:30:35Z"
-          },
-          {
-            "title": "Go runtime auto-tuning GOMEMLIMIT/GOMAXPROCS for application-controller",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1468",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1468,
-            "author": "nmirasch",
-            "engaged_at": "2026-10-28T07:05:01Z"
-          },
-          {
-            "title": "chore(deps): bump image-updater from 1.3.0 to 1.4.0 and argocd from 3.5.5 to 3.5.6",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1446",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1446,
-            "author": "chengfang",
-            "engaged_at": "2026-10-22T10:04:58Z"
-          },
-          {
-            "title": "fix: fix namespaceSelectors of the NetworkPolicies argocd components",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1318",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1318,
-            "author": "alkakumari016",
-            "engaged_at": "2026-09-29T08:57:24Z"
-          },
-          {
-            "title": "fix: omit nonResourceURLs from namespaced Roles",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1278",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1278,
-            "author": "alkakumari016",
-            "engaged_at": "2026-09-29T06:39:16Z"
-          },
-          {
-            "title": "fix(dex): fetching changes for mounting dex sa token as projected volume mount",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1322",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1322,
-            "author": "anandf",
-            "engaged_at": "2026-09-29T06:37:34Z"
-          },
-          {
-            "title": "fix(dex): Added support to rotate serviceaccount token as projected volume mount and not requiring a dex server restart (#2377) (#2386)",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2398",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2398,
-            "author": "anandf",
-            "engaged_at": "2026-09-25T06:34:24Z"
-          },
-          {
-            "title": "fix(dex): fetching changes for mounting dex sa token as projected volume mount",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1305",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1305,
-            "author": "anandf",
-            "engaged_at": "2026-09-21T13:06:42Z"
-          },
-          {
-            "title": "feat(dex): Add support for kubernetes storage for dex to avoid session invalidation on dex ServiceAccount token rotation",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2339",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2339,
-            "author": "anandf",
-            "engaged_at": "2026-09-09T14:49:27Z"
-          },
-          {
-            "title": "fix: updated otel version to v1.44.0 for fixing CVE-2026-41178",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1283",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1283,
-            "author": "alkakumari016",
-            "engaged_at": "2026-09-08T12:39:05Z"
-          },
-          {
-            "title": "fix: replace non-expiring metrics monitor SA token with TokenRequest",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1215",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1215,
-            "author": "tzprograms",
-            "engaged_at": "2026-09-08T11:30:32Z"
-          }
-        ]
-      },
-      {
         "login": "jparsai",
         "reviews": 13,
         "prs": [
@@ -14729,6 +14564,108 @@
         ]
       },
       {
+        "login": "akhilnittala",
+        "reviews": 12,
+        "prs": [
+          {
+            "title": "fix: stop no-op updates on every reconcile",
+            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2433",
+            "repo": "argoproj-labs/argocd-operator",
+            "number": 2433,
+            "author": "anandrkskd",
+            "engaged_at": "2026-12-01T11:44:04Z"
+          },
+          {
+            "title": "fix(argocd): stop no-op updates on every reconcile",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1591",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1591,
+            "author": "anandrkskd",
+            "engaged_at": "2026-12-01T11:43:47Z"
+          },
+          {
+            "title": "test(dex): use an unknown TLS group in the unsupported curves case",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1569",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1569,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-18T03:30:35Z"
+          },
+          {
+            "title": "Go runtime auto-tuning GOMEMLIMIT/GOMAXPROCS for application-controller",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1468",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1468,
+            "author": "nmirasch",
+            "engaged_at": "2026-10-28T07:05:01Z"
+          },
+          {
+            "title": "chore(deps): bump image-updater from 1.3.0 to 1.4.0 and argocd from 3.5.5 to 3.5.6",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1446",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1446,
+            "author": "chengfang",
+            "engaged_at": "2026-10-22T10:04:58Z"
+          },
+          {
+            "title": "fix: fix namespaceSelectors of the NetworkPolicies argocd components",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1318",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1318,
+            "author": "alkakumari016",
+            "engaged_at": "2026-09-29T08:57:24Z"
+          },
+          {
+            "title": "fix: omit nonResourceURLs from namespaced Roles",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1278",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1278,
+            "author": "alkakumari016",
+            "engaged_at": "2026-09-29T06:39:16Z"
+          },
+          {
+            "title": "fix(dex): fetching changes for mounting dex sa token as projected volume mount",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1322",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1322,
+            "author": "anandf",
+            "engaged_at": "2026-09-29T06:37:34Z"
+          },
+          {
+            "title": "fix(dex): Added support to rotate serviceaccount token as projected volume mount and not requiring a dex server restart (#2377) (#2386)",
+            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2398",
+            "repo": "argoproj-labs/argocd-operator",
+            "number": 2398,
+            "author": "anandf",
+            "engaged_at": "2026-09-25T06:34:24Z"
+          },
+          {
+            "title": "fix(dex): fetching changes for mounting dex sa token as projected volume mount",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1305",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1305,
+            "author": "anandf",
+            "engaged_at": "2026-09-21T13:06:42Z"
+          },
+          {
+            "title": "feat(dex): Add support for kubernetes storage for dex to avoid session invalidation on dex ServiceAccount token rotation",
+            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2339",
+            "repo": "argoproj-labs/argocd-operator",
+            "number": 2339,
+            "author": "anandf",
+            "engaged_at": "2026-09-09T14:49:27Z"
+          },
+          {
+            "title": "fix: updated otel version to v1.44.0 for fixing CVE-2026-41178",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1283",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1283,
+            "author": "alkakumari016",
+            "engaged_at": "2026-09-08T12:39:05Z"
+          }
+        ]
+      },
+      {
         "login": "cjcocokrisp",
         "reviews": 8,
         "prs": [
@@ -14803,20 +14740,20 @@
         "reviews": 6,
         "prs": [
           {
+            "title": "feat: Expose API server warnings in Argo CD UI",
+            "url": "https://github.com/argoproj/argo-cd/pull/28849",
+            "repo": "argoproj/argo-cd",
+            "number": 28849,
+            "author": "toVersus",
+            "engaged_at": "2026-12-07T11:13:45Z"
+          },
+          {
             "title": "feat(appset): add replicas to be able to scale applicationset from argocd CR",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1583",
             "repo": "redhat-developer/gitops-operator",
             "number": 1583,
             "author": "ranakan19",
             "engaged_at": "2026-12-04T23:53:11Z"
-          },
-          {
-            "title": "feat: Expose API server warnings in Argo CD UI",
-            "url": "https://github.com/argoproj/argo-cd/pull/28849",
-            "repo": "argoproj/argo-cd",
-            "number": 28849,
-            "author": "toVersus",
-            "engaged_at": "2026-12-01T12:39:17Z"
           },
           {
             "title": "Add UI test for Monitoring observibility and test harness",
