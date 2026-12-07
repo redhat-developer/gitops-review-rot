@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:05:55.104411083Z",
+  "generated_at": "2026-12-07T22:06:23.896258637Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1928,7 +1928,7 @@
       "updated_at": "2026-12-07T15:55:57Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -2248,10 +2248,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-03T22:26:28Z",
-      "updated_at": "2026-12-07T15:54:05Z",
+      "updated_at": "2026-12-07T21:36:50Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 1,
@@ -3273,17 +3273,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
       },
       "created_at": "2026-11-17T11:26:20Z",
-      "updated_at": "2026-12-07T20:59:32Z",
+      "updated_at": "2026-12-07T21:08:38Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 3,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 9,
+      "unresolved_conversations": 7,
       "labels": []
     },
     {
@@ -6509,29 +6509,6 @@
       "labels": []
     },
     {
-      "title": "feat: Application dependencies",
-      "url": "https://github.com/argoproj/argo-cd/pull/15280",
-      "number": 15280,
-      "repo": "argoproj/argo-cd",
-      "author": {
-        "login": "jannfis",
-        "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
-      },
-      "created_at": "2023-08-29T17:45:49Z",
-      "updated_at": "2026-07-10T02:50:55Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": null,
-      "size": null,
-      "reviews": {
-        "count": 16,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 18,
-      "labels": []
-    },
-    {
       "title": "docs: Proposal for managing cluster secrets outside argocd namespace",
       "url": "https://github.com/argoproj/argo-cd/pull/16490",
       "number": 16490,
@@ -6541,7 +6518,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/21128732?u=4c36eed8613d77ab5740609fa73286ab4945e169\u0026v=4"
       },
       "created_at": "2023-11-30T09:12:37Z",
-      "updated_at": "2026-12-07T19:50:04Z",
+      "updated_at": "2026-12-07T21:56:09Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6552,29 +6529,6 @@
         "has_new_commits": false
       },
       "unresolved_conversations": 1,
-      "labels": []
-    },
-    {
-      "title": "feat: [WIP] Based on 15731: AppSet UI Support ",
-      "url": "https://github.com/argoproj/argo-cd/pull/16801",
-      "number": 16801,
-      "repo": "argoproj/argo-cd",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2024-01-09T22:49:46Z",
-      "updated_at": "2025-09-04T13:33:29Z",
-      "is_draft": true,
-      "is_automated": false,
-      "ci_status": null,
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -7194,7 +7148,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-08T21:03:53Z",
+    "since": "2026-09-08T22:04:27Z",
     "reviewers": [
       {
         "login": "jgwest",
