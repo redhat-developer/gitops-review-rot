@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:06:37.830475662Z",
+  "generated_at": "2026-12-07T21:05:55.104411083Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2031,7 +2031,7 @@
       "updated_at": "2026-12-07T14:13:12Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -2546,6 +2546,31 @@
       "unresolved_conversations": 0,
       "labels": [
         "kind/enhancement"
+      ]
+    },
+    {
+      "title": "fix(image-updater): per-namespace Role/RoleBinding names clash with apps-in-any-namespace RBAC.",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1648",
+      "number": 1648,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "dkarpele",
+        "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
+      },
+      "created_at": "2026-12-07T20:25:44Z",
+      "updated_at": "2026-12-07T20:40:03Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 2,
+      "labels": [
+        "kind/bug"
       ]
     },
     {
@@ -3248,17 +3273,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
       },
       "created_at": "2026-11-17T11:26:20Z",
-      "updated_at": "2026-12-07T18:24:47Z",
+      "updated_at": "2026-12-07T20:59:32Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 3,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 15,
+      "unresolved_conversations": 9,
       "labels": []
     },
     {
@@ -3478,17 +3503,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/63054462?u=0e71050b9ab69fa1912cebaf197ad66db3f9f422\u0026v=4"
       },
       "created_at": "2026-12-01T06:18:57Z",
-      "updated_at": "2026-12-07T19:27:33Z",
+      "updated_at": "2026-12-07T20:20:31Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
-        "has_new_commits": true
+        "has_new_commits": false
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 7,
       "labels": []
     },
     {
@@ -7169,12 +7194,20 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-08T20:04:40Z",
+    "since": "2026-09-08T21:03:53Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 179,
+        "reviews": 180,
         "prs": [
+          {
+            "title": "feat: create cluster secrets with shared client cert",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1285",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1285,
+            "author": "jparsai",
+            "engaged_at": "2026-12-07T20:20:31Z"
+          },
           {
             "title": "chore(deps): bump github.com/operator-framework/api in /",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1478",
