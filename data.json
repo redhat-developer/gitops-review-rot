@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:09:05.437571487Z",
+  "generated_at": "2026-12-07T07:09:01.095044374Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2472,31 +2472,6 @@
       "labels": [
         "kind/enhancement",
         "needs-ok-to-test"
-      ]
-    },
-    {
-      "title": "Skipping Curve Preferences for console plugin when deployed in FIPS Enabled Cluster",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1638",
-      "number": 1638,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "akhilnittala",
-        "avatar_url": "https://avatars.githubusercontent.com/u/229764955?v=4"
-      },
-      "created_at": "2026-12-04T10:40:48Z",
-      "updated_at": "2026-12-04T16:44:37Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/bug"
       ]
     },
     {
@@ -6566,7 +6541,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-08T06:07:13Z",
+    "since": "2026-09-08T07:07:08Z",
     "reviewers": [
       {
         "login": "jgwest",
