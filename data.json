@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:07:08.586981708Z",
+  "generated_at": "2026-12-07T14:07:54.351692262Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2107,7 +2107,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/32438959?u=fe451e4f44637ed6a3a7b117f7ef286e40f664ec\u0026v=4"
       },
       "created_at": "2026-12-02T11:56:02Z",
-      "updated_at": "2026-12-02T12:03:05Z",
+      "updated_at": "2026-12-07T13:04:22Z",
       "is_draft": true,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2237,31 +2237,6 @@
         "kind/failing-ci",
         "kind/failing-test",
         "kind/cleanup"
-      ]
-    },
-    {
-      "title": "[v1.22] test(e2e): pin the sidecar test image instead of fedora:latest",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1627",
-      "number": 1627,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "openshift-cherrypick-robot",
-        "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
-      },
-      "created_at": "2026-12-03T09:37:02Z",
-      "updated_at": "2026-12-07T10:36:04Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "ok-to-test"
       ]
     },
     {
@@ -4860,10 +4835,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/8530854?v=4"
       },
       "created_at": "2026-11-18T09:59:23Z",
-      "updated_at": "2026-12-07T13:00:18Z",
+      "updated_at": "2026-12-07T13:04:51Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -4931,7 +4906,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/30810249?v=4"
       },
       "created_at": "2026-11-26T19:50:24Z",
-      "updated_at": "2026-11-29T16:33:34Z",
+      "updated_at": "2026-12-07T13:22:02Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6334,6 +6309,29 @@
       "labels": []
     },
     {
+      "title": "docs: correct ApplicationSet controller image defaults and env variable",
+      "url": "https://github.com/argoproj-labs/argocd-operator/pull/2435",
+      "number": 2435,
+      "repo": "argoproj-labs/argocd-operator",
+      "author": {
+        "login": "atiasadir",
+        "avatar_url": "https://avatars.githubusercontent.com/u/30810249?v=4"
+      },
+      "created_at": "2026-12-07T13:19:34Z",
+      "updated_at": "2026-12-07T13:24:35Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 2,
+      "labels": []
+    },
+    {
       "title": "fixes for Openshift deployment",
       "url": "https://github.com/argoproj-labs/argo-rollouts-manager/pull/89",
       "number": 89,
@@ -7140,7 +7138,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-08T13:05:10Z",
+    "since": "2026-09-08T14:05:48Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -11352,7 +11350,7 @@
       },
       {
         "login": "svghadi",
-        "reviews": 79,
+        "reviews": 78,
         "prs": [
           {
             "title": "Skipping Curve Preferences for console plugin when deployed in FIPS Enabled Cluster",
@@ -11977,14 +11975,6 @@
             "number": 1283,
             "author": "alkakumari016",
             "engaged_at": "2026-09-09T10:03:43Z"
-          },
-          {
-            "title": "Feat: Downstream pull-secret-propagation xKS",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1274",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1274,
-            "author": "anandrkskd",
-            "engaged_at": "2026-09-08T13:09:54Z"
           }
         ]
       },
