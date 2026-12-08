@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:06:36.971961782Z",
+  "generated_at": "2026-12-08T21:06:04.846074971Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -403,14 +403,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
       },
       "created_at": "2026-12-08T15:55:31Z",
-      "updated_at": "2026-12-08T19:24:48Z",
+      "updated_at": "2026-12-08T20:17:26Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
-        "approved_count": 1,
+        "count": 2,
+        "approved_count": 2,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -2174,7 +2174,7 @@
       "updated_at": "2026-12-08T16:37:33Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -2221,7 +2221,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-12-07T20:25:44Z",
-      "updated_at": "2026-12-08T19:57:14Z",
+      "updated_at": "2026-12-08T20:46:32Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -3069,7 +3069,7 @@
       "updated_at": "2026-12-08T19:22:49Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 3,
@@ -6180,7 +6180,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-09T20:04:31Z",
+    "since": "2026-09-09T21:04:01Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -11724,8 +11724,16 @@
       },
       {
         "login": "aali309",
-        "reviews": 51,
+        "reviews": 52,
         "prs": [
+          {
+            "title": "fix: CVE: golang.org/x/net/html: DoS via HTML input (#12133)",
+            "url": "https://github.com/redhat-developer/gitops-backend/pull/78",
+            "repo": "redhat-developer/gitops-backend",
+            "number": 78,
+            "author": "keithchong",
+            "engaged_at": "2026-12-08T20:17:26Z"
+          },
           {
             "title": "fix: CVE-2026-78659 HTTP/2 trailer header memory exhaustion",
             "url": "https://github.com/redhat-developer/gitops-backend/pull/77",
