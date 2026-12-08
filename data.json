@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:06:55.655800364Z",
+  "generated_at": "2026-12-08T16:07:50.409672562Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -388,6 +388,29 @@
       "reviews": {
         "count": 2,
         "approved_count": 2,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix: CVE: golang.org/x/net/html: DoS via HTML input (#12133)",
+      "url": "https://github.com/redhat-developer/gitops-backend/pull/78",
+      "number": 78,
+      "repo": "redhat-developer/gitops-backend",
+      "author": {
+        "login": "keithchong",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
+      },
+      "created_at": "2026-12-08T15:55:31Z",
+      "updated_at": "2026-12-08T15:57:05Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -2214,31 +2237,6 @@
       ]
     },
     {
-      "title": "[v1.22] fix: no-op updates in argocd reconciler (bump argocd-operator)",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1649",
-      "number": 1649,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "anandrkskd",
-        "avatar_url": "https://avatars.githubusercontent.com/u/34443651?u=73a97604db6687fcb859258572a183ba9fcc8bb2\u0026v=4"
-      },
-      "created_at": "2026-12-08T06:06:59Z",
-      "updated_at": "2026-12-08T12:36:33Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "PENDING",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/bug"
-      ]
-    },
-    {
       "title": "[release-1.23] fix(argocd): stop no-op updates on every reconcile (#1591) ",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1650",
       "number": 1650,
@@ -2273,17 +2271,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/229764955?v=4"
       },
       "created_at": "2026-12-08T11:17:45Z",
-      "updated_at": "2026-12-08T12:10:06Z",
+      "updated_at": "2026-12-08T15:47:35Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 0,
-        "approved_count": 0,
+        "count": 1,
+        "approved_count": 1,
         "has_new_commits": false
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 1,
       "labels": [
         "kind/bug"
       ]
@@ -2348,14 +2346,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
       },
       "created_at": "2026-12-08T13:50:08Z",
-      "updated_at": "2026-12-08T13:50:20Z",
+      "updated_at": "2026-12-08T15:55:06Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
       "reviews": {
-        "count": 0,
-        "approved_count": 0,
+        "count": 1,
+        "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -3068,17 +3066,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
       },
       "created_at": "2026-11-17T11:26:20Z",
-      "updated_at": "2026-12-08T13:52:04Z",
+      "updated_at": "2026-12-08T15:35:41Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 3,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 8,
+      "unresolved_conversations": 7,
       "labels": []
     },
     {
@@ -3117,7 +3115,7 @@
       "updated_at": "2026-12-08T14:39:21Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 2,
@@ -3272,7 +3270,7 @@
       "repo": "argoproj-labs/argocd-agent",
       "author": {
         "login": "alex00010",
-        "avatar_url": "https://avatars.githubusercontent.com/u/58906848?u=19a7582d3c5cf3c15f3af3c9356069c7d5117430\u0026v=4"
+        "avatar_url": "https://avatars.githubusercontent.com/u/58906848?u=24892b5bca4a3da77b7dd013932a424665fafbfd\u0026v=4"
       },
       "created_at": "2026-11-30T13:30:27Z",
       "updated_at": "2026-12-08T14:15:43Z",
@@ -3402,58 +3400,6 @@
       },
       "unresolved_conversations": 0,
       "labels": []
-    },
-    {
-      "title": "build(deps): Bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc from 1.47.0 to 1.48.0",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1307",
-      "number": 1307,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-07T17:12:08Z",
-      "updated_at": "2026-12-08T14:09:06Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "go"
-      ]
-    },
-    {
-      "title": "build(deps): Bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.47.0 to 1.48.0",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1310",
-      "number": 1310,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-07T17:12:23Z",
-      "updated_at": "2026-12-08T14:10:33Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "go"
-      ]
     },
     {
       "title": "Add OAuth support. It is need for access to Azure CR",
@@ -6842,12 +6788,28 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-09T15:04:53Z",
+    "since": "2026-09-09T16:05:48Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 182,
+        "reviews": 184,
         "prs": [
+          {
+            "title": "build(deps): Bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.47.0 to 1.48.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1310",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1310,
+            "author": "dependabot",
+            "engaged_at": "2026-12-08T15:39:59Z"
+          },
+          {
+            "title": "build(deps): Bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc from 1.47.0 to 1.48.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1307",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1307,
+            "author": "dependabot",
+            "engaged_at": "2026-12-08T15:39:35Z"
+          },
           {
             "title": "build(deps): Bump go.opentelemetry.io/otel/trace from 1.47.0 to 1.48.0",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1309",
@@ -11206,8 +11168,24 @@
       },
       {
         "login": "svghadi",
-        "reviews": 77,
+        "reviews": 79,
         "prs": [
+          {
+            "title": "Skipping Curve Preferences for Redis HA Proxy when deployed in FIPS Enabled Cluster",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1651",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1651,
+            "author": "akhilnittala",
+            "engaged_at": "2026-12-08T15:47:39Z"
+          },
+          {
+            "title": "Fix for dex init container crashing with OOMKilled when copying binary",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1654",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1654,
+            "author": "anandf",
+            "engaged_at": "2026-12-08T15:39:03Z"
+          },
           {
             "title": "fix(argocd): stop no-op updates on every reconcile",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1591",
