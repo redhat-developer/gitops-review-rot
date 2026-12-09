@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:08:32.796344805Z",
+  "generated_at": "2026-12-09T10:07:45.404403708Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1262,7 +1262,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/21159051?u=5814ed47c0636690f5de4857daa27eb98a4cf3ec\u0026v=4"
       },
       "created_at": "2026-10-06T22:46:23Z",
-      "updated_at": "2026-11-10T20:13:37Z",
+      "updated_at": "2026-12-09T09:09:21Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -1517,20 +1517,20 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-13T01:24:51Z",
-      "updated_at": "2026-11-27T00:59:07Z",
+      "updated_at": "2026-12-09T09:10:37Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
         "kind/enhancement",
-        "needs-ok-to-test"
+        "ok-to-test"
       ]
     },
     {
@@ -1543,20 +1543,20 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-13T22:47:39Z",
-      "updated_at": "2026-12-04T01:14:15Z",
+      "updated_at": "2026-12-09T09:10:01Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
         "kind/bug",
-        "needs-ok-to-test"
+        "ok-to-test"
       ]
     },
     {
@@ -2050,20 +2050,20 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/55805868?u=f1630fb9936e524cb2676a2d68ace8aa9ebbe6ed\u0026v=4"
       },
       "created_at": "2026-12-04T18:19:07Z",
-      "updated_at": "2026-12-08T19:05:57Z",
+      "updated_at": "2026-12-09T09:09:42Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
         "approved_count": 0,
-        "has_new_commits": true
+        "has_new_commits": false
       },
       "unresolved_conversations": 1,
       "labels": [
         "kind/enhancement",
-        "needs-ok-to-test"
+        "ok-to-test"
       ]
     },
     {
@@ -2236,7 +2236,7 @@
         "approved_count": 1,
         "has_new_commits": false
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 1,
       "labels": [
         "kind/enhancement"
       ]
@@ -2281,20 +2281,20 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
       },
       "created_at": "2026-12-09T08:26:30Z",
-      "updated_at": "2026-12-09T08:51:59Z",
+      "updated_at": "2026-12-09T09:06:30Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
         "lgtm",
-        "needs-ok-to-test",
+        "ok-to-test",
         "kind/failing-test"
       ]
     },
@@ -4825,6 +4825,29 @@
       ]
     },
     {
+      "title": "feat: annotations for pr-writeback configuration",
+      "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1988",
+      "number": 1988,
+      "repo": "argoproj-labs/argocd-image-updater",
+      "author": {
+        "login": "Baegi",
+        "avatar_url": "https://avatars.githubusercontent.com/u/8530854?v=4"
+      },
+      "created_at": "2026-12-09T09:37:51Z",
+      "updated_at": "2026-12-09T10:00:00Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": true
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "[WIP] ci: Run CI e2e tests on operator installed via OLM",
       "url": "https://github.com/argoproj-labs/argocd-operator/pull/970",
       "number": 970,
@@ -6772,7 +6795,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-10T09:06:42Z",
+    "since": "2026-09-10T10:05:49Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -8254,8 +8277,32 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 132,
+        "reviews": 134,
         "prs": [
+          {
+            "title": "feat(server): support disabling the Swagger UI through .spec.cmdParams",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1551",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1551,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-09T09:10:32Z"
+          },
+          {
+            "title": "fix(applicationset): roll out the controller when tokenRef strict mode changes",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1561",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1561,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-09T09:09:56Z"
+          },
+          {
+            "title": "feat(promoter): Support custom CA trust for SCM and Git connections",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1643",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1643,
+            "author": "Jaydee94",
+            "engaged_at": "2026-12-09T09:09:38Z"
+          },
           {
             "title": "[release-1.23] tests: Fix tests for 1.23 RC",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1655",
@@ -8367,14 +8414,6 @@
             "number": 1631,
             "author": "dependabot",
             "engaged_at": "2026-12-08T12:33:01Z"
-          },
-          {
-            "title": "feat(promoter): Support custom CA trust for SCM and Git connections",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1643",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1643,
-            "author": "Jaydee94",
-            "engaged_at": "2026-12-08T12:23:33Z"
           },
           {
             "title": "tests: Fix tests for 1.23 RC",
