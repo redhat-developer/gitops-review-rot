@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:06:11.992452179Z",
+  "generated_at": "2026-12-09T14:07:54.525705108Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -982,17 +982,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-11-30T17:18:53Z",
-      "updated_at": "2026-11-30T19:53:04Z",
+      "updated_at": "2026-12-09T13:55:37Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
-        "has_new_commits": true
+        "has_new_commits": false
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 1,
       "labels": []
     },
     {
@@ -1624,7 +1624,7 @@
       "updated_at": "2026-12-09T12:49:30Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 1,
@@ -2036,31 +2036,6 @@
       ]
     },
     {
-      "title": "tests: Backport test secret masking (1.22)",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1644",
-      "number": 1644,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "olivergondza",
-        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
-      },
-      "created_at": "2026-12-07T08:26:37Z",
-      "updated_at": "2026-12-07T14:07:35Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 1,
-      "labels": [
-        "kind/enhancement"
-      ]
-    },
-    {
       "title": "chore(deps): Update go to pick latest security updates (1.21)",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1646",
       "number": 1646,
@@ -2106,31 +2081,6 @@
         "has_new_commits": false
       },
       "unresolved_conversations": 2,
-      "labels": [
-        "kind/bug"
-      ]
-    },
-    {
-      "title": "[release-1.23] fix(argocd): stop no-op updates on every reconcile (#1591) ",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1650",
-      "number": 1650,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "anandrkskd",
-        "avatar_url": "https://avatars.githubusercontent.com/u/34443651?u=73a97604db6687fcb859258572a183ba9fcc8bb2\u0026v=4"
-      },
-      "created_at": "2026-12-08T06:42:39Z",
-      "updated_at": "2026-12-08T12:23:48Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
       "labels": [
         "kind/bug"
       ]
@@ -2195,7 +2145,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
       },
       "created_at": "2026-12-08T13:50:08Z",
-      "updated_at": "2026-12-09T12:17:23Z",
+      "updated_at": "2026-12-09T13:13:54Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2203,7 +2153,7 @@
       "reviews": {
         "count": 1,
         "approved_count": 1,
-        "has_new_commits": true
+        "has_new_commits": false
       },
       "unresolved_conversations": 0,
       "labels": [
@@ -2277,19 +2227,44 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
       },
       "created_at": "2026-12-09T12:50:49Z",
-      "updated_at": "2026-12-09T12:58:05Z",
+      "updated_at": "2026-12-09T13:12:52Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 1,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "needs-ok-to-test"
+      ]
+    },
+    {
+      "title": "Skipping Curve Preferences for Redis HA Proxy when deployed in FIPS Enabled Cluster",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1658",
+      "number": 1658,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "akhilnittala",
+        "avatar_url": "https://avatars.githubusercontent.com/u/229764955?v=4"
+      },
+      "created_at": "2026-12-09T13:28:03Z",
+      "updated_at": "2026-12-09T13:33:31Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 0,
         "approved_count": 0,
         "has_new_commits": false
       },
-      "unresolved_conversations": 0,
+      "unresolved_conversations": 1,
       "labels": [
-        "needs-ok-to-test"
+        "kind/bug"
       ]
     },
     {
@@ -2762,7 +2737,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
       },
       "created_at": "2026-10-02T21:54:47Z",
-      "updated_at": "2026-12-02T20:03:35Z",
+      "updated_at": "2026-12-09T13:05:29Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2972,7 +2947,7 @@
       "updated_at": "2026-12-09T13:02:28Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -3038,10 +3013,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/1692490?v=4"
       },
       "created_at": "2026-11-20T13:26:02Z",
-      "updated_at": "2026-12-08T14:39:21Z",
+      "updated_at": "2026-12-09T14:03:14Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
@@ -6129,7 +6104,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-10T13:04:12Z",
+    "since": "2026-09-10T14:05:49Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -10501,8 +10476,40 @@
       },
       {
         "login": "svghadi",
-        "reviews": 80,
+        "reviews": 83,
         "prs": [
+          {
+            "title": "tests: Backport test secret masking (1.22)",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1644",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1644,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-09T13:15:16Z"
+          },
+          {
+            "title": "[release-1.23] fix(argocd): stop no-op updates on every reconcile (#1591) ",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1650",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1650,
+            "author": "anandrkskd",
+            "engaged_at": "2026-12-09T13:14:21Z"
+          },
+          {
+            "title": "Fix for dex init container crashing with OOMKilled when copying binary",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1654",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1654,
+            "author": "anandf",
+            "engaged_at": "2026-12-09T13:13:54Z"
+          },
+          {
+            "title": "[release-1.23] test: generate the Git server SSH key as ECDSA P-256, not Ed25519",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1657",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1657,
+            "author": "openshift-cherrypick-robot",
+            "engaged_at": "2026-12-09T13:12:52Z"
+          },
           {
             "title": "fix: CVE-2026-78659 HTTP/2 trailer header memory exhaustion",
             "url": "https://github.com/redhat-developer/gitops-backend/pull/77",
@@ -10526,14 +10533,6 @@
             "number": 1651,
             "author": "akhilnittala",
             "engaged_at": "2026-12-08T15:47:39Z"
-          },
-          {
-            "title": "Fix for dex init container crashing with OOMKilled when copying binary",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1654",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1654,
-            "author": "anandf",
-            "engaged_at": "2026-12-08T15:39:03Z"
           },
           {
             "title": "fix(argocd): stop no-op updates on every reconcile",
@@ -12525,8 +12524,16 @@
       },
       {
         "login": "keithchong",
-        "reviews": 40,
+        "reviews": 41,
         "prs": [
+          {
+            "title": "feat: ArgoCD instances list and detail pages",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/364",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 364,
+            "author": "dkarpele",
+            "engaged_at": "2026-12-09T13:55:36Z"
+          },
           {
             "title": "feat: Expose API server warnings in Argo CD UI",
             "url": "https://github.com/argoproj/argo-cd/pull/28849",
