@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:07:38.411165815Z",
+  "generated_at": "2026-12-09T13:06:11.992452179Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1621,10 +1621,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-11-19T09:51:17Z",
-      "updated_at": "2026-12-09T10:48:59Z",
+      "updated_at": "2026-12-09T12:49:30Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
@@ -2061,31 +2061,6 @@
       ]
     },
     {
-      "title": "Skipping Curve Preferences for console plugin when deployed in FIPS Enabled Cluster",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1645",
-      "number": 1645,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "akhilnittala",
-        "avatar_url": "https://avatars.githubusercontent.com/u/229764955?v=4"
-      },
-      "created_at": "2026-12-07T08:55:56Z",
-      "updated_at": "2026-12-08T16:37:33Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 2,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/bug"
-      ]
-    },
-    {
       "title": "chore(deps): Update go to pick latest security updates (1.21)",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1646",
       "number": 1646,
@@ -2220,7 +2195,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
       },
       "created_at": "2026-12-08T13:50:08Z",
-      "updated_at": "2026-12-09T09:00:59Z",
+      "updated_at": "2026-12-09T12:17:23Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2250,14 +2225,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
       },
       "created_at": "2026-12-09T08:26:30Z",
-      "updated_at": "2026-12-09T09:06:30Z",
+      "updated_at": "2026-12-09T12:15:42Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 2,
-        "approved_count": 0,
+        "count": 3,
+        "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -2265,6 +2240,56 @@
         "lgtm",
         "ok-to-test",
         "kind/failing-test"
+      ]
+    },
+    {
+      "title": "fix 1-037 appset test",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1656",
+      "number": 1656,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "varshab1210",
+        "avatar_url": "https://avatars.githubusercontent.com/u/60093147?u=6957230fa810734013212d32ccdc6fd13c659775\u0026v=4"
+      },
+      "created_at": "2026-12-09T12:05:22Z",
+      "updated_at": "2026-12-09T12:14:43Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 1,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/failing-test"
+      ]
+    },
+    {
+      "title": "[release-1.23] test: generate the Git server SSH key as ECDSA P-256, not Ed25519",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1657",
+      "number": 1657,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "openshift-cherrypick-robot",
+        "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
+      },
+      "created_at": "2026-12-09T12:50:49Z",
+      "updated_at": "2026-12-09T12:58:05Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "needs-ok-to-test"
       ]
     },
     {
@@ -2944,7 +2969,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/21128732?u=4c36eed8613d77ab5740609fa73286ab4945e169\u0026v=4"
       },
       "created_at": "2026-11-16T10:33:15Z",
-      "updated_at": "2026-12-09T11:57:34Z",
+      "updated_at": "2026-12-09T13:02:28Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2954,7 +2979,7 @@
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 1,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -4803,10 +4828,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/8530854?v=4"
       },
       "created_at": "2026-12-09T09:37:51Z",
-      "updated_at": "2026-12-09T12:01:42Z",
+      "updated_at": "2026-12-09T12:31:54Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -6077,11 +6102,34 @@
         "dependencies",
         "go"
       ]
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-10T12:05:32Z",
+    "since": "2026-09-10T13:04:12Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -7563,8 +7611,16 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 134,
+        "reviews": 135,
         "prs": [
+          {
+            "title": "fix 1-037 appset test",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1656",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1656,
+            "author": "varshab1210",
+            "engaged_at": "2026-12-09T12:14:42Z"
+          },
           {
             "title": "feat(server): support disabling the Swagger UI through .spec.cmdParams",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1551",
@@ -12795,8 +12851,24 @@
       },
       {
         "login": "anandf",
-        "reviews": 32,
+        "reviews": 34,
         "prs": [
+          {
+            "title": "Skipping Curve Preferences for console plugin when deployed in FIPS Enabled Cluster",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1645",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1645,
+            "author": "akhilnittala",
+            "engaged_at": "2026-12-09T12:21:10Z"
+          },
+          {
+            "title": "[release-1.23] tests: Fix tests for 1.23 RC",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1655",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1655,
+            "author": "openshift-cherrypick-robot",
+            "engaged_at": "2026-12-09T12:15:42Z"
+          },
           {
             "title": "Skipping Curve Preferences for console plugin when deployed in FIPS Enabled Cluster",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1638",
@@ -13274,6 +13346,14 @@
         "reviews": 22,
         "prs": [
           {
+            "title": "test: generate the Git server SSH key as ECDSA P-256, not Ed25519",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1317",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1317,
+            "author": "AdamSaleh",
+            "engaged_at": "2026-12-09T12:50:06Z"
+          },
+          {
             "title": "test(e2e): pin the sidecar test image instead of fedora:latest",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1503",
             "repo": "redhat-developer/gitops-operator",
@@ -13384,14 +13464,6 @@
             "number": 1316,
             "author": "trdoyle81",
             "engaged_at": "2026-10-21T06:05:47Z"
-          },
-          {
-            "title": "test: generate the Git server SSH key as ECDSA P-256, not Ed25519",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1317",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1317,
-            "author": "AdamSaleh",
-            "engaged_at": "2026-10-16T05:50:06Z"
           },
           {
             "title": "test updates for 1.22.2 release",
