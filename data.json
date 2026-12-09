@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:07:19.409319095Z",
+  "generated_at": "2026-12-09T04:07:22.734942824Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -369,52 +369,6 @@
         "needs-ok-to-test",
         "needs-rebase"
       ]
-    },
-    {
-      "title": "fix: CVE-2026-78659 HTTP/2 trailer header memory exhaustion",
-      "url": "https://github.com/redhat-developer/gitops-backend/pull/77",
-      "number": 77,
-      "repo": "redhat-developer/gitops-backend",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2026-12-01T09:48:55Z",
-      "updated_at": "2026-12-08T22:54:39Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 2,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix: CVE: golang.org/x/net/html: DoS via HTML input (#12133)",
-      "url": "https://github.com/redhat-developer/gitops-backend/pull/78",
-      "number": 78,
-      "repo": "redhat-developer/gitops-backend",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2026-12-08T15:55:31Z",
-      "updated_at": "2026-12-08T22:02:29Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 2,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     },
     {
       "title": "WIP Prototype multicluster sdk",
@@ -2258,31 +2212,6 @@
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
-      "labels": [
-        "kind/bug"
-      ]
-    },
-    {
-      "title": "Skipping Curve Preferences for Redis HA Proxy when deployed in FIPS Enabled Cluster",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1651",
-      "number": 1651,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "akhilnittala",
-        "avatar_url": "https://avatars.githubusercontent.com/u/229764955?v=4"
-      },
-      "created_at": "2026-12-08T11:17:45Z",
-      "updated_at": "2026-12-08T17:07:59Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 1,
       "labels": [
         "kind/bug"
       ]
@@ -6181,7 +6110,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-10T03:05:20Z",
+    "since": "2026-09-10T04:05:27Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -10521,8 +10450,24 @@
       },
       {
         "login": "svghadi",
-        "reviews": 79,
+        "reviews": 80,
         "prs": [
+          {
+            "title": "fix: CVE-2026-78659 HTTP/2 trailer header memory exhaustion",
+            "url": "https://github.com/redhat-developer/gitops-backend/pull/77",
+            "repo": "redhat-developer/gitops-backend",
+            "number": 77,
+            "author": "keithchong",
+            "engaged_at": "2026-12-09T03:30:27Z"
+          },
+          {
+            "title": "fix: CVE: golang.org/x/net/html: DoS via HTML input (#12133)",
+            "url": "https://github.com/redhat-developer/gitops-backend/pull/78",
+            "repo": "redhat-developer/gitops-backend",
+            "number": 78,
+            "author": "keithchong",
+            "engaged_at": "2026-12-09T03:30:09Z"
+          },
           {
             "title": "Skipping Curve Preferences for Redis HA Proxy when deployed in FIPS Enabled Cluster",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1651",
@@ -11146,14 +11091,6 @@
             "number": 1286,
             "author": "olivergondza",
             "engaged_at": "2026-09-14T03:38:52Z"
-          },
-          {
-            "title": "Test fix: Update argocd and helm versions in validate_toolchain test",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1281",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1281,
-            "author": "varshab1210",
-            "engaged_at": "2026-09-10T03:53:13Z"
           }
         ]
       },
