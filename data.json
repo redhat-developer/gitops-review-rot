@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:06:01.995741077Z",
+  "generated_at": "2026-12-10T00:11:11.753569187Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1858,7 +1858,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56743004?u=3222329a3b1c66ff034ce7e0d4fbca2285ea848e\u0026v=4"
       },
       "created_at": "2026-12-02T21:22:31Z",
-      "updated_at": "2026-12-03T20:13:19Z",
+      "updated_at": "2026-12-09T23:38:52Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1873,6 +1873,7 @@
         "kind/bug",
         "kind/documentation",
         "kind/enhancement",
+        "needs-rebase",
         "do-not-merge/hold",
         "kind/failing-ci",
         "kind/failing-test",
@@ -6173,7 +6174,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-10T23:04:08Z",
+    "since": "2026-09-11T00:09:18Z",
     "reviewers": [
       {
         "login": "jgwest",
