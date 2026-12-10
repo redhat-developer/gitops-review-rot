@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:07:55.928092392Z",
+  "generated_at": "2026-12-10T15:06:46.518465495Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1715,59 +1715,6 @@
       ]
     },
     {
-      "title": "chore(deps): bump sigs.k8s.io/controller-runtime in /",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1601",
-      "number": 1601,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-11-25T11:06:37Z",
-      "updated_at": "2026-12-07T15:55:57Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "ok-to-test",
-        "dependencies",
-        "go"
-      ]
-    },
-    {
-      "title": "chore(e2e): Resolve the default instance markers in the E2E tests",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1614",
-      "number": 1614,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "Gabrielandre02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
-      },
-      "created_at": "2026-11-27T02:07:47Z",
-      "updated_at": "2026-12-08T19:59:54Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "ok-to-test",
-        "kind/cleanup"
-      ]
-    },
-    {
       "title": "fix: verify full ArgoCD CR ownership before deleting cluster resources",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1619",
       "number": 1619,
@@ -1824,31 +1771,6 @@
       ]
     },
     {
-      "title": "chore: bump argocd-operator from v0.19.0-rc2.0.20260928130249-ebbd281a5634 to  v0.19.0-rc2.0.20261123015913-7df8c7c69b75",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1624",
-      "number": 1624,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "dkarpele",
-        "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
-      },
-      "created_at": "2026-12-02T16:00:17Z",
-      "updated_at": "2026-12-08T14:57:49Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/cleanup"
-      ]
-    },
-    {
       "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation (#1607)",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1626",
       "number": 1626,
@@ -1890,47 +1812,21 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-03T22:26:28Z",
-      "updated_at": "2026-12-07T21:36:50Z",
+      "updated_at": "2026-12-10T14:36:54Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
         "approved_count": 0,
-        "has_new_commits": false
+        "has_new_commits": true
       },
       "unresolved_conversations": 0,
       "labels": [
         "ok-to-test",
         "dependencies",
         "go"
-      ]
-    },
-    {
-      "title": "chore(e2e): Use DeferCleanup for the remaining cleanup in parallel tests",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1634",
-      "number": 1634,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "Gabrielandre02",
-        "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
-      },
-      "created_at": "2026-12-04T01:20:15Z",
-      "updated_at": "2026-12-08T14:59:25Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "ok-to-test",
-        "kind/cleanup"
       ]
     },
     {
@@ -2096,7 +1992,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-12-08T12:18:33Z",
-      "updated_at": "2026-12-10T14:00:37Z",
+      "updated_at": "2026-12-10T14:08:47Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2137,61 +2033,6 @@
       ]
     },
     {
-      "title": "Fix for dex init container crashing with OOMKilled when copying binary",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1654",
-      "number": 1654,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "anandf",
-        "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
-      },
-      "created_at": "2026-12-08T13:50:08Z",
-      "updated_at": "2026-12-10T12:04:04Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/bug",
-        "kind/documentation",
-        "kind/enhancement",
-        "kind/failing-ci",
-        "kind/failing-test",
-        "kind/cleanup"
-      ]
-    },
-    {
-      "title": "[release-1.23] test: generate the Git server SSH key as ECDSA P-256, not Ed25519",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1657",
-      "number": 1657,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "openshift-cherrypick-robot",
-        "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
-      },
-      "created_at": "2026-12-09T12:50:49Z",
-      "updated_at": "2026-12-10T12:18:02Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "ok-to-test"
-      ]
-    },
-    {
       "title": "Skipping Curve Preferences for Redis HA Proxy when deployed in FIPS Enabled Cluster",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1658",
       "number": 1658,
@@ -2226,13 +2067,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-12-09T17:14:28Z",
-      "updated_at": "2026-12-09T17:23:37Z",
+      "updated_at": "2026-12-10T14:58:00Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
@@ -2289,6 +2130,77 @@
       "labels": [
         "kind/enhancement"
       ]
+    },
+    {
+      "title": "fix(coderabbit): Enable on v1.22 branch",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1662",
+      "number": 1662,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "olivergondza",
+        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
+      },
+      "created_at": "2026-12-10T14:29:42Z",
+      "updated_at": "2026-12-10T14:29:54Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/enhancement"
+      ]
+    },
+    {
+      "title": "fix(coderabbit): Enable on release-1.23 branch",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1663",
+      "number": 1663,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "olivergondza",
+        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
+      },
+      "created_at": "2026-12-10T14:31:12Z",
+      "updated_at": "2026-12-10T14:31:22Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix(coderabbit): Enable on v1.21 branch",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1664",
+      "number": 1664,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "olivergondza",
+        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
+      },
+      "created_at": "2026-12-10T14:32:58Z",
+      "updated_at": "2026-12-10T14:33:10Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     },
     {
       "title": "feat: Add helm charts for principal",
@@ -6654,7 +6566,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/81048645?v=4"
       },
       "created_at": "2026-08-03T11:33:34Z",
-      "updated_at": "2026-12-10T14:03:23Z",
+      "updated_at": "2026-12-10T14:05:22Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -6679,15 +6591,15 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/81048645?v=4"
       },
       "created_at": "2026-08-18T09:03:39Z",
-      "updated_at": "2026-12-10T13:35:16Z",
+      "updated_at": "2026-12-10T14:07:33Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
-        "approved_count": 1,
-        "has_new_commits": true
+        "approved_count": 2,
+        "has_new_commits": false
       },
       "unresolved_conversations": 3,
       "labels": []
@@ -6806,34 +6718,11 @@
       },
       "unresolved_conversations": 1,
       "labels": []
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-11T14:05:54Z",
+    "since": "2026-09-11T15:04:46Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -8302,6 +8191,38 @@
         "reviews": 134,
         "prs": [
           {
+            "title": "chore(e2e): Use DeferCleanup for the remaining cleanup in parallel tests",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1634",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1634,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-10T14:40:23Z"
+          },
+          {
+            "title": "chore(deps): bump sigs.k8s.io/controller-runtime in /",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1601",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1601,
+            "author": "dependabot",
+            "engaged_at": "2026-12-10T14:34:05Z"
+          },
+          {
+            "title": "chore(deps): bump github.com/golang-jwt/jwt/v5 in /argocd-operator",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1632",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1632,
+            "author": "dependabot",
+            "engaged_at": "2026-12-10T14:16:13Z"
+          },
+          {
+            "title": "feat: add seal signing inspection command",
+            "url": "https://github.com/argoproj/argo-cd/pull/29236",
+            "repo": "argoproj/argo-cd",
+            "number": 29236,
+            "author": "kuci-JK",
+            "engaged_at": "2026-12-10T14:07:33Z"
+          },
+          {
             "title": "GITOPS-11058 use argocd-redis secret by default",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1320",
             "repo": "redhat-developer/gitops-operator",
@@ -8454,14 +8375,6 @@
             "engaged_at": "2026-12-08T09:21:26Z"
           },
           {
-            "title": "chore(e2e): Use DeferCleanup for the remaining cleanup in parallel tests",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1634",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1634,
-            "author": "Gabrielandre02",
-            "engaged_at": "2026-12-08T09:20:21Z"
-          },
-          {
             "title": "chore(deps): update konflux references",
             "url": "https://github.com/redhat-developer/gitops-must-gather/pull/55",
             "repo": "redhat-developer/gitops-must-gather",
@@ -8476,22 +8389,6 @@
             "number": 54,
             "author": "red-hat-konflux",
             "engaged_at": "2026-12-08T09:11:35Z"
-          },
-          {
-            "title": "chore(deps): bump sigs.k8s.io/controller-runtime in /",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1601",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1601,
-            "author": "dependabot",
-            "engaged_at": "2026-12-07T15:55:57Z"
-          },
-          {
-            "title": "chore(deps): bump github.com/golang-jwt/jwt/v5 in /argocd-operator",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1632",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1632,
-            "author": "dependabot",
-            "engaged_at": "2026-12-07T15:54:00Z"
           },
           {
             "title": "Skipping Curve Preferences for console plugin when deployed in FIPS Enabled Cluster",
@@ -9004,14 +8901,6 @@
             "number": 1423,
             "author": "varshab1210",
             "engaged_at": "2026-10-15T12:43:33Z"
-          },
-          {
-            "title": "feat: add seal signing inspection command",
-            "url": "https://github.com/argoproj/argo-cd/pull/29236",
-            "repo": "argoproj/argo-cd",
-            "number": 29236,
-            "author": "kuci-JK",
-            "engaged_at": "2026-10-15T10:27:00Z"
           },
           {
             "title": "chore(deps): upgrade go-git to 5.19.2 for v1.20",
@@ -10263,8 +10152,16 @@
       },
       {
         "login": "jannfis",
-        "reviews": 109,
+        "reviews": 110,
         "prs": [
+          {
+            "title": "feat(sourceintegrity): verify Helm chart provenance (#3833)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30964",
+            "repo": "argoproj/argo-cd",
+            "number": 30964,
+            "author": "blakepettersson",
+            "engaged_at": "2026-12-10T14:52:46Z"
+          },
           {
             "title": "docs: add coordinated security release process to security policy",
             "url": "https://github.com/argoproj/argo-cd/pull/31623",
@@ -11141,8 +11038,24 @@
       },
       {
         "login": "svghadi",
-        "reviews": 84,
+        "reviews": 85,
         "prs": [
+          {
+            "title": "chore: update promoter to 0.35.3",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1659",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1659,
+            "author": "dkarpele",
+            "engaged_at": "2026-12-10T14:57:59Z"
+          },
+          {
+            "title": "Fix for dex init container crashing with OOMKilled when copying binary",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1654",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1654,
+            "author": "anandf",
+            "engaged_at": "2026-12-10T14:17:23Z"
+          },
           {
             "title": "fix 1-037 appset test",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1656",
@@ -11174,14 +11087,6 @@
             "number": 1650,
             "author": "anandrkskd",
             "engaged_at": "2026-12-09T13:14:21Z"
-          },
-          {
-            "title": "Fix for dex init container crashing with OOMKilled when copying binary",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1654",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1654,
-            "author": "anandf",
-            "engaged_at": "2026-12-09T13:13:54Z"
           },
           {
             "title": "fix: CVE-2026-78659 HTTP/2 trailer header memory exhaustion",
