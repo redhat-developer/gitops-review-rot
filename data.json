@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:09:04.598300631Z",
+  "generated_at": "2026-12-10T07:08:13.49128446Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2228,10 +2228,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
       },
       "created_at": "2026-12-09T12:50:49Z",
-      "updated_at": "2026-12-09T13:12:52Z",
+      "updated_at": "2026-12-10T06:37:33Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
@@ -2240,7 +2240,7 @@
       },
       "unresolved_conversations": 0,
       "labels": [
-        "needs-ok-to-test"
+        "ok-to-test"
       ]
     },
     {
@@ -6174,7 +6174,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-11T06:07:08Z",
+    "since": "2026-09-11T07:06:22Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -10501,6 +10501,14 @@
         "reviews": 83,
         "prs": [
           {
+            "title": "[release-1.23] test: generate the Git server SSH key as ECDSA P-256, not Ed25519",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1657",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1657,
+            "author": "openshift-cherrypick-robot",
+            "engaged_at": "2026-12-10T06:37:28Z"
+          },
+          {
             "title": "tests: Backport test secret masking (1.22)",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1644",
             "repo": "redhat-developer/gitops-operator",
@@ -10523,14 +10531,6 @@
             "number": 1654,
             "author": "anandf",
             "engaged_at": "2026-12-09T13:13:54Z"
-          },
-          {
-            "title": "[release-1.23] test: generate the Git server SSH key as ECDSA P-256, not Ed25519",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1657",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1657,
-            "author": "openshift-cherrypick-robot",
-            "engaged_at": "2026-12-09T13:12:52Z"
           },
           {
             "title": "fix: CVE-2026-78659 HTTP/2 trailer header memory exhaustion",
