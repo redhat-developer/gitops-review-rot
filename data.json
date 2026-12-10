@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:08:08.556178624Z",
+  "generated_at": "2026-12-10T09:08:10.885325106Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1239,7 +1239,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/32438959?u=fe451e4f44637ed6a3a7b117f7ef286e40f664ec\u0026v=4"
       },
       "created_at": "2026-09-25T12:48:59Z",
-      "updated_at": "2026-12-09T14:16:57Z",
+      "updated_at": "2026-12-10T08:30:20Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1249,7 +1249,7 @@
         "approved_count": 0,
         "has_new_commits": false
       },
-      "unresolved_conversations": 3,
+      "unresolved_conversations": 9,
       "labels": []
     },
     {
@@ -1621,17 +1621,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-11-19T09:51:17Z",
-      "updated_at": "2026-12-09T12:49:30Z",
+      "updated_at": "2026-12-10T08:51:12Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 1,
       "labels": [
         "ok-to-test",
         "kind/cleanup"
@@ -2164,58 +2164,6 @@
         "kind/failing-ci",
         "kind/failing-test",
         "kind/cleanup"
-      ]
-    },
-    {
-      "title": "[release-1.23] tests: Fix tests for 1.23 RC",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1655",
-      "number": 1655,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "openshift-cherrypick-robot",
-        "avatar_url": "https://avatars.githubusercontent.com/u/33322735?u=889ab9c77ca84f769a19d9d9ad7c8621daffd8f8\u0026v=4"
-      },
-      "created_at": "2026-12-09T08:26:30Z",
-      "updated_at": "2026-12-09T14:57:14Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 3,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "lgtm",
-        "ok-to-test",
-        "kind/failing-test"
-      ]
-    },
-    {
-      "title": "fix 1-037 appset test",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1656",
-      "number": 1656,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "varshab1210",
-        "avatar_url": "https://avatars.githubusercontent.com/u/60093147?u=6957230fa810734013212d32ccdc6fd13c659775\u0026v=4"
-      },
-      "created_at": "2026-12-09T12:05:22Z",
-      "updated_at": "2026-12-09T17:52:10Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/failing-test"
       ]
     },
     {
@@ -6834,7 +6782,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-11T08:06:29Z",
+    "since": "2026-09-11T09:06:17Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -8303,6 +8251,14 @@
         "reviews": 134,
         "prs": [
           {
+            "title": "GITOPS-11058 use argocd-redis secret by default",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1320",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1320,
+            "author": "nodari-dev",
+            "engaged_at": "2026-12-10T08:30:20Z"
+          },
+          {
             "title": "fix 1-037 appset test",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1656",
             "repo": "redhat-developer/gitops-operator",
@@ -8341,14 +8297,6 @@
             "number": 1655,
             "author": "openshift-cherrypick-robot",
             "engaged_at": "2026-12-09T09:06:26Z"
-          },
-          {
-            "title": "GITOPS-11058 use argocd-redis secret by default",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1320",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1320,
-            "author": "nodari-dev",
-            "engaged_at": "2026-12-08T14:56:18Z"
           },
           {
             "title": "Add additional monitoring rules to the PrometheusRule ",
@@ -11150,8 +11098,16 @@
       },
       {
         "login": "svghadi",
-        "reviews": 83,
+        "reviews": 84,
         "prs": [
+          {
+            "title": "fix 1-037 appset test",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1656",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1656,
+            "author": "varshab1210",
+            "engaged_at": "2026-12-10T08:11:25Z"
+          },
           {
             "title": "[release-1.23] test: generate the Git server SSH key as ECDSA P-256, not Ed25519",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1657",
