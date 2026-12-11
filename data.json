@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:10:20.923223551Z",
+  "generated_at": "2026-12-11T01:12:02.938993503Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2977,17 +2977,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-05T00:36:30Z",
-      "updated_at": "2026-12-07T16:56:37Z",
+      "updated_at": "2026-12-11T00:55:52Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 3,
+      "unresolved_conversations": 2,
       "labels": []
     },
     {
@@ -3184,17 +3184,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-20T16:39:13Z",
-      "updated_at": "2026-12-07T16:56:01Z",
+      "updated_at": "2026-12-11T00:57:40Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -4496,29 +4496,6 @@
       "labels": [
         "ok-to-test"
       ]
-    },
-    {
-      "title": "feat(git): skip no-op git write-backs before cloning",
-      "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1892",
-      "number": 1892,
-      "repo": "argoproj-labs/argocd-image-updater",
-      "author": {
-        "login": "lot-koichi",
-        "avatar_url": "https://avatars.githubusercontent.com/u/211904098?v=4"
-      },
-      "created_at": "2026-10-29T05:40:52Z",
-      "updated_at": "2026-10-29T05:46:06Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     },
     {
       "title": "feat(git): add a base helper to commit message and branch name templates",
@@ -6246,7 +6223,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-12T00:08:25Z",
+    "since": "2026-09-12T01:10:04Z",
     "reviewers": [
       {
         "login": "jgwest",
