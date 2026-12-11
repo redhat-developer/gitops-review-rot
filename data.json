@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:06:21.185858679Z",
+  "generated_at": "2026-12-11T20:07:13.277952743Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1006,14 +1006,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
       },
       "created_at": "2026-12-11T05:57:52Z",
-      "updated_at": "2026-12-11T05:58:01Z",
+      "updated_at": "2026-12-11T19:48:34Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 0,
-        "approved_count": 0,
+        "count": 1,
+        "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -1040,6 +1040,52 @@
         "has_new_commits": false
       },
       "unresolved_conversations": 8,
+      "labels": []
+    },
+    {
+      "title": "fix: Invalid Link in Overview; incorrect NS path (#12395)",
+      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/373",
+      "number": 373,
+      "repo": "redhat-developer/gitops-console-plugin",
+      "author": {
+        "login": "keithchong",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
+      },
+      "created_at": "2026-12-11T19:28:13Z",
+      "updated_at": "2026-12-11T19:46:20Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 2,
+        "approved_count": 1,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix: v1.23: Invalid Link in Overview; incorrect NS path (#12395)",
+      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/374",
+      "number": 374,
+      "repo": "redhat-developer/gitops-console-plugin",
+      "author": {
+        "login": "keithchong",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
+      },
+      "created_at": "2026-12-11T19:30:54Z",
+      "updated_at": "2026-12-11T19:47:31Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -6743,7 +6789,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-12T19:04:27Z",
+    "since": "2026-09-12T20:05:23Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -12391,8 +12437,32 @@
       },
       {
         "login": "aali309",
-        "reviews": 53,
+        "reviews": 56,
         "prs": [
+          {
+            "title": "fix: v1.22: Argo CD Link uses ApplicationSet Webhook Route (#10452)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/371",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 371,
+            "author": "keithchong",
+            "engaged_at": "2026-12-11T19:48:34Z"
+          },
+          {
+            "title": "fix: v1.23: Invalid Link in Overview; incorrect NS path (#12395)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/374",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 374,
+            "author": "keithchong",
+            "engaged_at": "2026-12-11T19:47:31Z"
+          },
+          {
+            "title": "fix: Invalid Link in Overview; incorrect NS path (#12395)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/373",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 373,
+            "author": "keithchong",
+            "engaged_at": "2026-12-11T19:46:20Z"
+          },
           {
             "title": "feat: ArgoCD instances list and detail pages",
             "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/364",
@@ -13230,6 +13300,14 @@
         "reviews": 42,
         "prs": [
           {
+            "title": "feat: Expose API server warnings in Argo CD UI",
+            "url": "https://github.com/argoproj/argo-cd/pull/28849",
+            "repo": "argoproj/argo-cd",
+            "number": 28849,
+            "author": "toVersus",
+            "engaged_at": "2026-12-11T19:57:42Z"
+          },
+          {
             "title": "Fix reset column widths v1.23",
             "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/370",
             "repo": "redhat-developer/gitops-console-plugin",
@@ -13252,14 +13330,6 @@
             "number": 364,
             "author": "dkarpele",
             "engaged_at": "2026-12-09T16:55:35Z"
-          },
-          {
-            "title": "feat: Expose API server warnings in Argo CD UI",
-            "url": "https://github.com/argoproj/argo-cd/pull/28849",
-            "repo": "argoproj/argo-cd",
-            "number": 28849,
-            "author": "toVersus",
-            "engaged_at": "2026-12-05T05:41:55Z"
           },
           {
             "title": "fix: 1.23: cherry-pick Console-like list toolbar spacing/alignment and Rollout status filter to v1.23",
