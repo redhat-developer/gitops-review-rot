@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:08:20.721286294Z",
+  "generated_at": "2026-12-14T03:08:25.303815777Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -6759,11 +6759,34 @@
       },
       "unresolved_conversations": 1,
       "labels": []
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-15T02:06:39Z",
+    "since": "2026-09-15T03:06:42Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -12841,7 +12864,7 @@
       },
       {
         "login": "ranakan19",
-        "reviews": 50,
+        "reviews": 49,
         "prs": [
           {
             "title": "fix(appset): sync OutOfSync healthy apps in RollingSync (#29240)",
@@ -13234,14 +13257,6 @@
             "number": 1288,
             "author": "aali309",
             "engaged_at": "2026-09-15T03:25:03Z"
-          },
-          {
-            "title": "chore: remove reference to external repo",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1289",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1289,
-            "author": "jgwest",
-            "engaged_at": "2026-09-15T02:51:17Z"
           }
         ]
       },
