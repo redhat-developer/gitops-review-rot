@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:08:13.55352635Z",
+  "generated_at": "2026-12-15T04:07:30.15080379Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -452,7 +452,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-02-19T05:48:47Z",
-      "updated_at": "2026-12-14T04:50:06Z",
+      "updated_at": "2026-12-15T03:24:17Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -475,10 +475,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-02-19T05:50:50Z",
-      "updated_at": "2026-12-14T04:50:11Z",
+      "updated_at": "2026-12-15T03:24:46Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "SUCCESS",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 0,
@@ -613,10 +613,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-03-28T10:12:46Z",
-      "updated_at": "2026-12-12T08:41:24Z",
+      "updated_at": "2026-12-15T03:24:07Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "SUCCESS",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 0,
@@ -636,7 +636,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-05-05T22:24:25Z",
-      "updated_at": "2026-12-14T04:41:37Z",
+      "updated_at": "2026-12-15T03:15:37Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -659,7 +659,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-05-05T22:30:16Z",
-      "updated_at": "2026-12-14T04:42:44Z",
+      "updated_at": "2026-12-15T03:16:41Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -914,7 +914,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-11-12T12:15:02Z",
-      "updated_at": "2026-12-14T04:37:54Z",
+      "updated_at": "2026-12-15T03:11:32Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -1017,6 +1017,29 @@
         "has_new_commits": false
       },
       "unresolved_conversations": 8,
+      "labels": []
+    },
+    {
+      "title": "chore(deps): update konflux references",
+      "url": "https://github.com/redhat-developer/gitops-must-gather/pull/58",
+      "number": 58,
+      "repo": "redhat-developer/gitops-must-gather",
+      "author": {
+        "login": "red-hat-konflux",
+        "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
+      },
+      "created_at": "2026-12-15T03:07:58Z",
+      "updated_at": "2026-12-15T03:08:04Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -2198,6 +2221,32 @@
       "unresolved_conversations": 3,
       "labels": [
         "kind/enhancement"
+      ]
+    },
+    {
+      "title": "fix(image-updater): fall back to the instance namespace on an invalid watch scope",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1676",
+      "number": 1676,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "Gabrielandre02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
+      },
+      "created_at": "2026-12-15T03:59:26Z",
+      "updated_at": "2026-12-15T04:03:39Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/bug",
+        "needs-ok-to-test"
       ]
     },
     {
@@ -6798,7 +6847,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-16T03:06:18Z",
+    "since": "2026-09-16T04:05:40Z",
     "reviewers": [
       {
         "login": "jgwest",
