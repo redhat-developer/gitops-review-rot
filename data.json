@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:07:30.15080379Z",
+  "generated_at": "2026-12-15T05:08:09.995836646Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2233,7 +2233,33 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-15T03:59:26Z",
-      "updated_at": "2026-12-15T04:03:39Z",
+      "updated_at": "2026-12-15T04:05:26Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": [
+        "kind/bug",
+        "needs-ok-to-test"
+      ]
+    },
+    {
+      "title": "chore(e2e): Use DeferCleanup for the cleanup kept in spec variables in 1-012, 1-121 and 1-122",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1677",
+      "number": 1677,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "Gabrielandre02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
+      },
+      "created_at": "2026-12-15T04:24:53Z",
+      "updated_at": "2026-12-15T04:28:26Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2245,8 +2271,8 @@
       },
       "unresolved_conversations": 0,
       "labels": [
-        "kind/bug",
-        "needs-ok-to-test"
+        "needs-ok-to-test",
+        "kind/cleanup"
       ]
     },
     {
@@ -6847,7 +6873,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-16T04:05:40Z",
+    "since": "2026-09-16T05:06:20Z",
     "reviewers": [
       {
         "login": "jgwest",
