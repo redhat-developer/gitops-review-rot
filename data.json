@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:06:48.483507994Z",
+  "generated_at": "2026-12-15T11:06:34.234368838Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1697,7 +1697,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/87866840?v=4"
       },
       "created_at": "2026-11-23T06:23:15Z",
-      "updated_at": "2026-12-15T08:26:44Z",
+      "updated_at": "2026-12-15T10:24:38Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1850,31 +1850,6 @@
       "labels": [
         "kind/enhancement",
         "needs-ok-to-test"
-      ]
-    },
-    {
-      "title": "Keep the Playwright UI tests passing on GitOps 1.20 through 1.23",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1639",
-      "number": 1639,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "trdoyle81",
-        "avatar_url": "https://avatars.githubusercontent.com/u/60603980?v=4"
-      },
-      "created_at": "2026-12-04T10:56:15Z",
-      "updated_at": "2026-12-15T07:24:37Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/failing-test"
       ]
     },
     {
@@ -3113,15 +3088,15 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-27T02:26:36Z",
-      "updated_at": "2026-11-28T01:39:06Z",
+      "updated_at": "2026-12-15T10:24:35Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": true
+        "count": 2,
+        "approved_count": 1,
+        "has_new_commits": false
       },
       "unresolved_conversations": 1,
       "labels": []
@@ -3311,58 +3286,6 @@
       "labels": []
     },
     {
-      "title": "build(deps): Bump github.com/argoproj/argo-cd/gitops-engine/v3 from 3.6.4 to 3.6.6",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1314",
-      "number": 1314,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-14T17:12:40Z",
-      "updated_at": "2026-12-14T17:12:47Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "go"
-      ]
-    },
-    {
-      "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.6.4 to 3.6.6",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1315",
-      "number": 1315,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-14T17:12:45Z",
-      "updated_at": "2026-12-14T17:12:53Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "go"
-      ]
-    },
-    {
       "title": "build(deps): Bump google.golang.org/grpc from 1.85.0 to 1.86.0",
       "url": "https://github.com/argoproj-labs/argocd-agent/pull/1316",
       "number": 1316,
@@ -3372,33 +3295,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-14T17:12:54Z",
-      "updated_at": "2026-12-14T17:13:02Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "dependencies",
-        "go"
-      ]
-    },
-    {
-      "title": "build(deps): Bump golang.org/x/crypto from 0.60.0 to 0.61.0",
-      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1317",
-      "number": 1317,
-      "repo": "argoproj-labs/argocd-agent",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-14T17:13:03Z",
-      "updated_at": "2026-12-14T17:13:12Z",
+      "updated_at": "2026-12-15T10:18:11Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -6827,12 +6724,28 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-16T10:04:56Z",
+    "since": "2026-09-16T11:04:44Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 186,
+        "reviews": 188,
         "prs": [
+          {
+            "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.6.4 to 3.6.6",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1315",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1315,
+            "author": "dependabot",
+            "engaged_at": "2026-12-15T10:18:27Z"
+          },
+          {
+            "title": "build(deps): Bump golang.org/x/crypto from 0.60.0 to 0.61.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1317",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1317,
+            "author": "dependabot",
+            "engaged_at": "2026-12-15T10:14:51Z"
+          },
           {
             "title": "chore(deps): bump golang.org/x/crypto in /",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1673",
@@ -11151,8 +11064,16 @@
       },
       {
         "login": "svghadi",
-        "reviews": 87,
+        "reviews": 88,
         "prs": [
+          {
+            "title": "Keep the Playwright UI tests passing on GitOps 1.20 through 1.23",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1639",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1639,
+            "author": "trdoyle81",
+            "engaged_at": "2026-12-15T10:57:52Z"
+          },
           {
             "title": "chore(deps): bump golang.org/x/crypto in /",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1673",
@@ -14247,8 +14168,16 @@
       },
       {
         "login": "jparsai",
-        "reviews": 17,
+        "reviews": 18,
         "prs": [
+          {
+            "title": "fix(helm): stop the principal's redis proxy when it is disabled",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1271",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1271,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-15T10:24:35Z"
+          },
           {
             "title": "fix(redisproxy): fix misattributed log in subscribe path",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1270",
@@ -14389,7 +14318,7 @@
       },
       {
         "login": "anandrkskd",
-        "reviews": 15,
+        "reviews": 14,
         "prs": [
           {
             "title": "Update to latest commit of argo-rollouts-manager 'b9d5c7863c95df6d0e49d0fd7395db5c7d265a14'",
@@ -14502,14 +14431,6 @@
             "number": 1208,
             "author": "alkakumari016",
             "engaged_at": "2026-09-17T08:35:01Z"
-          },
-          {
-            "title": "Added E2E for role ownership validation",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1209",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1209,
-            "author": "alkakumari016",
-            "engaged_at": "2026-09-16T10:17:46Z"
           }
         ]
       },
