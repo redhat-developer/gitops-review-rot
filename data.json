@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:05:51.896398289Z",
+  "generated_at": "2026-12-15T23:05:59.479043785Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -4582,14 +4582,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/27849426?u=10fbb41eb0616f2c9aaf6cdd6b8d2ee5c05cfc21\u0026v=4"
       },
       "created_at": "2026-11-28T16:50:30Z",
-      "updated_at": "2026-11-28T16:56:28Z",
+      "updated_at": "2026-12-15T22:39:48Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
-        "approved_count": 0,
+        "count": 2,
+        "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 0,
@@ -6721,11 +6721,34 @@
       },
       "unresolved_conversations": 6,
       "labels": []
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-16T22:04:09Z",
+    "since": "2026-09-16T23:04:07Z",
     "reviewers": [
       {
         "login": "jgwest",
