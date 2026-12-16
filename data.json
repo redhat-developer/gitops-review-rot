@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:06:30.020686187Z",
+  "generated_at": "2026-12-16T05:06:25.739035236Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -616,7 +616,7 @@
       "updated_at": "2026-12-16T03:24:02Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -1668,17 +1668,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-11-19T09:51:17Z",
-      "updated_at": "2026-12-10T12:27:44Z",
+      "updated_at": "2026-12-16T04:15:44Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 1,
+        "count": 2,
         "approved_count": 0,
-        "has_new_commits": true
+        "has_new_commits": false
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 5,
       "labels": [
         "ok-to-test",
         "kind/cleanup"
@@ -6771,7 +6771,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-17T04:04:48Z",
+    "since": "2026-09-17T05:04:36Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -13183,8 +13183,16 @@
       },
       {
         "login": "keithchong",
-        "reviews": 41,
+        "reviews": 42,
         "prs": [
+          {
+            "title": "tests(E2E): Unify parallel unique tests",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1575",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1575,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-16T04:15:44Z"
+          },
           {
             "title": "feat: Expose API server warnings in Argo CD UI",
             "url": "https://github.com/argoproj/argo-cd/pull/28849",
@@ -13779,7 +13787,7 @@
       },
       {
         "login": "chetan-rns",
-        "reviews": 26,
+        "reviews": 25,
         "prs": [
           {
             "title": "fix: send GPG key delete event to agents when ConfigMap was deleted before they connected",
@@ -13980,14 +13988,6 @@
             "number": 1120,
             "author": "jgwest",
             "engaged_at": "2026-09-22T10:33:57Z"
-          },
-          {
-            "title": "chore: fix E2E test expected replicasets",
-            "url": "https://github.com/argoproj-labs/rollouts-plugin-trafficrouter-openshift/pull/18",
-            "repo": "argoproj-labs/rollouts-plugin-trafficrouter-openshift",
-            "number": 18,
-            "author": "jgwest",
-            "engaged_at": "2026-09-17T04:10:32Z"
           }
         ]
       },
