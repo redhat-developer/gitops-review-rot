@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:05:59.479043785Z",
+  "generated_at": "2026-12-16T00:10:51.644664633Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -6721,38 +6721,15 @@
       },
       "unresolved_conversations": 6,
       "labels": []
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-16T23:04:07Z",
+    "since": "2026-09-17T00:08:59Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 188,
+        "reviews": 187,
         "prs": [
           {
             "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.6.4 to 3.6.6",
@@ -8249,14 +8226,6 @@
             "number": 1301,
             "author": "cjcocokrisp",
             "engaged_at": "2026-09-17T20:15:59Z"
-          },
-          {
-            "title": "fix: add guard for deletion depending on if CR owns apiservice",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2383",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2383,
-            "author": "cjcocokrisp",
-            "engaged_at": "2026-09-16T23:11:14Z"
           }
         ]
       },
@@ -9364,7 +9333,7 @@
       },
       {
         "login": "jannfis",
-        "reviews": 108,
+        "reviews": 107,
         "prs": [
           {
             "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
@@ -10221,14 +10190,6 @@
             "number": 1094,
             "author": "dependabot",
             "engaged_at": "2026-09-17T02:51:48Z"
-          },
-          {
-            "title": "feat: secure HA admin endpoints with mTLS authentication",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1076",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1076,
-            "author": "jparsai",
-            "engaged_at": "2026-09-16T23:49:15Z"
           }
         ]
       },
