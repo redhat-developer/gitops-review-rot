@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:06:34.500993815Z",
+  "generated_at": "2026-12-17T07:06:37.646474838Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -6266,7 +6266,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-18T06:04:52Z",
+    "since": "2026-09-18T07:04:46Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -14427,20 +14427,6 @@
             "number": 1639,
             "author": "trdoyle81",
             "engaged_at": "2026-12-15T07:24:37Z"
-          }
-        ]
-      },
-      {
-        "login": "alkakumari016",
-        "reviews": 1,
-        "prs": [
-          {
-            "title": "fix: replace non-expiring metrics monitor SA token with TokenRequest",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1215",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1215,
-            "author": "tzprograms",
-            "engaged_at": "2026-09-18T06:20:55Z"
           }
         ]
       },
