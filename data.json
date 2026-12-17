@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:06:49.401519728Z",
+  "generated_at": "2026-12-17T13:06:00.445548322Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1286,7 +1286,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/32438959?u=fe451e4f44637ed6a3a7b117f7ef286e40f664ec\u0026v=4"
       },
       "created_at": "2026-09-25T12:48:59Z",
-      "updated_at": "2026-12-17T11:10:21Z",
+      "updated_at": "2026-12-17T13:00:52Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1911,10 +1911,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-12-07T09:57:41Z",
-      "updated_at": "2026-12-17T10:52:51Z",
+      "updated_at": "2026-12-17T12:49:19Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 1,
@@ -3365,7 +3365,7 @@
       "updated_at": "2026-12-17T11:43:34Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -6816,7 +6816,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-12-16T11:54:24Z",
-      "updated_at": "2026-12-16T15:32:54Z",
+      "updated_at": "2026-12-17T12:29:59Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6878,7 +6878,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-18T12:05:10Z",
+    "since": "2026-09-18T13:04:06Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -9566,7 +9566,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 104,
+        "reviews": 103,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -10391,14 +10391,6 @@
             "number": 1306,
             "author": "aali309",
             "engaged_at": "2026-09-22T18:59:19Z"
-          },
-          {
-            "title": "fix(dex): Added support to rotate serviceaccount token as projected volume mount and not requiring a dex server restart",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2377",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2377,
-            "author": "anandf",
-            "engaged_at": "2026-09-18T12:43:01Z"
           }
         ]
       },
