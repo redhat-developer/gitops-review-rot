@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:06:39.021802529Z",
+  "generated_at": "2026-12-18T17:06:11.957473772Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1668,7 +1668,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-11-19T09:51:17Z",
-      "updated_at": "2026-12-18T15:34:29Z",
+      "updated_at": "2026-12-18T16:34:45Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1979,10 +1979,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-12-09T17:14:28Z",
-      "updated_at": "2026-12-18T15:40:44Z",
+      "updated_at": "2026-12-18T16:47:32Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 3,
@@ -2030,7 +2030,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-12-10T13:51:40Z",
-      "updated_at": "2026-12-18T15:14:41Z",
+      "updated_at": "2026-12-18T16:55:33Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -6908,7 +6908,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-19T16:04:47Z",
+    "since": "2026-09-19T17:04:17Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -14590,7 +14590,7 @@
             "repo": "redhat-developer/gitops-operator",
             "number": 1659,
             "author": "dkarpele",
-            "engaged_at": "2026-12-18T15:40:31Z"
+            "engaged_at": "2026-12-18T16:47:18Z"
           },
           {
             "title": "docs(proposal): Use Multiple DrySources for Source Hydrator",
