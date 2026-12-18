@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:06:13.772876107Z",
+  "generated_at": "2026-12-18T04:06:08.911992933Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -475,7 +475,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-02-19T05:50:50Z",
-      "updated_at": "2026-12-17T10:33:10Z",
+      "updated_at": "2026-12-18T03:17:56Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -636,7 +636,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-05-05T22:24:25Z",
-      "updated_at": "2026-12-17T10:24:47Z",
+      "updated_at": "2026-12-18T03:09:04Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -659,7 +659,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-05-05T22:30:16Z",
-      "updated_at": "2026-12-17T10:25:46Z",
+      "updated_at": "2026-12-18T03:10:08Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -751,7 +751,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-05-06T07:01:53Z",
-      "updated_at": "2026-12-17T10:23:52Z",
+      "updated_at": "2026-12-18T03:08:05Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -859,7 +859,7 @@
       ]
     },
     {
-      "title": "chore(deps): update dependency @types/react to v17.0.94",
+      "title": "chore(deps): update dependency @types/react to v17.0.95",
       "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/311",
       "number": 311,
       "repo": "redhat-developer/gitops-console-plugin",
@@ -868,7 +868,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-10-28T02:25:58Z",
-      "updated_at": "2026-11-28T02:36:59Z",
+      "updated_at": "2026-12-18T03:06:27Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -914,7 +914,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-11-12T12:15:02Z",
-      "updated_at": "2026-12-16T10:01:14Z",
+      "updated_at": "2026-12-18T03:04:53Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -1029,7 +1029,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-12-16T03:09:51Z",
-      "updated_at": "2026-12-16T03:10:15Z",
+      "updated_at": "2026-12-18T03:04:31Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -1818,31 +1818,6 @@
       ]
     },
     {
-      "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation (#1607)",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1626",
-      "number": 1626,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "aali309",
-        "avatar_url": "https://avatars.githubusercontent.com/u/56743004?u=3222329a3b1c66ff034ce7e0d4fbca2285ea848e\u0026v=4"
-      },
-      "created_at": "2026-12-02T21:22:31Z",
-      "updated_at": "2026-12-18T02:34:42Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 2,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "kind/enhancement"
-      ]
-    },
-    {
       "title": "feat(hack): Add make olm-deploy-k3d for a local OLM install on k3d",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1636",
       "number": 1636,
@@ -2625,7 +2600,7 @@
       "updated_at": "2026-12-17T20:59:09Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -6421,11 +6396,34 @@
       },
       "unresolved_conversations": 0,
       "labels": []
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-19T03:04:34Z",
+    "since": "2026-09-19T04:04:27Z",
     "reviewers": [
       {
         "login": "jgwest",
