@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:05:49.191380508Z",
+  "generated_at": "2026-12-18T23:05:19.53448507Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1006,7 +1006,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56743004?u=3222329a3b1c66ff034ce7e0d4fbca2285ea848e\u0026v=4"
       },
       "created_at": "2026-12-11T16:39:17Z",
-      "updated_at": "2026-12-18T18:03:57Z",
+      "updated_at": "2026-12-18T22:22:07Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1016,7 +1016,7 @@
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 10,
+      "unresolved_conversations": 4,
       "labels": []
     },
     {
@@ -1032,167 +1032,6 @@
       "updated_at": "2026-12-18T05:11:40Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix: A \"fix\" for CVE-2026-155438 DOMPurify. (1.22: #12506)",
-      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/379",
-      "number": 379,
-      "repo": "redhat-developer/gitops-console-plugin",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2026-12-18T17:57:09Z",
-      "updated_at": "2026-12-18T18:49:18Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix: A \"fix\" for CVE-2026-155438 DOMPurify. (1.22: #12507)",
-      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/380",
-      "number": 380,
-      "repo": "redhat-developer/gitops-console-plugin",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2026-12-18T19:20:44Z",
-      "updated_at": "2026-12-18T19:32:06Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix: 1.23: A \"fix\" for CVE-2026-155438 DOMPurify. (1.22: #12507)",
-      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/381",
-      "number": 381,
-      "repo": "redhat-developer/gitops-console-plugin",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2026-12-18T19:32:39Z",
-      "updated_at": "2026-12-18T19:32:47Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix: 1.22: A \"fix\" for CVE-2026-155438 DOMPurify (#12507)",
-      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/382",
-      "number": 382,
-      "repo": "redhat-developer/gitops-console-plugin",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2026-12-18T19:39:28Z",
-      "updated_at": "2026-12-18T19:39:36Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix: 1.23: A \"fix\" for CVE-2026-155438 DOMPurify. (1.22: #12506)",
-      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/383",
-      "number": 383,
-      "repo": "redhat-developer/gitops-console-plugin",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2026-12-18T20:04:19Z",
-      "updated_at": "2026-12-18T20:04:27Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix: 1.22: A \"fix\" for CVE-2026-155438 DOMPurify (#12506)",
-      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/384",
-      "number": 384,
-      "repo": "redhat-developer/gitops-console-plugin",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2026-12-18T20:55:37Z",
-      "updated_at": "2026-12-18T20:55:44Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
-    },
-    {
-      "title": "fix: 1.21: A \"fix\" for CVE-2026-155438 DOMPurify (#12505)",
-      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/385",
-      "number": 385,
-      "repo": "redhat-developer/gitops-console-plugin",
-      "author": {
-        "login": "keithchong",
-        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
-      },
-      "created_at": "2026-12-18T21:33:34Z",
-      "updated_at": "2026-12-18T21:33:43Z",
-      "is_draft": false,
-      "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
@@ -3591,7 +3430,7 @@
       "updated_at": "2026-12-18T21:36:37Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 2,
@@ -7077,34 +6916,11 @@
       },
       "unresolved_conversations": 0,
       "labels": []
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-19T22:03:55Z",
+    "since": "2026-09-19T23:03:39Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -12784,8 +12600,64 @@
       },
       {
         "login": "aali309",
-        "reviews": 59,
+        "reviews": 66,
         "prs": [
+          {
+            "title": "fix: A \"fix\" for CVE-2026-155438 DOMPurify. (1.22: #12507)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/380",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 380,
+            "author": "keithchong",
+            "engaged_at": "2026-12-18T22:24:13Z"
+          },
+          {
+            "title": "fix: 1.22: A \"fix\" for CVE-2026-155438 DOMPurify (#12507)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/382",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 382,
+            "author": "keithchong",
+            "engaged_at": "2026-12-18T22:23:41Z"
+          },
+          {
+            "title": "fix: 1.23: A \"fix\" for CVE-2026-155438 DOMPurify. (1.22: #12507)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/381",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 381,
+            "author": "keithchong",
+            "engaged_at": "2026-12-18T22:23:11Z"
+          },
+          {
+            "title": "fix: 1.22: A \"fix\" for CVE-2026-155438 DOMPurify (#12506)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/384",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 384,
+            "author": "keithchong",
+            "engaged_at": "2026-12-18T22:21:12Z"
+          },
+          {
+            "title": "fix: 1.21: A \"fix\" for CVE-2026-155438 DOMPurify (#12505)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/385",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 385,
+            "author": "keithchong",
+            "engaged_at": "2026-12-18T22:20:35Z"
+          },
+          {
+            "title": "fix: 1.23: A \"fix\" for CVE-2026-155438 DOMPurify. (1.22: #12506)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/383",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 383,
+            "author": "keithchong",
+            "engaged_at": "2026-12-18T22:18:58Z"
+          },
+          {
+            "title": "fix: A \"fix\" for CVE-2026-155438 DOMPurify. (1.22: #12506)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/379",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 379,
+            "author": "keithchong",
+            "engaged_at": "2026-12-18T22:18:10Z"
+          },
           {
             "title": "fix: v1.23: Invalid Link in Overview; incorrect NS path (#12395)",
             "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/377",
