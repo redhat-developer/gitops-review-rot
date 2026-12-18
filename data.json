@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:06:36.813441369Z",
+  "generated_at": "2026-12-18T10:05:28.135985904Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -3565,7 +3565,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/60888380?u=35d9149c895e3350a68dd328a1d7e7ad2ffd8862\u0026v=4"
       },
       "created_at": "2026-12-04T19:42:54Z",
-      "updated_at": "2026-12-17T22:51:23Z",
+      "updated_at": "2026-12-18T09:40:02Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -3573,9 +3573,9 @@
       "reviews": {
         "count": 2,
         "approved_count": 0,
-        "has_new_commits": true
+        "has_new_commits": false
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 5,
       "labels": []
     },
     {
@@ -7058,7 +7058,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-19T09:04:51Z",
+    "since": "2026-09-19T10:03:41Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -14521,6 +14521,14 @@
         "reviews": 18,
         "prs": [
           {
+            "title": "fix: include agent name hash in prefixed name for autonomous mode app projects to prevent collisions",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1305",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1305,
+            "author": "cjcocokrisp",
+            "engaged_at": "2026-12-18T09:33:33Z"
+          },
+          {
             "title": "feat(helm/principal): add deploymentAnnotations value for Deployment metadata annotations",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1313",
             "repo": "argoproj-labs/argocd-agent",
@@ -14543,14 +14551,6 @@
             "number": 1271,
             "author": "Gabrielandre02",
             "engaged_at": "2026-12-15T10:24:35Z"
-          },
-          {
-            "title": "fix: include agent name hash in prefixed name for autonomous mode app projects to prevent collisions",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1305",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1305,
-            "author": "cjcocokrisp",
-            "engaged_at": "2026-12-15T08:16:09Z"
           },
           {
             "title": "chore: fix intermittent test failure in status consistency test",
