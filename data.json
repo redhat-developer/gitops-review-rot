@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:07:16.465768882Z",
+  "generated_at": "2026-12-18T19:05:56.924401257Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1006,17 +1006,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56743004?u=3222329a3b1c66ff034ce7e0d4fbca2285ea848e\u0026v=4"
       },
       "created_at": "2026-12-11T16:39:17Z",
-      "updated_at": "2026-12-18T17:56:58Z",
+      "updated_at": "2026-12-18T18:03:57Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
         "approved_count": 0,
         "has_new_commits": true
       },
-      "unresolved_conversations": 8,
+      "unresolved_conversations": 10,
       "labels": []
     },
     {
@@ -1052,10 +1052,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
       },
       "created_at": "2026-12-18T17:57:09Z",
-      "updated_at": "2026-12-18T17:58:33Z",
+      "updated_at": "2026-12-18T18:49:18Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -1257,7 +1257,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/315658242?v=4"
       },
       "created_at": "2026-09-05T16:01:43Z",
-      "updated_at": "2026-12-17T09:34:03Z",
+      "updated_at": "2026-12-18T18:15:30Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -1269,6 +1269,7 @@
       },
       "unresolved_conversations": 0,
       "labels": [
+        "needs-rebase",
         "ok-to-test"
       ]
     },
@@ -1309,7 +1310,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/32438959?u=fe451e4f44637ed6a3a7b117f7ef286e40f664ec\u0026v=4"
       },
       "created_at": "2026-09-25T12:48:59Z",
-      "updated_at": "2026-12-18T11:06:21Z",
+      "updated_at": "2026-12-18T18:15:29Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1320,7 +1321,9 @@
         "has_new_commits": true
       },
       "unresolved_conversations": 9,
-      "labels": []
+      "labels": [
+        "needs-rebase"
+      ]
     },
     {
       "title": "feat: add configurable replicas for backend and plugin deployments",
@@ -1613,7 +1616,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-13T22:47:39Z",
-      "updated_at": "2026-12-09T15:39:12Z",
+      "updated_at": "2026-12-18T18:16:37Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1626,6 +1629,7 @@
       "unresolved_conversations": 0,
       "labels": [
         "kind/bug",
+        "needs-rebase",
         "ok-to-test"
       ]
     },
@@ -1639,7 +1643,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/61780293?u=43cace4f0c3e8a117617e1912e037ae67fde6ae1\u0026v=4"
       },
       "created_at": "2026-11-16T03:55:36Z",
-      "updated_at": "2026-12-14T17:22:05Z",
+      "updated_at": "2026-12-18T18:15:25Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1652,6 +1656,7 @@
       "unresolved_conversations": 0,
       "labels": [
         "kind/bug",
+        "needs-rebase",
         "ok-to-test"
       ]
     },
@@ -1691,7 +1696,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-11-19T09:51:17Z",
-      "updated_at": "2026-12-18T17:47:34Z",
+      "updated_at": "2026-12-18T18:41:40Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1743,7 +1748,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/87866840?v=4"
       },
       "created_at": "2026-11-23T06:23:15Z",
-      "updated_at": "2026-12-15T10:24:38Z",
+      "updated_at": "2026-12-18T18:15:23Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1755,7 +1760,8 @@
       },
       "unresolved_conversations": 0,
       "labels": [
-        "kind/enhancement"
+        "kind/enhancement",
+        "needs-rebase"
       ]
     },
     {
@@ -1794,7 +1800,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
       },
       "created_at": "2026-12-01T07:33:00Z",
-      "updated_at": "2026-12-14T13:27:07Z",
+      "updated_at": "2026-12-18T18:15:18Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -1806,7 +1812,8 @@
       },
       "unresolved_conversations": 0,
       "labels": [
-        "kind/bug"
+        "kind/bug",
+        "needs-rebase"
       ]
     },
     {
@@ -1819,7 +1826,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/32438959?u=fe451e4f44637ed6a3a7b117f7ef286e40f664ec\u0026v=4"
       },
       "created_at": "2026-12-02T11:56:02Z",
-      "updated_at": "2026-12-15T15:00:55Z",
+      "updated_at": "2026-12-18T18:15:16Z",
       "is_draft": true,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1835,6 +1842,7 @@
         "kind/documentation",
         "kind/enhancement",
         "do-not-merge/work-in-progress",
+        "needs-rebase",
         "kind/failing-ci",
         "kind/failing-test",
         "kind/cleanup"
@@ -1927,7 +1935,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-12-07T20:25:44Z",
-      "updated_at": "2026-12-16T16:59:40Z",
+      "updated_at": "2026-12-18T18:15:14Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -1939,7 +1947,8 @@
       },
       "unresolved_conversations": 0,
       "labels": [
-        "kind/bug"
+        "kind/bug",
+        "needs-rebase"
       ]
     },
     {
@@ -2002,7 +2011,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-12-09T17:14:28Z",
-      "updated_at": "2026-12-18T17:43:26Z",
+      "updated_at": "2026-12-18T18:12:34Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2104,7 +2113,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-15T04:24:53Z",
-      "updated_at": "2026-12-18T13:02:01Z",
+      "updated_at": "2026-12-18T18:15:12Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2116,6 +2125,7 @@
       },
       "unresolved_conversations": 1,
       "labels": [
+        "needs-rebase",
         "ok-to-test",
         "kind/cleanup"
       ]
@@ -2180,7 +2190,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
       },
       "created_at": "2026-12-16T09:47:50Z",
-      "updated_at": "2026-12-16T16:08:26Z",
+      "updated_at": "2026-12-18T18:15:09Z",
       "is_draft": true,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2193,7 +2203,8 @@
       "unresolved_conversations": 4,
       "labels": [
         "kind/bug",
-        "do-not-merge/work-in-progress"
+        "do-not-merge/work-in-progress",
+        "needs-rebase"
       ]
     },
     {
@@ -2232,7 +2243,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/38028716?u=d49451650a29698298512d8d64a75c9c7e2ca9a6\u0026v=4"
       },
       "created_at": "2026-12-16T13:13:48Z",
-      "updated_at": "2026-12-16T13:19:32Z",
+      "updated_at": "2026-12-18T18:15:07Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2245,6 +2256,7 @@
       "unresolved_conversations": 0,
       "labels": [
         "kind/enhancement",
+        "needs-rebase",
         "needs-ok-to-test"
       ]
     },
@@ -2363,7 +2375,7 @@
       "updated_at": "2026-12-18T12:57:12Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -2468,10 +2480,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       "created_at": "2026-12-17T19:15:28Z",
-      "updated_at": "2026-12-18T13:01:16Z",
+      "updated_at": "2026-12-18T18:57:30Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -3472,6 +3484,29 @@
         "has_new_commits": true
       },
       "unresolved_conversations": 2,
+      "labels": []
+    },
+    {
+      "title": "chore: run 'go fix' on codebase via go 1.27",
+      "url": "https://github.com/argoproj-labs/argocd-agent/pull/1323",
+      "number": 1323,
+      "repo": "argoproj-labs/argocd-agent",
+      "author": {
+        "login": "jgwest",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7594762?u=cc2e94a7b0179ab5da214f8065544c403343bb61\u0026v=4"
+      },
+      "created_at": "2026-12-18T18:59:33Z",
+      "updated_at": "2026-12-18T19:00:03Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
       "labels": []
     },
     {
@@ -6296,7 +6331,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-19T18:05:26Z",
+    "since": "2026-09-19T19:04:09Z",
     "reviewers": [
       {
         "login": "jgwest",
