@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:06:54.734915996Z",
+  "generated_at": "2026-12-21T19:05:58.143139797Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2037,7 +2037,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
       },
       "created_at": "2026-12-10T13:51:40Z",
-      "updated_at": "2026-12-18T16:55:33Z",
+      "updated_at": "2026-12-21T18:11:45Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2049,7 +2049,8 @@
       },
       "unresolved_conversations": 0,
       "labels": [
-        "kind/enhancement"
+        "kind/enhancement",
+        "needs-rebase"
       ]
     },
     {
@@ -2191,7 +2192,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
       },
       "created_at": "2026-12-16T12:27:04Z",
-      "updated_at": "2026-12-17T11:54:54Z",
+      "updated_at": "2026-12-21T18:11:43Z",
       "is_draft": true,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -2204,7 +2205,8 @@
       "unresolved_conversations": 0,
       "labels": [
         "kind/bug",
-        "do-not-merge/work-in-progress"
+        "do-not-merge/work-in-progress",
+        "needs-rebase"
       ]
     },
     {
@@ -3388,7 +3390,7 @@
       "updated_at": "2026-12-21T17:12:32Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -3414,7 +3416,7 @@
       "updated_at": "2026-12-21T17:12:44Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -3440,7 +3442,7 @@
       "updated_at": "2026-12-21T17:12:59Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -3466,7 +3468,7 @@
       "updated_at": "2026-12-21T17:13:05Z",
       "is_draft": false,
       "is_automated": true,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -6913,7 +6915,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-22T18:05:07Z",
+    "since": "2026-09-22T19:04:19Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -9689,7 +9691,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 103,
+        "reviews": 102,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -10506,14 +10508,6 @@
             "number": 1309,
             "author": "dkarpele",
             "engaged_at": "2026-09-23T13:02:38Z"
-          },
-          {
-            "title": "add e2e and docs for operand priorityClassName",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1306",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1306,
-            "author": "aali309",
-            "engaged_at": "2026-09-22T18:59:19Z"
           }
         ]
       },
