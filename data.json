@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:07:20.827763151Z",
+  "generated_at": "2026-12-21T04:06:53.785039678Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -6833,7 +6833,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-22T03:05:38Z",
+    "since": "2026-09-22T04:05:07Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -11229,7 +11229,7 @@
       },
       {
         "login": "svghadi",
-        "reviews": 88,
+        "reviews": 87,
         "prs": [
           {
             "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation (#1607)",
@@ -11926,14 +11926,6 @@
             "number": 1305,
             "author": "anandf",
             "engaged_at": "2026-09-22T10:26:13Z"
-          },
-          {
-            "title": "docs(security): Update reporting guidelines in security policy",
-            "url": "https://github.com/argoproj/argo-cd/pull/29815",
-            "repo": "argoproj/argo-cd",
-            "number": 29815,
-            "author": "jannfis",
-            "engaged_at": "2026-09-22T03:32:24Z"
           }
         ]
       },
