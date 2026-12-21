@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:06:55.454410123Z",
+  "generated_at": "2026-12-21T03:07:20.827763151Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -6833,7 +6833,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-22T02:05:12Z",
+    "since": "2026-09-22T03:05:38Z",
     "reviewers": [
       {
         "login": "jgwest",
