@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:08:34.748371097Z",
+  "generated_at": "2026-12-21T07:06:47.930456863Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2365,6 +2365,31 @@
       ]
     },
     {
+      "title": "fix(dex): dex server token rotation handled by kubelet with projected vol mount",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1702",
+      "number": 1702,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "anandf",
+        "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
+      },
+      "created_at": "2026-12-21T06:12:22Z",
+      "updated_at": "2026-12-21T07:00:24Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": [
+        "kind/bug"
+      ]
+    },
+    {
       "title": "feat: Add helm charts for principal",
       "url": "https://github.com/argoproj-labs/argocd-agent/pull/512",
       "number": 512,
@@ -3294,17 +3319,17 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/63054462?u=0e71050b9ab69fa1912cebaf197ad66db3f9f422\u0026v=4"
       },
       "created_at": "2026-12-04T16:14:30Z",
-      "updated_at": "2026-12-17T11:43:34Z",
+      "updated_at": "2026-12-21T07:02:46Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 2,
         "approved_count": 0,
-        "has_new_commits": true
+        "has_new_commits": false
       },
-      "unresolved_conversations": 2,
+      "unresolved_conversations": 1,
       "labels": []
     },
     {
@@ -3366,7 +3391,7 @@
       "updated_at": "2026-12-18T19:14:23Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
@@ -6808,6 +6833,29 @@
       "labels": []
     },
     {
+      "title": "chore(deps): bump golang.org/x/net to 0.65",
+      "url": "https://github.com/argoproj/argo-cd/pull/31875",
+      "number": 31875,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "alkakumari016",
+        "avatar_url": "https://avatars.githubusercontent.com/u/48486620?u=ee8cb285448e593a8c4be972d3765ee55a64115f\u0026v=4"
+      },
+      "created_at": "2026-12-21T06:06:22Z",
+      "updated_at": "2026-12-21T06:55:12Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
       "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
       "number": 4763,
@@ -6833,12 +6881,20 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-22T06:06:53Z",
+    "since": "2026-09-22T07:05:08Z",
     "reviewers": [
       {
         "login": "jgwest",
         "reviews": 194,
         "prs": [
+          {
+            "title": "fix: verify principal’s SPIFFE ID against the agent's allowlist",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1304",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1304,
+            "author": "jparsai",
+            "engaged_at": "2026-12-21T07:00:23Z"
+          },
           {
             "title": "chore(deps): bump golang.org/x/crypto from 0.59.0 to 0.61.0",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1694",
@@ -6870,14 +6926,6 @@
             "number": 1700,
             "author": "dependabot",
             "engaged_at": "2026-12-17T20:15:21Z"
-          },
-          {
-            "title": "fix: verify principal’s SPIFFE ID against the agent's allowlist",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1304",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1304,
-            "author": "jparsai",
-            "engaged_at": "2026-12-16T20:22:24Z"
           },
           {
             "title": "feat: deprecate principal's --require-client-certs config",
