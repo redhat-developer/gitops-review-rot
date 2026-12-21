@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:06:51.633215445Z",
+  "generated_at": "2026-12-21T09:07:21.14229155Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2374,14 +2374,14 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
       },
       "created_at": "2026-12-21T06:12:22Z",
-      "updated_at": "2026-12-21T07:45:58Z",
+      "updated_at": "2026-12-21T08:57:02Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
       "size": null,
       "reviews": {
-        "count": 0,
-        "approved_count": 0,
+        "count": 1,
+        "approved_count": 1,
         "has_new_commits": false
       },
       "unresolved_conversations": 2,
@@ -3319,7 +3319,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/63054462?u=0e71050b9ab69fa1912cebaf197ad66db3f9f422\u0026v=4"
       },
       "created_at": "2026-12-04T16:14:30Z",
-      "updated_at": "2026-12-21T07:13:40Z",
+      "updated_at": "2026-12-21T08:27:18Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -6881,7 +6881,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-22T08:05:13Z",
+    "since": "2026-09-22T09:05:23Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -11277,8 +11277,16 @@
       },
       {
         "login": "svghadi",
-        "reviews": 87,
+        "reviews": 88,
         "prs": [
+          {
+            "title": "fix(dex): dex server token rotation handled by kubelet with projected vol mount",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1702",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1702,
+            "author": "anandf",
+            "engaged_at": "2026-12-21T08:57:02Z"
+          },
           {
             "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation (#1607)",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1626",
