@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:07:21.340792824Z",
+  "generated_at": "2026-12-22T15:06:49.800589481Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2008,10 +2008,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-12-09T17:14:28Z",
-      "updated_at": "2026-12-22T12:15:42Z",
+      "updated_at": "2026-12-22T14:49:17Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 3,
@@ -6882,7 +6882,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-23T14:05:22Z",
+    "since": "2026-09-23T15:04:47Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -8452,7 +8452,7 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 152,
+        "reviews": 151,
         "prs": [
           {
             "title": "fix(image-updater): fall back to the instance namespace on an invalid watch scope",
@@ -9661,20 +9661,12 @@
             "number": 1302,
             "author": "jsell-rh",
             "engaged_at": "2026-09-25T12:08:07Z"
-          },
-          {
-            "title": "fix: implement the defined but unconsumed `spec.tls.ca.secretName` field",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1308",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1308,
-            "author": "dkarpele",
-            "engaged_at": "2026-09-23T15:03:42Z"
           }
         ]
       },
       {
         "login": "chengfang",
-        "reviews": 101,
+        "reviews": 100,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -10475,14 +10467,6 @@
             "number": 1810,
             "author": "pujitha24",
             "engaged_at": "2026-09-23T18:18:53Z"
-          },
-          {
-            "title": "feat: Migrate from manifest v0 to v1 format",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1239",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1239,
-            "author": "olivergondza",
-            "engaged_at": "2026-09-23T14:19:14Z"
           }
         ]
       },
