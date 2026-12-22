@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:06:15.285975744Z",
+  "generated_at": "2026-12-22T13:06:06.277614846Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2008,10 +2008,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/56302307?u=a643359c520ea30b7910978db3f96f9a940e9675\u0026v=4"
       },
       "created_at": "2026-12-09T17:14:28Z",
-      "updated_at": "2026-12-20T11:28:19Z",
+      "updated_at": "2026-12-22T12:15:42Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 3,
@@ -2085,13 +2085,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-15T03:59:26Z",
-      "updated_at": "2026-12-21T23:31:56Z",
+      "updated_at": "2026-12-22T12:34:18Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
@@ -2318,13 +2318,13 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/34443651?u=73a97604db6687fcb859258572a183ba9fcc8bb2\u0026v=4"
       },
       "created_at": "2026-12-16T16:51:06Z",
-      "updated_at": "2026-12-17T14:17:10Z",
+      "updated_at": "2026-12-22T12:25:19Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
-        "count": 0,
+        "count": 1,
         "approved_count": 0,
         "has_new_commits": false
       },
@@ -2385,31 +2385,6 @@
         "needs-ok-to-test",
         "dependencies",
         "go"
-      ]
-    },
-    {
-      "title": "test fix: Add a wait time for ArgoCD to come up",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1703",
-      "number": 1703,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "varshab1210",
-        "avatar_url": "https://avatars.githubusercontent.com/u/60093147?u=6957230fa810734013212d32ccdc6fd13c659775\u0026v=4"
-      },
-      "created_at": "2026-12-22T03:57:30Z",
-      "updated_at": "2026-12-22T09:50:17Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 1,
-      "labels": [
-        "kind/failing-test"
       ]
     },
     {
@@ -6245,34 +6220,11 @@
       },
       "unresolved_conversations": 0,
       "labels": []
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-23T12:04:23Z",
+    "since": "2026-09-23T13:04:13Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -7842,8 +7794,32 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 150,
+        "reviews": 152,
         "prs": [
+          {
+            "title": "fix(image-updater): fall back to the instance namespace on an invalid watch scope",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1676",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1676,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-22T12:34:18Z"
+          },
+          {
+            "title": "fix(controller): add repo-server strict TLS flag on create",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1686",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1686,
+            "author": "anandrkskd",
+            "engaged_at": "2026-12-22T12:25:19Z"
+          },
+          {
+            "title": "chore: update promoter to 0.35.3",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1659",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1659,
+            "author": "dkarpele",
+            "engaged_at": "2026-12-22T12:15:42Z"
+          },
           {
             "title": "chore(deps): bump golang.org/x/crypto in /",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1699",
@@ -7859,14 +7835,6 @@
             "number": 1690,
             "author": "dependabot",
             "engaged_at": "2026-12-20T09:27:09Z"
-          },
-          {
-            "title": "chore: update promoter to 0.35.3",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1659",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1659,
-            "author": "dkarpele",
-            "engaged_at": "2026-12-20T09:23:12Z"
           },
           {
             "title": "chore: upgrade promoter to 0.35.3",
@@ -9048,7 +9016,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 102,
+        "reviews": 101,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -9857,14 +9825,6 @@
             "number": 1239,
             "author": "olivergondza",
             "engaged_at": "2026-09-23T14:19:14Z"
-          },
-          {
-            "title": "feat: implement wildcard support for IMAGE_UPDATER_WATCH_NAMESPACES",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1309",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1309,
-            "author": "dkarpele",
-            "engaged_at": "2026-09-23T13:02:38Z"
           }
         ]
       },
