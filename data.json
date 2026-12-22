@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:05:34.65467574Z",
+  "generated_at": "2026-12-22T23:05:21.240344792Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1250,6 +1250,29 @@
       "labels": []
     },
     {
+      "title": "fix: v1.22-release-4.18: Healthy/Sync icons color isn't green (#12270)⁠",
+      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/395",
+      "number": 395,
+      "repo": "redhat-developer/gitops-console-plugin",
+      "author": {
+        "login": "keithchong",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
+      },
+      "created_at": "2026-12-22T22:13:12Z",
+      "updated_at": "2026-12-22T22:13:20Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "Run argo-rollouts-manager/plugin E2E tests as part of gitops-operator E2E tests",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/653",
       "number": 653,
@@ -2272,7 +2295,7 @@
       "updated_at": "2026-12-22T19:21:40Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 1,
@@ -2584,7 +2607,7 @@
       "updated_at": "2026-12-22T19:47:42Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -6506,7 +6529,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-23T22:03:46Z",
+    "since": "2026-09-23T23:03:33Z",
     "reviewers": [
       {
         "login": "jgwest",
