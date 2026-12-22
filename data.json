@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:06:01.840094546Z",
+  "generated_at": "2026-12-22T00:09:25.638761272Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1616,20 +1616,19 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-13T22:47:39Z",
-      "updated_at": "2026-12-18T18:16:37Z",
+      "updated_at": "2026-12-21T23:24:02Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "SUCCESS",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
         "approved_count": 0,
-        "has_new_commits": false
+        "has_new_commits": true
       },
       "unresolved_conversations": 0,
       "labels": [
         "kind/bug",
-        "needs-rebase",
         "ok-to-test"
       ]
     },
@@ -2086,7 +2085,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-15T03:59:26Z",
-      "updated_at": "2026-12-15T04:05:26Z",
+      "updated_at": "2026-12-21T23:31:56Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2096,7 +2095,7 @@
         "approved_count": 0,
         "has_new_commits": false
       },
-      "unresolved_conversations": 1,
+      "unresolved_conversations": 0,
       "labels": [
         "kind/bug",
         "needs-ok-to-test"
@@ -2112,15 +2111,15 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-15T04:24:53Z",
-      "updated_at": "2026-12-19T11:57:20Z",
+      "updated_at": "2026-12-21T23:11:26Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
-        "approved_count": 1,
-        "has_new_commits": false
+        "approved_count": 0,
+        "has_new_commits": true
       },
       "unresolved_conversations": 2,
       "labels": [
@@ -2976,7 +2975,7 @@
       "updated_at": "2026-12-21T22:31:32Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -6938,7 +6937,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-22T23:04:21Z",
+    "since": "2026-09-23T00:07:40Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -8527,14 +8526,6 @@
             "engaged_at": "2026-12-20T09:23:12Z"
           },
           {
-            "title": "chore(e2e): Use DeferCleanup for the cleanup kept in spec variables in 1-012, 1-121 and 1-122",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1677",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1677,
-            "author": "Gabrielandre02",
-            "engaged_at": "2026-12-19T09:48:49Z"
-          },
-          {
             "title": "chore: upgrade promoter to 0.35.3",
             "url": "https://github.com/argoproj-labs/argocd-operator/pull/2436",
             "repo": "argoproj-labs/argocd-operator",
@@ -8549,6 +8540,14 @@
             "number": 61,
             "author": "red-hat-konflux",
             "engaged_at": "2026-12-19T09:35:57Z"
+          },
+          {
+            "title": "chore(e2e): Use DeferCleanup for the cleanup kept in spec variables in 1-012, 1-121 and 1-122",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1677",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1677,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-18T13:01:35Z"
           },
           {
             "title": "chore(deps): bump golang.org/x/mod in /",
@@ -10536,7 +10535,7 @@
       },
       {
         "login": "jannfis",
-        "reviews": 96,
+        "reviews": 94,
         "prs": [
           {
             "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
@@ -11289,22 +11288,6 @@
             "number": 29688,
             "author": "nodari-dev",
             "engaged_at": "2026-09-25T12:14:45Z"
-          },
-          {
-            "title": "build(deps): Bump github.com/spiffe/go-spiffe/v2 from 2.8.1 to 2.8.2",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1122",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1122,
-            "author": "dependabot",
-            "engaged_at": "2026-09-22T23:53:55Z"
-          },
-          {
-            "title": "feat(apps-in-any-namespace): source-namespace label for deploying applications to labeled namespaces (#28594)",
-            "url": "https://github.com/argoproj/argo-cd/pull/28702",
-            "repo": "argoproj/argo-cd",
-            "number": 28702,
-            "author": "cjcocokrisp",
-            "engaged_at": "2026-09-22T23:32:23Z"
           }
         ]
       },
