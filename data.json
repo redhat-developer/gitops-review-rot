@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:06:34.670341872Z",
+  "generated_at": "2026-12-22T20:06:20.106948432Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1158,6 +1158,29 @@
       "labels": []
     },
     {
+      "title": "fix: v1.23: Healthy icon and Sync icon color should be green (#12270)",
+      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/391",
+      "number": 391,
+      "repo": "redhat-developer/gitops-console-plugin",
+      "author": {
+        "login": "keithchong",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
+      },
+      "created_at": "2026-12-22T19:40:17Z",
+      "updated_at": "2026-12-22T19:40:24Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "Run argo-rollouts-manager/plugin E2E tests as part of gitops-operator E2E tests",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/653",
       "number": 653,
@@ -2177,7 +2200,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-15T03:59:26Z",
-      "updated_at": "2026-12-22T19:01:47Z",
+      "updated_at": "2026-12-22T19:21:40Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2203,7 +2226,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-15T04:24:53Z",
-      "updated_at": "2026-12-22T19:00:32Z",
+      "updated_at": "2026-12-22T19:02:35Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "PENDING",
@@ -2477,6 +2500,32 @@
         "needs-ok-to-test",
         "dependencies",
         "go"
+      ]
+    },
+    {
+      "title": "chore(e2e): Use DeferCleanup for the namespace and cluster-scoped cleanup in 1-051 and 1-052",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1704",
+      "number": 1704,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "Gabrielandre02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
+      },
+      "created_at": "2026-12-22T19:47:28Z",
+      "updated_at": "2026-12-22T19:47:42Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "needs-ok-to-test",
+        "kind/cleanup"
       ]
     },
     {
@@ -6974,7 +7023,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-23T19:04:47Z",
+    "since": "2026-09-23T20:04:35Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -9758,7 +9807,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 98,
+        "reviews": 95,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -10519,30 +10568,6 @@
             "number": 1310,
             "author": "dkarpele",
             "engaged_at": "2026-09-24T12:42:24Z"
-          },
-          {
-            "title": "chore(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc from 1.44.0 to 1.45.0",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1811",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1811,
-            "author": "dependabot",
-            "engaged_at": "2026-09-23T19:43:08Z"
-          },
-          {
-            "title": "chore(deps): bump go.opentelemetry.io/otel/sdk from 1.44.0 to 1.45.0",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1812",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1812,
-            "author": "dependabot",
-            "engaged_at": "2026-09-23T19:41:58Z"
-          },
-          {
-            "title": "chore(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace from 1.44.0 to 1.45.0",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1813",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1813,
-            "author": "dependabot",
-            "engaged_at": "2026-09-23T19:40:03Z"
           }
         ]
       },
