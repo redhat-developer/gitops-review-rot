@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:05:23.887537149Z",
+  "generated_at": "2026-12-22T22:05:34.65467574Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1227,6 +1227,29 @@
       "labels": []
     },
     {
+      "title": "fix: v1.22: Healthy icon and Sync icon color should be green (#12270)",
+      "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/394",
+      "number": 394,
+      "repo": "redhat-developer/gitops-console-plugin",
+      "author": {
+        "login": "keithchong",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7726022?u=7fadde5d5e661e056f07a1f48de50cec431e3bbc\u0026v=4"
+      },
+      "created_at": "2026-12-22T22:00:04Z",
+      "updated_at": "2026-12-22T22:00:14Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
       "title": "Run argo-rollouts-manager/plugin E2E tests as part of gitops-operator E2E tests",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/653",
       "number": 653,
@@ -1777,7 +1800,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-13T22:47:39Z",
-      "updated_at": "2026-12-22T21:00:51Z",
+      "updated_at": "2026-12-22T21:09:25Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2272,10 +2295,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-15T04:24:53Z",
-      "updated_at": "2026-12-22T19:02:35Z",
+      "updated_at": "2026-12-22T21:28:05Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "FAILURE",
       "size": null,
       "reviews": {
         "count": 1,
@@ -5101,6 +5124,29 @@
       "labels": []
     },
     {
+      "title": "docs: explain private registry CA trust without disabling TLS",
+      "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1990",
+      "number": 1990,
+      "repo": "argoproj-labs/argocd-image-updater",
+      "author": {
+        "login": "xoanmm",
+        "avatar_url": "https://avatars.githubusercontent.com/u/60132180?u=28116cb8901f921026445f0c1e9d82cdfcff8f86\u0026v=4"
+      },
+      "created_at": "2026-12-22T21:35:51Z",
+      "updated_at": "2026-12-22T21:56:54Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 2,
+      "labels": []
+    },
+    {
       "title": "[WIP] ci: Run CI e2e tests on operator installed via OLM",
       "url": "https://github.com/argoproj-labs/argocd-operator/pull/970",
       "number": 970,
@@ -6433,11 +6479,34 @@
       },
       "unresolved_conversations": 0,
       "labels": []
+    },
+    {
+      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
+      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
+      "number": 4763,
+      "repo": "argoproj/argo-rollouts",
+      "author": {
+        "login": "Rizwana777",
+        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+      },
+      "created_at": "2026-06-02T10:07:56Z",
+      "updated_at": "2026-11-05T05:28:19Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-23T21:03:31Z",
+    "since": "2026-09-23T22:03:46Z",
     "reviewers": [
       {
         "login": "jgwest",
