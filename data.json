@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:07:28.815873276Z",
+  "generated_at": "2026-12-23T13:06:42.846586684Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -1823,7 +1823,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-11-13T22:47:39Z",
-      "updated_at": "2026-12-22T21:09:25Z",
+      "updated_at": "2026-12-23T12:14:06Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "FAILURE",
@@ -2181,31 +2181,6 @@
       ]
     },
     {
-      "title": "chore(dependabot): Prevent suggesting upgrade to replaced or manually-synced deps",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1653",
-      "number": 1653,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "olivergondza",
-        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
-      },
-      "created_at": "2026-12-08T12:59:44Z",
-      "updated_at": "2026-12-18T15:27:51Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "count": 4,
-        "approved_count": 4,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 1,
-      "labels": [
-        "kind/enhancement"
-      ]
-    },
-    {
       "title": "chore: update promoter to 0.35.3",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1659",
       "number": 1659,
@@ -2541,60 +2516,6 @@
       ]
     },
     {
-      "title": "chore(deps): bump github.com/argoproj/argo-cd/gitops-engine/v3 in /",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1688",
-      "number": 1688,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-17T19:13:57Z",
-      "updated_at": "2026-12-17T19:17:06Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "needs-ok-to-test",
-        "dependencies",
-        "go"
-      ]
-    },
-    {
-      "title": "chore(deps): bump github.com/argoproj/argo-cd/gitops-engine/v3 in /",
-      "url": "https://github.com/redhat-developer/gitops-operator/pull/1697",
-      "number": 1697,
-      "repo": "redhat-developer/gitops-operator",
-      "author": {
-        "login": "dependabot",
-        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
-      },
-      "created_at": "2026-12-17T19:15:03Z",
-      "updated_at": "2026-12-20T09:30:50Z",
-      "is_draft": false,
-      "is_automated": true,
-      "ci_status": "FAILURE",
-      "size": null,
-      "reviews": {
-        "count": 0,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": [
-        "needs-ok-to-test",
-        "dependencies",
-        "go"
-      ]
-    },
-    {
       "title": "chore(e2e): Use DeferCleanup for the namespace and cluster-scoped cleanup in 1-051 and 1-052",
       "url": "https://github.com/redhat-developer/gitops-operator/pull/1704",
       "number": 1704,
@@ -2644,6 +2565,193 @@
       "labels": [
         "ok-to-test",
         "kind/cleanup"
+      ]
+    },
+    {
+      "title": "chore(deps): bump github.com/cert-manager/cert-manager in /",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1706",
+      "number": 1706,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-23T12:23:02Z",
+      "updated_at": "2026-12-23T12:27:04Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": [
+        "needs-ok-to-test",
+        "dependencies",
+        "go"
+      ]
+    },
+    {
+      "title": "chore(deps): bump github.com/cert-manager/cert-manager in /",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1707",
+      "number": 1707,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-23T12:23:14Z",
+      "updated_at": "2026-12-23T12:26:52Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": [
+        "needs-ok-to-test",
+        "dependencies",
+        "go"
+      ]
+    },
+    {
+      "title": "chore(deps): bump golang.org/x/mod in /",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1708",
+      "number": 1708,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-23T12:23:29Z",
+      "updated_at": "2026-12-23T12:25:11Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "needs-ok-to-test",
+        "dependencies",
+        "go"
+      ]
+    },
+    {
+      "title": "chore(deps): bump github.com/cert-manager/cert-manager from 1.21.3 to 1.22.0",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1709",
+      "number": 1709,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-23T12:23:31Z",
+      "updated_at": "2026-12-23T12:28:28Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 2,
+      "labels": [
+        "needs-ok-to-test",
+        "dependencies",
+        "go"
+      ]
+    },
+    {
+      "title": "chore(deps): bump golang.org/x/crypto from 0.61.0 to 0.62.0",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1710",
+      "number": 1710,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "dependabot",
+        "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
+      },
+      "created_at": "2026-12-23T12:23:39Z",
+      "updated_at": "2026-12-23T12:24:57Z",
+      "is_draft": false,
+      "is_automated": true,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "needs-ok-to-test",
+        "dependencies",
+        "go"
+      ]
+    },
+    {
+      "title": "feat(image-updater): add volumes and volumeMounts to .spec.imageUpdater",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1711",
+      "number": 1711,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "Gabrielandre02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
+      },
+      "created_at": "2026-12-23T12:52:59Z",
+      "updated_at": "2026-12-23T12:58:09Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": [
+        "kind/enhancement",
+        "needs-ok-to-test"
+      ]
+    },
+    {
+      "title": "fix(deployments): default hostPath, token and ephemeral volume fields before comparing",
+      "url": "https://github.com/redhat-developer/gitops-operator/pull/1712",
+      "number": 1712,
+      "repo": "redhat-developer/gitops-operator",
+      "author": {
+        "login": "Gabrielandre02",
+        "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
+      },
+      "created_at": "2026-12-23T12:57:04Z",
+      "updated_at": "2026-12-23T12:59:17Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "PENDING",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "kind/bug",
+        "needs-ok-to-test"
       ]
     },
     {
@@ -7033,10 +7141,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/32438959?u=fe451e4f44637ed6a3a7b117f7ef286e40f664ec\u0026v=4"
       },
       "created_at": "2026-10-06T11:39:06Z",
-      "updated_at": "2026-12-23T11:51:04Z",
+      "updated_at": "2026-12-23T12:13:44Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -7164,7 +7272,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-24T12:05:44Z",
+    "since": "2026-09-24T13:04:55Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -9932,7 +10040,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 95,
+        "reviews": 94,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -10685,14 +10793,6 @@
             "number": 1816,
             "author": "ipv1337",
             "engaged_at": "2026-09-24T15:21:46Z"
-          },
-          {
-            "title": "feat: allow image to be overridden for the Image Updater integration",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1310",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1310,
-            "author": "dkarpele",
-            "engaged_at": "2026-09-24T12:42:24Z"
           }
         ]
       },
