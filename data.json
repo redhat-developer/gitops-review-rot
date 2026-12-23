@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:05:21.240344792Z",
+  "generated_at": "2026-12-23T00:09:36.993065716Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2633,7 +2633,7 @@
       "updated_at": "2026-12-22T20:45:45Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -6529,7 +6529,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-23T23:03:33Z",
+    "since": "2026-09-24T00:07:52Z",
     "reviewers": [
       {
         "login": "jgwest",
