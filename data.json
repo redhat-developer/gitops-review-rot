@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:07:35.065632154Z",
+  "generated_at": "2026-12-24T07:07:16.484084142Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -5452,6 +5452,29 @@
       "labels": []
     },
     {
+      "title": "fix: share the git write-back lock across update cycles",
+      "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1993",
+      "number": 1993,
+      "repo": "argoproj-labs/argocd-image-updater",
+      "author": {
+        "login": "upayanmazumder",
+        "avatar_url": "https://avatars.githubusercontent.com/u/143063269?u=43eed697c86d713f30ff6f7bc087493b5bea4e19\u0026v=4"
+      },
+      "created_at": "2026-12-24T06:39:36Z",
+      "updated_at": "2026-12-24T06:47:09Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
       "title": "[WIP] ci: Run CI e2e tests on operator installed via OLM",
       "url": "https://github.com/argoproj-labs/argocd-operator/pull/970",
       "number": 970,
@@ -7446,7 +7469,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-25T06:05:49Z",
+    "since": "2026-09-25T07:05:29Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -15242,7 +15265,7 @@
       },
       {
         "login": "akhilnittala",
-        "reviews": 9,
+        "reviews": 8,
         "prs": [
           {
             "title": "fix: stop no-op updates on every reconcile",
@@ -15307,14 +15330,6 @@
             "number": 1322,
             "author": "anandf",
             "engaged_at": "2026-09-29T06:37:34Z"
-          },
-          {
-            "title": "fix(dex): Added support to rotate serviceaccount token as projected volume mount and not requiring a dex server restart (#2377) (#2386)",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2398",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2398,
-            "author": "anandf",
-            "engaged_at": "2026-09-25T06:34:24Z"
           }
         ]
       },
