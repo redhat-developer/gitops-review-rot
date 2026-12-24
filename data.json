@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:06:55.747727254Z",
+  "generated_at": "2026-12-24T17:05:27.024245792Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7492,7 +7492,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-25T16:05:12Z",
+    "since": "2026-09-25T17:03:41Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -11026,7 +11026,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 92,
+        "reviews": 91,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -11755,14 +11755,6 @@
             "number": 29863,
             "author": "aali309",
             "engaged_at": "2026-09-28T02:04:29Z"
-          },
-          {
-            "title": "fix(git-writeback): skip PR/MR creation when write-back produces no changes",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1806",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1806,
-            "author": "pujitha24",
-            "engaged_at": "2026-09-25T16:51:24Z"
           }
         ]
       },
@@ -12446,7 +12438,7 @@
       },
       {
         "login": "dkarpele",
-        "reviews": 70,
+        "reviews": 68,
         "prs": [
           {
             "title": "tests(E2E): Unify parallel unique tests",
@@ -12991,22 +12983,6 @@
             "number": 1801,
             "author": "chengfang",
             "engaged_at": "2026-09-25T18:42:56Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.2 to 3.5.3",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1818",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1818,
-            "author": "chengfang",
-            "engaged_at": "2026-09-25T16:07:10Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.2 to 3.5.3",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1819",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1819,
-            "author": "chengfang",
-            "engaged_at": "2026-09-25T16:06:54Z"
           }
         ]
       },
