@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:06:34.212558687Z",
+  "generated_at": "2026-12-24T10:05:16.158292911Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2551,10 +2551,10 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/89227472?u=ce9a3729b7d4b0db87c855151a3f15e859f0722d\u0026v=4"
       },
       "created_at": "2026-12-22T20:42:13Z",
-      "updated_at": "2026-12-23T13:48:56Z",
+      "updated_at": "2026-12-24T09:44:32Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": "PENDING",
       "size": null,
       "reviews": {
         "count": 1,
@@ -6834,7 +6834,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-25T09:04:46Z",
+    "since": "2026-09-25T10:03:33Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -8399,20 +8399,20 @@
         "reviews": 153,
         "prs": [
           {
+            "title": "chore(e2e): Use DeferCleanup for the Subscription restore and namespace cleanup in 1-003, 1-006, 1-113 and 1-133",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1705",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1705,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-24T09:44:32Z"
+          },
+          {
             "title": "fix(deployments): default hostPath, token and ephemeral volume fields before comparing",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1712",
             "repo": "redhat-developer/gitops-operator",
             "number": 1712,
             "author": "Gabrielandre02",
             "engaged_at": "2026-12-23T14:37:40Z"
-          },
-          {
-            "title": "chore(e2e): Use DeferCleanup for the Subscription restore and namespace cleanup in 1-003, 1-006, 1-113 and 1-133",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1705",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1705,
-            "author": "Gabrielandre02",
-            "engaged_at": "2026-12-23T11:51:46Z"
           },
           {
             "title": "chore(e2e): Use DeferCleanup for the cleanup kept in spec variables in 1-012, 1-121 and 1-122",
