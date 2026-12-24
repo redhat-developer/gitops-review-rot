@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:06:03.979641441Z",
+  "generated_at": "2026-12-24T15:05:06.407206099Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -6857,7 +6857,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-25T14:04:17Z",
+    "since": "2026-09-25T15:03:20Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -14790,36 +14790,6 @@
         ]
       },
       {
-        "login": "Rizwana777",
-        "reviews": 3,
-        "prs": [
-          {
-            "title": "chore: update Rollouts E2E test script [1.23]",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1617",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1617,
-            "author": "jgwest",
-            "engaged_at": "2026-12-07T16:58:46Z"
-          },
-          {
-            "title": "chore: update Rollouts E2E test script [master]",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1618",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1618,
-            "author": "jgwest",
-            "engaged_at": "2026-12-07T16:40:49Z"
-          },
-          {
-            "title": "fix(dex): Added support to rotate serviceaccount token as projected volume mount and not requiring a dex server restart (#2377) (#2386)",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2398",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2398,
-            "author": "anandf",
-            "engaged_at": "2026-09-25T14:54:56Z"
-          }
-        ]
-      },
-      {
         "login": "AdamSaleh",
         "reviews": 2,
         "prs": [
@@ -14838,6 +14808,28 @@
             "number": 1268,
             "author": "anandrkskd",
             "engaged_at": "2026-10-01T11:21:33Z"
+          }
+        ]
+      },
+      {
+        "login": "Rizwana777",
+        "reviews": 2,
+        "prs": [
+          {
+            "title": "chore: update Rollouts E2E test script [1.23]",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1617",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1617,
+            "author": "jgwest",
+            "engaged_at": "2026-12-07T16:58:46Z"
+          },
+          {
+            "title": "chore: update Rollouts E2E test script [master]",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1618",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1618,
+            "author": "jgwest",
+            "engaged_at": "2026-12-07T16:40:49Z"
           }
         ]
       },
