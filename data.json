@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:06:26.364964565Z",
+  "generated_at": "2026-12-25T08:06:55.340214167Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -5498,6 +5498,29 @@
       "labels": []
     },
     {
+      "title": "fix: add healthz check and socket path propagation for git askpass server",
+      "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1995",
+      "number": 1995,
+      "repo": "argoproj-labs/argocd-image-updater",
+      "author": {
+        "login": "LayFz",
+        "avatar_url": "https://avatars.githubusercontent.com/u/111476816?u=2df8cb93f78b6d31ac6bca2dd8fd25f7c4babd1c\u0026v=4"
+      },
+      "created_at": "2026-12-25T07:17:26Z",
+      "updated_at": "2026-12-25T07:52:35Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": true
+      },
+      "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
       "title": "[WIP] ci: Run CI e2e tests on operator installed via OLM",
       "url": "https://github.com/argoproj-labs/argocd-operator/pull/970",
       "number": 970,
@@ -7465,34 +7488,11 @@
       },
       "unresolved_conversations": 0,
       "labels": []
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-26T07:04:39Z",
+    "since": "2026-09-26T08:05:10Z",
     "reviewers": [
       {
         "login": "jgwest",
