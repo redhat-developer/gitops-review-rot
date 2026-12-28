@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:07:25.122250876Z",
+  "generated_at": "2026-12-28T09:07:51.924249333Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7532,7 +7532,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-29T08:05:37Z",
+    "since": "2026-09-29T09:06:03Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -15248,7 +15248,7 @@
       },
       {
         "login": "akhilnittala",
-        "reviews": 6,
+        "reviews": 5,
         "prs": [
           {
             "title": "fix: stop no-op updates on every reconcile",
@@ -15289,14 +15289,6 @@
             "number": 1446,
             "author": "chengfang",
             "engaged_at": "2026-10-22T10:04:58Z"
-          },
-          {
-            "title": "fix: fix namespaceSelectors of the NetworkPolicies argocd components",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1318",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1318,
-            "author": "alkakumari016",
-            "engaged_at": "2026-09-29T08:57:24Z"
           }
         ]
       },
