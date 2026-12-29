@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:07:25.15316231Z",
+  "generated_at": "2026-12-29T13:06:32.432849214Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7461,7 +7461,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-30T12:05:33Z",
+    "since": "2026-09-30T13:04:41Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -9015,7 +9015,7 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 142,
+        "reviews": 141,
         "prs": [
           {
             "title": "chore(e2e): Use DeferCleanup for the Subscription restore and namespace cleanup in 1-003, 1-006, 1-113 and 1-133",
@@ -10144,14 +10144,6 @@
             "number": 1293,
             "author": "dependabot",
             "engaged_at": "2026-10-02T05:12:56Z"
-          },
-          {
-            "title": "fix: GITOPS-10904 ArgoCD removes unmanaged labels on resources, post upgrade to GitOps v1.21",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2363",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2363,
-            "author": "chengfang",
-            "engaged_at": "2026-09-30T12:12:38Z"
           }
         ]
       },
@@ -14285,7 +14277,7 @@
       },
       {
         "login": "chetan-rns",
-        "reviews": 21,
+        "reviews": 20,
         "prs": [
           {
             "title": "fix: send GPG key delete event to agents when ConfigMap was deleted before they connected",
@@ -14446,14 +14438,6 @@
             "number": 1124,
             "author": "jparsai",
             "engaged_at": "2026-10-07T06:50:35Z"
-          },
-          {
-            "title": "docs: remove applicationset warning and fix typos in migration doc",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1128",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1128,
-            "author": "jgwest",
-            "engaged_at": "2026-09-30T12:38:57Z"
           }
         ]
       },
