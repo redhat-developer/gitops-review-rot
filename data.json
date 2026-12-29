@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:08:11.503115952Z",
+  "generated_at": "2026-12-29T09:07:41.401563969Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7457,34 +7457,11 @@
       },
       "unresolved_conversations": 0,
       "labels": []
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-30T08:06:28Z",
+    "since": "2026-09-30T09:05:41Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -9046,7 +9023,7 @@
       },
       {
         "login": "olivergondza",
-        "reviews": 145,
+        "reviews": 142,
         "prs": [
           {
             "title": "chore(e2e): Use DeferCleanup for the Subscription restore and namespace cleanup in 1-003, 1-006, 1-113 and 1-133",
@@ -10183,30 +10160,6 @@
             "number": 2363,
             "author": "chengfang",
             "engaged_at": "2026-09-30T12:12:38Z"
-          },
-          {
-            "title": "fix: GITOPS-10904 ArgoCD removes unmanaged labels on resources post upgrade",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2402",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2402,
-            "author": "chengfang",
-            "engaged_at": "2026-09-30T08:36:31Z"
-          },
-          {
-            "title": "fix: GITOPS-10904 ArgoCD removes unmanaged labels on resources post upgrade",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2403",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2403,
-            "author": "chengfang",
-            "engaged_at": "2026-09-30T08:36:03Z"
-          },
-          {
-            "title": "fix: GITOPS-10904 document the tracking method default change on upgrade",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2404",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2404,
-            "author": "chengfang",
-            "engaged_at": "2026-09-30T08:35:31Z"
           }
         ]
       },
