@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:06:56.20952815Z",
+  "generated_at": "2026-12-29T08:08:11.503115952Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7484,11 +7484,11 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-30T07:05:07Z",
+    "since": "2026-09-30T08:06:28Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 195,
+        "reviews": 194,
         "prs": [
           {
             "title": "build(deps): Bump the codeql-action group with 2 updates",
@@ -9041,14 +9041,6 @@
             "number": 146,
             "author": "dependabot",
             "engaged_at": "2026-09-30T11:46:42Z"
-          },
-          {
-            "title": "feat: toggle debug settings during runtime",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1111",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1111,
-            "author": "chetan-rns",
-            "engaged_at": "2026-09-30T07:45:34Z"
           }
         ]
       },
