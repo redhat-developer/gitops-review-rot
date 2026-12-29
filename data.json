@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:11:08.217298781Z",
+  "generated_at": "2026-12-29T02:09:48.40149861Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -452,7 +452,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-02-19T05:48:47Z",
-      "updated_at": "2026-12-25T04:55:31Z",
+      "updated_at": "2026-12-29T01:09:13Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -3461,7 +3461,7 @@
       "updated_at": "2026-12-29T00:44:03Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 2,
@@ -7457,38 +7457,15 @@
       },
       "unresolved_conversations": 0,
       "labels": []
-    },
-    {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
-      "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
-      },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
-      "is_draft": false,
-      "is_automated": false,
-      "ci_status": "SUCCESS",
-      "size": null,
-      "reviews": {
-        "count": 1,
-        "approved_count": 0,
-        "has_new_commits": false
-      },
-      "unresolved_conversations": 0,
-      "labels": []
     }
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-09-30T01:10:29Z",
+    "since": "2026-09-30T02:08:05Z",
     "reviewers": [
       {
         "login": "jgwest",
-        "reviews": 153,
+        "reviews": 195,
         "prs": [
           {
             "title": "build(deps): Bump the codeql-action group with 2 updates",
@@ -7723,6 +7700,22 @@
             "engaged_at": "2026-12-08T15:39:35Z"
           },
           {
+            "title": "build(deps): Bump go.opentelemetry.io/otel/trace from 1.47.0 to 1.48.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1309",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1309,
+            "author": "dependabot",
+            "engaged_at": "2026-12-08T13:43:00Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.6.3 to 3.6.4",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1308",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1308,
+            "author": "dependabot",
+            "engaged_at": "2026-12-08T13:42:27Z"
+          },
+          {
             "title": "chore(deps): bump github.com/operator-framework/api in /",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1478",
             "repo": "redhat-developer/gitops-operator",
@@ -7737,6 +7730,54 @@
             "number": 1630,
             "author": "dependabot",
             "engaged_at": "2026-12-07T09:28:41Z"
+          },
+          {
+            "title": "build(deps): Bump softprops/action-gh-release from 2.6.1 to 3.0.5",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1302",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1302,
+            "author": "dependabot",
+            "engaged_at": "2026-12-07T09:24:03Z"
+          },
+          {
+            "title": "build(deps): Bump anchore/sbom-action/download-syft from 0.24.3 to 0.24.4",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1299",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1299,
+            "author": "dependabot",
+            "engaged_at": "2026-12-07T09:20:57Z"
+          },
+          {
+            "title": "build(deps): Bump peter-evans/create-pull-request from 8.1.0 to 8.1.3",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1303",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1303,
+            "author": "dependabot",
+            "engaged_at": "2026-12-07T09:19:59Z"
+          },
+          {
+            "title": "build(deps): Bump sigstore/cosign-installer from 4.1.3 to 4.1.4",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1301",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1301,
+            "author": "dependabot",
+            "engaged_at": "2026-12-07T09:11:23Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/golang-jwt/jwt/v5 from 5.3.1 to 5.4.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1298",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1298,
+            "author": "dependabot",
+            "engaged_at": "2026-12-07T08:52:55Z"
+          },
+          {
+            "title": "build(deps): Bump amannn/action-semantic-pull-request from 5.5.3 to 6.1.4",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1300",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1300,
+            "author": "dependabot",
+            "engaged_at": "2026-12-07T08:46:15Z"
           },
           {
             "title": "chore(e2e): Use DeferCleanup for namespace cleanup kept in spec variables in sequential tests",
@@ -7755,6 +7796,62 @@
             "engaged_at": "2026-12-04T09:22:05Z"
           },
           {
+            "title": "build(deps): Bump softprops/action-gh-release from 2.6.1 to 3.0.5",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1292",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1292,
+            "author": "dependabot",
+            "engaged_at": "2026-12-04T09:14:49Z"
+          },
+          {
+            "title": "build(deps): Bump github/codeql-action/analyze from 4.39.4 to 4.39.5",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1291",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1291,
+            "author": "dependabot",
+            "engaged_at": "2026-12-04T09:14:09Z"
+          },
+          {
+            "title": "build(deps): Bump taiki-e/install-action from 2.69.10 to 2.90.11",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1295",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1295,
+            "author": "dependabot",
+            "engaged_at": "2026-12-04T09:13:27Z"
+          },
+          {
+            "title": "build(deps): Bump actions/cache from 4.2.0 to 6.1.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1294",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1294,
+            "author": "dependabot",
+            "engaged_at": "2026-12-03T15:45:23Z"
+          },
+          {
+            "title": "build(deps): Bump redhat-actions/push-to-registry from 2.8 to 3",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1293",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1293,
+            "author": "dependabot",
+            "engaged_at": "2026-12-03T15:40:34Z"
+          },
+          {
+            "title": "fix: add guards for a nil event and queue shutdown in processRecvQueue",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1279",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1279,
+            "author": "chetan-rns",
+            "engaged_at": "2026-12-03T15:22:31Z"
+          },
+          {
+            "title": "fix: stop closing terminal data channels on teardown",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1268",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1268,
+            "author": "chetan-rns",
+            "engaged_at": "2026-12-03T14:49:52Z"
+          },
+          {
             "title": "fix: prevent deletion of unrelated RBAC during namespaceManagement cleanup",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1587",
             "repo": "redhat-developer/gitops-operator",
@@ -7771,6 +7868,14 @@
             "engaged_at": "2026-12-02T12:38:54Z"
           },
           {
+            "title": "build(deps): Bump github.com/spiffe/go-spiffe/v2 from 2.9.0 to 2.10.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1282",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1282,
+            "author": "dependabot",
+            "engaged_at": "2026-12-02T12:37:29Z"
+          },
+          {
             "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1607",
             "repo": "redhat-developer/gitops-operator",
@@ -7779,12 +7884,68 @@
             "engaged_at": "2026-12-02T06:21:40Z"
           },
           {
+            "title": "release: init 0.10.1 release on branch release-0.10",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1287",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1287,
+            "author": "github-actions",
+            "engaged_at": "2026-12-01T16:04:10Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/redis/go-redis/v9 from 9.24.0 to 9.24.1",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1281",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1281,
+            "author": "dependabot",
+            "engaged_at": "2026-12-01T14:07:43Z"
+          },
+          {
+            "title": "release: init 0.9.1 release on branch release-0.9",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1286",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1286,
+            "author": "github-actions",
+            "engaged_at": "2026-12-01T12:02:21Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/redis/go-redis/v9 from 9.23.0 to 9.24.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1273",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1273,
+            "author": "dependabot",
+            "engaged_at": "2026-11-30T12:45:36Z"
+          },
+          {
+            "title": "build(deps): Bump github/codeql-action/init from 3.35.1 to 4.39.4",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1265",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1265,
+            "author": "dependabot",
+            "engaged_at": "2026-11-30T11:55:22Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.6.2 to 3.6.3",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1274",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1274,
+            "author": "dependabot",
+            "engaged_at": "2026-11-30T11:49:49Z"
+          },
+          {
             "title": "chore(deps): bump codecov/codecov-action from 5 to 7",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1612",
             "repo": "redhat-developer/gitops-operator",
             "number": 1612,
             "author": "dependabot",
             "engaged_at": "2026-11-30T10:35:06Z"
+          },
+          {
+            "title": "chore: upgrade golangci-lint version in the Makefile",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1278",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1278,
+            "author": "chetan-rns",
+            "engaged_at": "2026-11-30T10:31:55Z"
           },
           {
             "title": "feat(ci): Move unittests to GH actions (v1.21)",
@@ -7809,6 +7970,38 @@
             "number": 1610,
             "author": "olivergondza",
             "engaged_at": "2026-11-27T11:49:10Z"
+          },
+          {
+            "title": "build(deps): Bump actions/setup-go from 5.0.0 to 7.1.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1266",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1266,
+            "author": "dependabot",
+            "engaged_at": "2026-11-26T14:45:04Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/Shopify/toxiproxy/v2 from 2.12.0 to 2.13.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1158",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1158,
+            "author": "dependabot",
+            "engaged_at": "2026-11-26T14:44:27Z"
+          },
+          {
+            "title": "build(deps): Bump docker/setup-qemu-action from 3.7.0 to 4.4.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1264",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1264,
+            "author": "dependabot",
+            "engaged_at": "2026-11-26T11:57:48Z"
+          },
+          {
+            "title": "build(deps): Bump codecov/codecov-action from 4.6.0 to 7.1.1",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1263",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1263,
+            "author": "dependabot",
+            "engaged_at": "2026-11-26T11:47:30Z"
           },
           {
             "title": "chore(deps): bump image-updater from 1.3.3 to 1.3.4 and argocd from 3.5.7 to 3.5.8",
@@ -7867,12 +8060,60 @@
             "engaged_at": "2026-11-26T11:26:54Z"
           },
           {
+            "title": "build(deps): Bump redhat-actions/podman-login from 1.7 to 2.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1220",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1220,
+            "author": "dependabot",
+            "engaged_at": "2026-11-25T08:04:05Z"
+          },
+          {
             "title": "chore(deps): bump image-updater from 1.5.0 to 1.5.1",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1589",
             "repo": "redhat-developer/gitops-operator",
             "number": 1589,
             "author": "chengfang",
             "engaged_at": "2026-11-25T07:39:35Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/argoproj/argo-cd/gitops-engine/v3 from 3.6.1 to 3.6.2",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1254",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1254,
+            "author": "dependabot",
+            "engaged_at": "2026-11-24T08:34:54Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.6.1 to 3.6.2",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1253",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1253,
+            "author": "dependabot",
+            "engaged_at": "2026-11-24T07:36:10Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/wI2L/jsondiff from 0.7.0 to 0.7.1",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/866",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 866,
+            "author": "dependabot",
+            "engaged_at": "2026-11-24T06:42:02Z"
+          },
+          {
+            "title": "fix: retry on snap installation errors",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1252",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1252,
+            "author": "chetan-rns",
+            "engaged_at": "2026-11-23T13:15:30Z"
+          },
+          {
+            "title": "docs: remove shipped items from the roadmap",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1227",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1227,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-23T09:21:38Z"
           },
           {
             "title": "chore(agents): Update agent definition",
@@ -7931,6 +8172,14 @@
             "engaged_at": "2026-11-20T01:58:17Z"
           },
           {
+            "title": "test(ctl): add unit coverage for the config commands and the root command",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1207",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1207,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-20T01:49:18Z"
+          },
+          {
             "title": "docs: make the principal reachable in the Kubernetes getting started guide",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1189",
             "repo": "argoproj-labs/argocd-agent",
@@ -7945,6 +8194,14 @@
             "number": 1187,
             "author": "Gabrielandre02",
             "engaged_at": "2026-11-20T00:02:33Z"
+          },
+          {
+            "title": "fix(redisproxy): resubscribe live view after an agent restart",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1171",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1171,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-19T21:54:04Z"
           },
           {
             "title": "chore(deps): bump github.com/cert-manager/cert-manager in /",
@@ -7969,6 +8226,14 @@
             "number": 1469,
             "author": "dependabot",
             "engaged_at": "2026-11-17T23:59:26Z"
+          },
+          {
+            "title": "build(deps): Bump go.opentelemetry.io/otel/trace from 1.44.0 to 1.47.0 in /hack/sync-consistency-util",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1235",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1235,
+            "author": "dependabot",
+            "engaged_at": "2026-11-17T14:53:29Z"
           },
           {
             "title": "chore(e2e): Use DeferCleanup for namespace cleanup in sequential tests 1-083 to 1-135",
@@ -8139,6 +8404,14 @@
             "engaged_at": "2026-11-11T09:22:25Z"
           },
           {
+            "title": "chore: Upgrade to Argo CD 3.6",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1210",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1210,
+            "author": "jannfis",
+            "engaged_at": "2026-11-10T15:23:55Z"
+          },
+          {
             "title": "feat: toggle debug settings during runtime",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1445",
             "repo": "redhat-developer/gitops-operator",
@@ -8241,6 +8514,14 @@
             "number": 1471,
             "author": "olivergondza",
             "engaged_at": "2026-10-27T15:52:31Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.5.5 to 3.5.6",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1170",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1170,
+            "author": "dependabot",
+            "engaged_at": "2026-10-27T15:51:08Z"
           },
           {
             "title": "chore(deps): bump github.com/argoproj-labs/gitops-promoter from 0.35.0 to 0.45.3",
@@ -8385,6 +8666,14 @@
             "number": 1381,
             "author": "dependabot",
             "engaged_at": "2026-10-22T10:44:30Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.4.3 to 3.4.10 in /hack/sync-consistency-util",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1161",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1161,
+            "author": "dependabot",
+            "engaged_at": "2026-10-20T08:05:30Z"
           },
           {
             "title": "chore(deps): bump github.com/go-logr/logr from 1.4.3 to 1.4.4",
@@ -8539,6 +8828,14 @@
             "engaged_at": "2026-10-16T02:41:12Z"
           },
           {
+            "title": "docs: Deprecate shared resources integration pattern",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1144",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1144,
+            "author": "jannfis",
+            "engaged_at": "2026-10-15T12:18:00Z"
+          },
+          {
             "title": "chore(deps): bump k8s.io/apimachinery from 0.34.1 to 0.37.1",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1419",
             "repo": "redhat-developer/gitops-operator",
@@ -8691,6 +8988,14 @@
             "engaged_at": "2026-10-13T14:17:54Z"
           },
           {
+            "title": "feat(tls): add hot reloading for tls client cert and ca on principal",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1125",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1125,
+            "author": "cjcocokrisp",
+            "engaged_at": "2026-10-08T17:02:31Z"
+          },
+          {
             "title": "chore(E2E): Delete cleanly duplicated seq E2Es in argocd-operator/",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1345",
             "repo": "redhat-developer/gitops-operator",
@@ -8713,12 +9018,20 @@
             "number": 146,
             "author": "dependabot",
             "engaged_at": "2026-09-30T11:46:42Z"
+          },
+          {
+            "title": "feat: toggle debug settings during runtime",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1111",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1111,
+            "author": "chetan-rns",
+            "engaged_at": "2026-09-30T07:45:34Z"
           }
         ]
       },
       {
         "login": "olivergondza",
-        "reviews": 136,
+        "reviews": 145,
         "prs": [
           {
             "title": "chore(e2e): Use DeferCleanup for the Subscription restore and namespace cleanup in 1-003, 1-006, 1-113 and 1-133",
@@ -8841,6 +9154,14 @@
             "engaged_at": "2026-12-18T12:53:39Z"
           },
           {
+            "title": "chore(deps-dev): bump @eslint/js, fix new rule violations",
+            "url": "https://github.com/argoproj/argo-cd/pull/31804",
+            "repo": "argoproj/argo-cd",
+            "number": 31804,
+            "author": "choejwoo",
+            "engaged_at": "2026-12-17T14:21:16Z"
+          },
+          {
             "title": "chore(deps): update konflux references",
             "url": "https://github.com/redhat-developer/gitops-must-gather/pull/60",
             "repo": "redhat-developer/gitops-must-gather",
@@ -8855,6 +9176,22 @@
             "number": 1665,
             "author": "cjcocokrisp",
             "engaged_at": "2026-12-16T14:41:59Z"
+          },
+          {
+            "title": "docs: proposal for multiple drySources in source hydrator (#26804)",
+            "url": "https://github.com/argoproj/argo-cd/pull/28182",
+            "repo": "argoproj/argo-cd",
+            "number": 28182,
+            "author": "frankkerschbaumer",
+            "engaged_at": "2026-12-16T11:55:15Z"
+          },
+          {
+            "title": "fix: ARGOCD_GPG_ENABLED=false only skips the first source integrity check (#31686)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31689",
+            "repo": "argoproj/argo-cd",
+            "number": 31689,
+            "author": "ppapapetrou76",
+            "engaged_at": "2026-12-16T09:36:27Z"
           },
           {
             "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
@@ -8983,6 +9320,14 @@
             "number": 1601,
             "author": "dependabot",
             "engaged_at": "2026-12-10T14:34:05Z"
+          },
+          {
+            "title": "feat: add seal signing inspection command",
+            "url": "https://github.com/argoproj/argo-cd/pull/29236",
+            "repo": "argoproj/argo-cd",
+            "number": 29236,
+            "author": "kuci-JK",
+            "engaged_at": "2026-12-10T14:07:33Z"
           },
           {
             "title": "GITOPS-11058 use argocd-redis secret by default",
@@ -9169,6 +9514,14 @@
             "engaged_at": "2026-12-07T15:46:32Z"
           },
           {
+            "title": "feat: support depth flag in repocreds (#27317)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31494",
+            "repo": "argoproj/argo-cd",
+            "number": 31494,
+            "author": "atiasadir",
+            "engaged_at": "2026-12-07T08:36:08Z"
+          },
+          {
             "title": "[v1.22] test(e2e): pin the sidecar test image instead of fedora:latest",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1627",
             "repo": "redhat-developer/gitops-operator",
@@ -9183,6 +9536,14 @@
             "number": 1478,
             "author": "dependabot",
             "engaged_at": "2026-12-03T19:06:28Z"
+          },
+          {
+            "title": "feat: support depth flag in repocreds",
+            "url": "https://github.com/argoproj/argo-cd/pull/27318",
+            "repo": "argoproj/argo-cd",
+            "number": 27318,
+            "author": "fm1ck3y",
+            "engaged_at": "2026-12-03T14:18:56Z"
           },
           {
             "title": "Update sidecar image for 1-070 test",
@@ -9311,6 +9672,14 @@
             "number": 1588,
             "author": "jgwest",
             "engaged_at": "2026-11-24T09:32:38Z"
+          },
+          {
+            "title": "feat(sourceintegrity): verify Helm chart provenance (#3833)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30964",
+            "repo": "argoproj/argo-cd",
+            "number": 30964,
+            "author": "blakepettersson",
+            "engaged_at": "2026-11-23T19:59:12Z"
           },
           {
             "title": "chore: upgrade to Argo CD V3.6.2",
@@ -9657,6 +10026,14 @@
             "engaged_at": "2026-10-13T08:18:07Z"
           },
           {
+            "title": "feat(ui): add directory glob help and validation (#10880)",
+            "url": "https://github.com/argoproj/argo-cd/pull/28543",
+            "repo": "argoproj/argo-cd",
+            "number": 28543,
+            "author": "zupengwang",
+            "engaged_at": "2026-10-13T08:04:12Z"
+          },
+          {
             "title": "chore(dependabot): use directories to cater argocd-operator gomod",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1377",
             "repo": "redhat-developer/gitops-operator",
@@ -9753,6 +10130,14 @@
             "engaged_at": "2026-10-06T11:49:58Z"
           },
           {
+            "title": "feat(ui): add source integrity to project settings",
+            "url": "https://github.com/argoproj/argo-cd/pull/29411",
+            "repo": "argoproj/argo-cd",
+            "number": 29411,
+            "author": "kuci-JK",
+            "engaged_at": "2026-10-02T11:28:04Z"
+          },
+          {
             "title": "Test updates for 1.22.0 release",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1323",
             "repo": "redhat-developer/gitops-operator",
@@ -9811,8 +10196,734 @@
         ]
       },
       {
+        "login": "jannfis",
+        "reviews": 90,
+        "prs": [
+          {
+            "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30965",
+            "repo": "argoproj/argo-cd",
+            "number": 30965,
+            "author": "blakepettersson",
+            "engaged_at": "2026-12-11T20:52:39Z"
+          },
+          {
+            "title": "feat: add option to enable tracking annotation/label for CRDs",
+            "url": "https://github.com/argoproj/argo-cd/pull/27907",
+            "repo": "argoproj/argo-cd",
+            "number": 27907,
+            "author": "cjcocokrisp",
+            "engaged_at": "2026-12-10T17:03:40Z"
+          },
+          {
+            "title": "feat(sourceintegrity): verify Helm chart provenance (#3833)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30964",
+            "repo": "argoproj/argo-cd",
+            "number": 30964,
+            "author": "blakepettersson",
+            "engaged_at": "2026-12-10T14:52:46Z"
+          },
+          {
+            "title": "docs: add coordinated security release process to security policy",
+            "url": "https://github.com/argoproj/argo-cd/pull/31623",
+            "repo": "argoproj/argo-cd",
+            "number": 31623,
+            "author": "leoluz",
+            "engaged_at": "2026-12-09T16:50:48Z"
+          },
+          {
+            "title": "docs: promote progressive sync to stable",
+            "url": "https://github.com/argoproj/argo-cd/pull/31550",
+            "repo": "argoproj/argo-cd",
+            "number": 31550,
+            "author": "ranakan19",
+            "engaged_at": "2026-12-09T16:47:25Z"
+          },
+          {
+            "title": "feat: add observed generation to applicationset controller ",
+            "url": "https://github.com/argoproj/argo-cd/pull/30359",
+            "repo": "argoproj/argo-cd",
+            "number": 30359,
+            "author": "nodari-dev",
+            "engaged_at": "2026-12-08T00:40:20Z"
+          },
+          {
+            "title": "fix(replication): do not hold the forwarder lock while sending to a replica",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1201",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1201,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-07T17:39:01Z"
+          },
+          {
+            "title": "feat: create dedicated client cert for HA principal authentication",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1182",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1182,
+            "author": "jparsai",
+            "engaged_at": "2026-12-07T17:06:23Z"
+          },
+          {
+            "title": "fix(helm): use configured proxy for Azure ACR workload identity auth",
+            "url": "https://github.com/argoproj/argo-cd/pull/29675",
+            "repo": "argoproj/argo-cd",
+            "number": 29675,
+            "author": "Pratik-Redhat-Tech",
+            "engaged_at": "2026-12-03T14:52:31Z"
+          },
+          {
+            "title": "fix(agent): reconnect when the event stream ends with any error",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1208",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1208,
+            "author": "azilberberg-dn",
+            "engaged_at": "2026-12-02T14:06:47Z"
+          },
+          {
+            "title": "fix: retry on snap installation errors",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1252",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1252,
+            "author": "chetan-rns",
+            "engaged_at": "2026-11-23T20:10:08Z"
+          },
+          {
+            "title": "build(deps): Bump actions/checkout from 4.3.1 to 7.0.1",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1243",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1243,
+            "author": "dependabot",
+            "engaged_at": "2026-11-18T22:09:41Z"
+          },
+          {
+            "title": "build(deps): Bump golangci/golangci-lint-action from 8.0.0 to 9.3.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1242",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1242,
+            "author": "dependabot",
+            "engaged_at": "2026-11-18T22:09:08Z"
+          },
+          {
+            "title": "build(deps): Bump azure/setup-helm from 5.0.0 to 5.1.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1241",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1241,
+            "author": "dependabot",
+            "engaged_at": "2026-11-18T22:08:23Z"
+          },
+          {
+            "title": "build(deps): Bump golang.org/x/crypto from 0.58.0 to 0.59.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1232",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1232,
+            "author": "dependabot",
+            "engaged_at": "2026-11-18T03:46:12Z"
+          },
+          {
+            "title": "chore: upgrade v0.7.x branch to latest corresponding Argo CD dependency version to fix upstream vulns",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1240",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1240,
+            "author": "jgwest",
+            "engaged_at": "2026-11-18T02:01:23Z"
+          },
+          {
+            "title": "chore: upgrade v0.8.x branch to latest corresponding Argo CD dependency version to fix upstream vulns",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1239",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1239,
+            "author": "jgwest",
+            "engaged_at": "2026-11-18T02:00:52Z"
+          },
+          {
+            "title": "chore: upgrade v0.9.x branch to latest corresponding Argo CD dependency version to fix upstream vulns",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1238",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1238,
+            "author": "jgwest",
+            "engaged_at": "2026-11-18T02:00:35Z"
+          },
+          {
+            "title": "chore: upgrade v0.10.x branch to latest corresponding Argo CD dependency version to fix upstream vulns",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1237",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1237,
+            "author": "jgwest",
+            "engaged_at": "2026-11-17T16:01:59Z"
+          },
+          {
+            "title": "fix(deps): upgrade dlclark/regexp2 from v1.12.0 to v2.13.0 (CVE-2026-77299) (cherry-pick #31005 for 3.6)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31039",
+            "repo": "argoproj/argo-cd",
+            "number": 31039,
+            "author": "chengfang",
+            "engaged_at": "2026-11-17T15:56:00Z"
+          },
+          {
+            "title": "fix(deps): upgrade dlclark/regexp2 from v1.12.0 to v2.13.0 (CVE-2026-77299) (#31005)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31027",
+            "repo": "argoproj/argo-cd",
+            "number": 31027,
+            "author": "nmirasch",
+            "engaged_at": "2026-11-16T17:45:37Z"
+          },
+          {
+            "title": "fix(deps): upgrade dlclark/regexp2 to v2.13.0 (CVE-2026-77299) (#31005)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31026",
+            "repo": "argoproj/argo-cd",
+            "number": 31026,
+            "author": "nmirasch",
+            "engaged_at": "2026-11-16T17:45:10Z"
+          },
+          {
+            "title": "fix(deps): upgrade dlclark/regexp2  to v2.13.0 (CVE-2026-77299) (#31005)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31025",
+            "repo": "argoproj/argo-cd",
+            "number": 31025,
+            "author": "nmirasch",
+            "engaged_at": "2026-11-16T16:13:14Z"
+          },
+          {
+            "title": "test(application): add unit coverage for the application manager",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1205",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1205,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-13T15:32:11Z"
+          },
+          {
+            "title": "test(kube): add unit coverage for the kubernetes client helpers",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1204",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1204,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-13T14:10:56Z"
+          },
+          {
+            "title": "test(appproject): add unit coverage for the appproject manager",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1203",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1203,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-13T14:10:11Z"
+          },
+          {
+            "title": "test(replication): add unit coverage for the event forwarder",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1198",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1198,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-13T13:10:10Z"
+          },
+          {
+            "title": "test(event): add unit coverage for event construction and parsing",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1197",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1197,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-13T13:09:24Z"
+          },
+          {
+            "title": "test(redisproxy): add unit coverage across parsing, config and connection handling",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1196",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1196,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-13T04:11:40Z"
+          },
+          {
+            "title": "ci: add /assign and /unassign issue self-assignment workflow",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1194",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1194,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-13T04:10:42Z"
+          },
+          {
+            "title": "build(deps): Bump goreleaser/goreleaser-action from 7.0.0 to 7.3.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1222",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1222,
+            "author": "dependabot",
+            "engaged_at": "2026-11-13T04:09:22Z"
+          },
+          {
+            "title": "fix: bind log/terminal stream to owner agent",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1224",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1224,
+            "author": "jparsai",
+            "engaged_at": "2026-11-13T00:40:49Z"
+          },
+          {
+            "title": "chore(deps): bump Argo CD to v3.6.1 and Image Updater to v1.5.0",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1550",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1550,
+            "author": "chengfang",
+            "engaged_at": "2026-11-12T22:59:24Z"
+          },
+          {
+            "title": "feat(resourceproxy): run requests as the impersonated service account",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1225",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1225,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-12T19:12:41Z"
+          },
+          {
+            "title": "build(deps): Bump syntaqx/setup-kustomize from 1.0.3 to 2.0.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1223",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1223,
+            "author": "dependabot",
+            "engaged_at": "2026-11-12T12:53:07Z"
+          },
+          {
+            "title": "test(repository): add unit coverage for the repository manager",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1202",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1202,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-11T15:23:59Z"
+          },
+          {
+            "title": "test(tlsutil): add unit coverage for TLS reloading and key helpers",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1206",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1206,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-11T14:04:15Z"
+          },
+          {
+            "title": "build(deps): Bump actions/upload-artifact from 4.4.3 to 7.0.2",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1211",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1211,
+            "author": "dependabot",
+            "engaged_at": "2026-11-11T13:10:30Z"
+          },
+          {
+            "title": "build(deps): Bump actions/setup-go from 5.0.0 to 7.0.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1212",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1212,
+            "author": "dependabot",
+            "engaged_at": "2026-11-11T13:08:46Z"
+          },
+          {
+            "title": "build(deps): Bump losisin/helm-docs-github-action from 1.8.0 to 2.0.1",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1213",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1213,
+            "author": "dependabot",
+            "engaged_at": "2026-11-11T13:07:54Z"
+          },
+          {
+            "title": "build(deps): Bump anchore/sbom-action/download-syft from 0.24.0 to 0.24.3",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1214",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1214,
+            "author": "dependabot",
+            "engaged_at": "2026-11-11T13:07:13Z"
+          },
+          {
+            "title": "build(deps): Bump tj-actions/changed-files from 45.0.3 to 47.0.6",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1215",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1215,
+            "author": "dependabot",
+            "engaged_at": "2026-11-11T13:06:41Z"
+          },
+          {
+            "title": "fix: verify agent ownership of Applications on inbound events",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1191",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1191,
+            "author": "chetan-rns",
+            "engaged_at": "2026-11-10T22:25:17Z"
+          },
+          {
+            "title": "build(deps): Bump google.golang.org/grpc from 1.84.0 to 1.85.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1178",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1178,
+            "author": "dependabot",
+            "engaged_at": "2026-11-10T21:40:03Z"
+          },
+          {
+            "title": "build(deps): Bump golang.org/x/sync from 0.24.0 to 0.25.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1217",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1217,
+            "author": "dependabot",
+            "engaged_at": "2026-11-10T21:39:35Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/go-jose/go-jose/v4 from 4.1.7 to 4.1.9",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1216",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1216,
+            "author": "dependabot",
+            "engaged_at": "2026-11-10T21:39:13Z"
+          },
+          {
+            "title": "release: init 0.11.0 release on branch release-0.11",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1218",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1218,
+            "author": "github-actions",
+            "engaged_at": "2026-11-10T21:38:17Z"
+          },
+          {
+            "title": "fix(agent): drop ownerReferences from repository secrets in managed mode",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1199",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1199,
+            "author": "orshih6",
+            "engaged_at": "2026-11-10T20:12:17Z"
+          },
+          {
+            "title": "ci: enable Dependabot updates for GitHub Actions",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1195",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1195,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-10T19:15:35Z"
+          },
+          {
+            "title": "feat(agent): reload client TLS certificate without restart",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1168",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1168,
+            "author": "sathwick-p",
+            "engaged_at": "2026-11-09T19:19:47Z"
+          },
+          {
+            "title": "feat: make destination-based mapping the default",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1186",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1186,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-05T01:16:46Z"
+          },
+          {
+            "title": "feat: warn that namespace-based mapping is deprecated",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1185",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1185,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-05T01:15:40Z"
+          },
+          {
+            "title": "fix(redisproxy): resubscribe live view after an agent restart",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1171",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1171,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-04T18:08:07Z"
+          },
+          {
+            "title": "ci(e2e): pin goreman and use the go.mod toolchain in the e2e job",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1177",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1177,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-04T17:54:41Z"
+          },
+          {
+            "title": "feat: rewrite AppProject destinationServiceAccounts for agents",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1179",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1179,
+            "author": "Rizwana777",
+            "engaged_at": "2026-11-04T17:53:10Z"
+          },
+          {
+            "title": "chore(deps): Bump github.com/grpc-ecosystem/grpc-gateway/v2 to 2.29.0",
+            "url": "https://github.com/argoproj/argo-cd/pull/30732",
+            "repo": "argoproj/argo-cd",
+            "number": 30732,
+            "author": "akhilnittala",
+            "engaged_at": "2026-11-04T16:30:42Z"
+          },
+          {
+            "title": "fix(agent): keep the re-created app when the principal deletes and re-creates it",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1183",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1183,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-04T14:54:48Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/go-jose/go-jose/v4 from 4.1.6 to 4.1.7",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1184",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1184,
+            "author": "dependabot",
+            "engaged_at": "2026-11-04T13:07:44Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/Shopify/toxiproxy/v2 from 2.12.0 to 2.13.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1158",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1158,
+            "author": "dependabot",
+            "engaged_at": "2026-10-30T17:53:14Z"
+          },
+          {
+            "title": "fix(e2e): wait for agents to connect before running tests",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1176",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1176,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-10-30T01:24:37Z"
+          },
+          {
+            "title": "fix: stop leaking redis subscription goroutines in agent and principal",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1173",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1173,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-10-28T18:36:29Z"
+          },
+          {
+            "title": "feat(helm/agent): add rbac.extraRules and rbac.extraClusterRules",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1156",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1156,
+            "author": "ksdpmx",
+            "engaged_at": "2026-10-26T23:12:45Z"
+          },
+          {
+            "title": "chore: switch to gcr.io-hosted redis",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1164",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1164,
+            "author": "jgwest",
+            "engaged_at": "2026-10-26T13:53:06Z"
+          },
+          {
+            "title": "fix: keep an autonomous agent's AppProject destinations on resync",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1167",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1167,
+            "author": "jadhavgaurav",
+            "engaged_at": "2026-10-24T14:29:18Z"
+          },
+          {
+            "title": "fix(security): emudhra CA certs compromise for release 3.3 ",
+            "url": "https://github.com/argoproj/argo-cd/pull/30349",
+            "repo": "argoproj/argo-cd",
+            "number": 30349,
+            "author": "dudinea",
+            "engaged_at": "2026-10-22T13:18:35Z"
+          },
+          {
+            "title": "fix: invalid loglevel should log an error instead of fatal",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1157",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1157,
+            "author": "chetan-rns",
+            "engaged_at": "2026-10-21T23:39:28Z"
+          },
+          {
+            "title": "chore: remove E2E agent connection to principal repo server",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1160",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1160,
+            "author": "jgwest",
+            "engaged_at": "2026-10-21T23:38:20Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/go-jose/go-jose/v4 from 4.1.5 to 4.1.6",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1159",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1159,
+            "author": "dependabot",
+            "engaged_at": "2026-10-20T01:26:17Z"
+          },
+          {
+            "title": "fix(ctl): reject agent names already used by another cluster",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1154",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1154,
+            "author": "ksdpmx",
+            "engaged_at": "2026-10-16T17:07:18Z"
+          },
+          {
+            "title": "docs: Fix typo in getting started",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1155",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1155,
+            "author": "jsoref",
+            "engaged_at": "2026-10-16T13:35:45Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.5.4 to 3.5.5",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1153",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1153,
+            "author": "dependabot",
+            "engaged_at": "2026-10-15T18:52:37Z"
+          },
+          {
+            "title": "fix(helm): update principal chart app version",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1150",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1150,
+            "author": "sean0407",
+            "engaged_at": "2026-10-14T15:31:37Z"
+          },
+          {
+            "title": "build(deps): Bump golang.org/x/crypto from 0.57.0 to 0.58.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1148",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1148,
+            "author": "dependabot",
+            "engaged_at": "2026-10-14T12:16:00Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/argoproj/argo-cd/v3 from 3.5.3 to 3.5.4",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1147",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1147,
+            "author": "dependabot",
+            "engaged_at": "2026-10-14T12:15:36Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/prometheus/client_golang from 1.24.1 to 1.25.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1146",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1146,
+            "author": "dependabot",
+            "engaged_at": "2026-10-14T12:15:18Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/alicebob/miniredis/v2 from 2.39.0 to 2.40.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1145",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1145,
+            "author": "dependabot",
+            "engaged_at": "2026-10-14T12:14:45Z"
+          },
+          {
+            "title": "feat(tls): configure curve preferences",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1138",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1138,
+            "author": "akhilnittala",
+            "engaged_at": "2026-10-13T12:16:42Z"
+          },
+          {
+            "title": "feat: process resource requests concurrently and deliver responses without polling",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1110",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1110,
+            "author": "chrodrigues",
+            "engaged_at": "2026-10-13T12:09:49Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/spiffe/go-spiffe/v2 from 2.8.2 to 2.9.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1142",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1142,
+            "author": "dependabot",
+            "engaged_at": "2026-10-11T23:44:51Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/grpc-ecosystem/go-grpc-middleware/providers/prometheus from 1.1.0 to 1.1.1",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1140",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1140,
+            "author": "dependabot",
+            "engaged_at": "2026-10-11T23:44:31Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/redis/go-redis/v9 from 9.22.0 to 9.23.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1139",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1139,
+            "author": "dependabot",
+            "engaged_at": "2026-10-11T23:44:12Z"
+          },
+          {
+            "title": "build(deps): Bump golang.org/x/sync from 0.23.0 to 0.24.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1141",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1141,
+            "author": "dependabot",
+            "engaged_at": "2026-10-11T23:43:42Z"
+          },
+          {
+            "title": "docs: refactor agent mode behaviours to child topics",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1126",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1126,
+            "author": "jgwest",
+            "engaged_at": "2026-10-11T23:43:14Z"
+          },
+          {
+            "title": "feat(tls): configure curve preferences",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1137",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1137,
+            "author": "akhilnittala",
+            "engaged_at": "2026-10-07T17:17:51Z"
+          },
+          {
+            "title": "build(deps): Bump go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc from 1.46.0 to 1.47.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1134",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1134,
+            "author": "dependabot",
+            "engaged_at": "2026-10-06T14:48:04Z"
+          },
+          {
+            "title": "build(deps): Bump go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc from 0.71.0 to 0.72.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1133",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1133,
+            "author": "dependabot",
+            "engaged_at": "2026-10-06T13:49:41Z"
+          },
+          {
+            "title": "fix: raise gRPC message limit on HA replication",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1135",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1135,
+            "author": "drewbailey",
+            "engaged_at": "2026-10-06T13:37:42Z"
+          },
+          {
+            "title": "build(deps): Bump go.opentelemetry.io/otel/sdk from 1.46.0 to 1.47.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1132",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1132,
+            "author": "dependabot",
+            "engaged_at": "2026-10-06T12:21:37Z"
+          },
+          {
+            "title": "build(deps): Bump go.opentelemetry.io/otel from 1.46.0 to 1.47.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1131",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1131,
+            "author": "dependabot",
+            "engaged_at": "2026-10-06T12:21:16Z"
+          },
+          {
+            "title": "fix: avoid orphaned resources when deletions race",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1127",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1127,
+            "author": "chetan-rns",
+            "engaged_at": "2026-10-02T19:03:36Z"
+          }
+        ]
+      },
+      {
         "login": "chengfang",
-        "reviews": 88,
+        "reviews": 89,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -10125,6 +11236,14 @@
             "number": 1895,
             "author": "dkarpele",
             "engaged_at": "2026-10-30T19:38:34Z"
+          },
+          {
+            "title": "feat: add default CA bundle for clusters (#29170)",
+            "url": "https://github.com/argoproj/argo-cd/pull/29303",
+            "repo": "argoproj/argo-cd",
+            "number": 29303,
+            "author": "KHARSHAVARDHAN-eng",
+            "engaged_at": "2026-10-29T14:33:12Z"
           },
           {
             "title": "feat(tls): Configure Image Updater Curve Preferences",
@@ -11734,7 +12853,7 @@
       },
       {
         "login": "aali309",
-        "reviews": 57,
+        "reviews": 66,
         "prs": [
           {
             "title": "fix: A \"fix\" for CVE-2026-155438 DOMPurify. (1.22: #12507)",
@@ -11969,12 +13088,36 @@
             "engaged_at": "2026-11-27T15:17:48Z"
           },
           {
+            "title": "fix(applicationset): log application names when refreshing",
+            "url": "https://github.com/argoproj/argo-cd/pull/31228",
+            "repo": "argoproj/argo-cd",
+            "number": 31228,
+            "author": "joshbarros",
+            "engaged_at": "2026-11-25T17:32:07Z"
+          },
+          {
+            "title": "docs: note that deleting a child Application from the resource tree needs get and delete on the child (#26364)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31268",
+            "repo": "argoproj/argo-cd",
+            "number": 31268,
+            "author": "ppapapetrou76",
+            "engaged_at": "2026-11-25T17:00:27Z"
+          },
+          {
             "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
             "url": "https://github.com/argoproj/argo-cd/pull/30965",
             "repo": "argoproj/argo-cd",
             "number": 30965,
             "author": "blakepettersson",
             "engaged_at": "2026-11-23T22:42:02Z"
+          },
+          {
+            "title": "feat(sourceintegrity): verify Helm chart provenance (#3833)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30964",
+            "repo": "argoproj/argo-cd",
+            "number": 30964,
+            "author": "blakepettersson",
+            "engaged_at": "2026-11-23T21:35:18Z"
           },
           {
             "title": "fix: Bump up the version for 1.22.z",
@@ -12113,6 +13256,14 @@
             "engaged_at": "2026-11-13T17:07:00Z"
           },
           {
+            "title": "fix(helm): use configured proxy for Azure ACR workload identity auth",
+            "url": "https://github.com/argoproj/argo-cd/pull/29675",
+            "repo": "argoproj/argo-cd",
+            "number": 29675,
+            "author": "Pratik-Redhat-Tech",
+            "engaged_at": "2026-11-13T16:58:07Z"
+          },
+          {
             "title": "task: Backport dashboard overview changes to release-4.18 branch",
             "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/322",
             "repo": "redhat-developer/gitops-console-plugin",
@@ -12121,12 +13272,28 @@
             "engaged_at": "2026-11-12T21:22:07Z"
           },
           {
+            "title": "fix(ui): select apps by identity in Sync/Refresh Apps panels (#20695, #22178)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30557",
+            "repo": "argoproj/argo-cd",
+            "number": 30557,
+            "author": "discostur",
+            "engaged_at": "2026-11-12T16:24:15Z"
+          },
+          {
             "title": "feat: Add View AI Recommendation link to agentic run (#11491)",
             "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/317",
             "repo": "redhat-developer/gitops-console-plugin",
             "number": 317,
             "author": "keithchong",
             "engaged_at": "2026-11-10T20:55:19Z"
+          },
+          {
+            "title": "ci(renovate): allow storage.googleapis.com egress",
+            "url": "https://github.com/argoproj/argo-cd/pull/30919",
+            "repo": "argoproj/argo-cd",
+            "number": 30919,
+            "author": "rumstead",
+            "engaged_at": "2026-11-10T19:01:10Z"
           },
           {
             "title": "App-history-and-ui-rollback-ui-test",
@@ -12169,12 +13336,36 @@
             "engaged_at": "2026-10-26T20:42:56Z"
           },
           {
+            "title": "feat(ui): add source integrity to project settings",
+            "url": "https://github.com/argoproj/argo-cd/pull/29411",
+            "repo": "argoproj/argo-cd",
+            "number": 29411,
+            "author": "kuci-JK",
+            "engaged_at": "2026-10-23T17:18:54Z"
+          },
+          {
             "title": "fix(ImageUpdater): GITOPS-11648 zombie Git processes when the operator starts /manager as PID 1",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1352",
             "repo": "redhat-developer/gitops-operator",
             "number": 1352,
             "author": "chengfang",
             "engaged_at": "2026-10-22T18:16:42Z"
+          },
+          {
+            "title": "feat(syncPolicy): Allow to define prune by default for manual sync applications.",
+            "url": "https://github.com/argoproj/argo-cd/pull/30028",
+            "repo": "argoproj/argo-cd",
+            "number": 30028,
+            "author": "akhilnittala",
+            "engaged_at": "2026-10-22T14:40:24Z"
+          },
+          {
+            "title": "fix(repository): resolve race condition for same repo and revision in concurrent operations",
+            "url": "https://github.com/argoproj/argo-cd/pull/30346",
+            "repo": "argoproj/argo-cd",
+            "number": 30346,
+            "author": "afzal442",
+            "engaged_at": "2026-10-22T14:00:12Z"
           },
           {
             "title": "fix(repo-server): Correctly inherit resources for init-container",
@@ -12196,7 +13387,7 @@
       },
       {
         "login": "ranakan19",
-        "reviews": 37,
+        "reviews": 45,
         "prs": [
           {
             "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation (#1607)",
@@ -12207,12 +13398,60 @@
             "engaged_at": "2026-12-17T14:09:58Z"
           },
           {
+            "title": "fix(appset): sync OutOfSync healthy apps in RollingSync (#29240)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31287",
+            "repo": "argoproj/argo-cd",
+            "number": 31287,
+            "author": "mubarak-j",
+            "engaged_at": "2026-12-07T14:31:41Z"
+          },
+          {
+            "title": "fix(progressivesync): transition OutOfSync healthy applications to Waiting (#29240)",
+            "url": "https://github.com/argoproj/argo-cd/pull/29439",
+            "repo": "argoproj/argo-cd",
+            "number": 29439,
+            "author": "KHARSHAVARDHAN-eng",
+            "engaged_at": "2026-12-07T14:26:43Z"
+          },
+          {
             "title": "fix(appset): log application names instead of full objects in progressive sync (#31223)",
             "url": "https://github.com/argoproj/argo-cd/pull/31227",
             "repo": "argoproj/argo-cd",
             "number": 31227,
             "author": "TINGyu123644",
             "engaged_at": "2026-11-30T08:31:54Z"
+          },
+          {
+            "title": "docs: warn about Gateway API same-host HTTP and gRPC routes",
+            "url": "https://github.com/argoproj/argo-cd/pull/31235",
+            "repo": "argoproj/argo-cd",
+            "number": 31235,
+            "author": "joshbarros",
+            "engaged_at": "2026-11-24T18:35:55Z"
+          },
+          {
+            "title": "fix(applicationset): log application names when refreshing",
+            "url": "https://github.com/argoproj/argo-cd/pull/31228",
+            "repo": "argoproj/argo-cd",
+            "number": 31228,
+            "author": "joshbarros",
+            "engaged_at": "2026-11-24T18:27:58Z"
+          },
+          {
+            "title": "feat: Expose API server warnings in Argo CD UI",
+            "url": "https://github.com/argoproj/argo-cd/pull/28849",
+            "repo": "argoproj/argo-cd",
+            "number": 28849,
+            "author": "toVersus",
+            "engaged_at": "2026-11-19T17:33:13Z"
+          },
+          {
+            "title": "fix(helm): use configured proxy for Azure ACR workload identity auth",
+            "url": "https://github.com/argoproj/argo-cd/pull/29675",
+            "repo": "argoproj/argo-cd",
+            "number": 29675,
+            "author": "Pratik-Redhat-Tech",
+            "engaged_at": "2026-11-03T16:22:52Z"
           },
           {
             "title": "chore(deps): bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6 in /argocd-operator",
@@ -12229,6 +13468,22 @@
             "number": 1486,
             "author": "dependabot",
             "engaged_at": "2026-11-02T16:48:53Z"
+          },
+          {
+            "title": "chore(deps): bump slack-go to v0.23.1 and golang.org/x/net to v0.53.0 (cherry-pick #28377 for 3.5)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30696",
+            "repo": "argoproj/argo-cd",
+            "number": 30696,
+            "author": "argo-cd-cherry-pick-bot",
+            "engaged_at": "2026-11-02T02:47:19Z"
+          },
+          {
+            "title": "feat(syncPolicy): Allow to define prune by default for manual sync applications.",
+            "url": "https://github.com/argoproj/argo-cd/pull/30028",
+            "repo": "argoproj/argo-cd",
+            "number": 30028,
+            "author": "akhilnittala",
+            "engaged_at": "2026-10-29T15:56:23Z"
           },
           {
             "title": "chore(deps): bump github.com/argoproj-labs/gitops-promoter from 0.35.0 to 0.45.3",
@@ -12498,7 +13753,7 @@
       },
       {
         "login": "keithchong",
-        "reviews": 36,
+        "reviews": 42,
         "prs": [
           {
             "title": "tests(E2E): Unify parallel unique tests",
@@ -12507,6 +13762,14 @@
             "number": 1575,
             "author": "olivergondza",
             "engaged_at": "2026-12-16T04:15:44Z"
+          },
+          {
+            "title": "feat: Expose API server warnings in Argo CD UI",
+            "url": "https://github.com/argoproj/argo-cd/pull/28849",
+            "repo": "argoproj/argo-cd",
+            "number": 28849,
+            "author": "toVersus",
+            "engaged_at": "2026-12-15T06:48:49Z"
           },
           {
             "title": "Fix reset column widths v1.23",
@@ -12555,6 +13818,22 @@
             "number": 1607,
             "author": "ranakan19",
             "engaged_at": "2026-12-01T16:53:43Z"
+          },
+          {
+            "title": "feat(ui): add source integrity to project settings",
+            "url": "https://github.com/argoproj/argo-cd/pull/29411",
+            "repo": "argoproj/argo-cd",
+            "number": 29411,
+            "author": "kuci-JK",
+            "engaged_at": "2026-12-01T13:29:52Z"
+          },
+          {
+            "title": "fix(ui): select apps by identity in Sync/Refresh Apps panels (#20695,#22178) (#30557)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31273",
+            "repo": "argoproj/argo-cd",
+            "number": 31273,
+            "author": "aali309",
+            "engaged_at": "2026-11-25T20:49:54Z"
           },
           {
             "title": "bump(deps): force parse5 \u003e=8.1.1 for CVE-2026-133245",
@@ -12619,6 +13898,14 @@
             "number": 348,
             "author": "aali309",
             "engaged_at": "2026-11-24T21:09:53Z"
+          },
+          {
+            "title": "fix(ui): select apps by identity in Sync/Refresh Apps panels (#20695, #22178)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30557",
+            "repo": "argoproj/argo-cd",
+            "number": 30557,
+            "author": "discostur",
+            "engaged_at": "2026-11-24T13:30:49Z"
           },
           {
             "title": "fix: cherry-pick enable Topology Rollouts when ClusterVersion is unreadable to v1.20 branch",
@@ -12787,12 +14074,28 @@
             "number": 301,
             "author": "trdoyle81",
             "engaged_at": "2026-10-05T19:04:28Z"
+          },
+          {
+            "title": "fix(ui): reduce Applications virtual-scroll flicker on scroll (cherry-pick #29935 for 3.6)",
+            "url": "https://github.com/argoproj/argo-cd/pull/29972",
+            "repo": "argoproj/argo-cd",
+            "number": 29972,
+            "author": "argo-cd-cherry-pick-bot",
+            "engaged_at": "2026-10-02T16:32:57Z"
+          },
+          {
+            "title": "fix(ui): reduce Applications virtual-scroll flicker on scroll",
+            "url": "https://github.com/argoproj/argo-cd/pull/29935",
+            "repo": "argoproj/argo-cd",
+            "number": 29935,
+            "author": "aali309",
+            "engaged_at": "2026-10-02T15:50:05Z"
           }
         ]
       },
       {
         "login": "anandf",
-        "reviews": 24,
+        "reviews": 29,
         "prs": [
           {
             "title": "test fix: Add a wait time for ArgoCD to come up",
@@ -12825,6 +14128,14 @@
             "number": 1638,
             "author": "akhilnittala",
             "engaged_at": "2026-12-04T11:06:10Z"
+          },
+          {
+            "title": "fix(helm): use configured proxy for Azure ACR workload identity auth (cherry-pick #29675 for 3.5)",
+            "url": "https://github.com/argoproj/argo-cd/pull/31468",
+            "repo": "argoproj/argo-cd",
+            "number": 31468,
+            "author": "argo-cd-cherry-pick-bot",
+            "engaged_at": "2026-12-04T10:41:06Z"
           },
           {
             "title": "fix: stop no-op updates on every reconcile",
@@ -12875,6 +14186,22 @@
             "engaged_at": "2026-11-17T07:17:06Z"
           },
           {
+            "title": "chore: Upgrade golang to 1.27.3",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1209",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1209,
+            "author": "jannfis",
+            "engaged_at": "2026-11-10T03:55:04Z"
+          },
+          {
+            "title": "feat(syncPolicy): Allow to define prune by default for manual sync applications.",
+            "url": "https://github.com/argoproj/argo-cd/pull/30028",
+            "repo": "argoproj/argo-cd",
+            "number": 30028,
+            "author": "akhilnittala",
+            "engaged_at": "2026-10-31T08:15:36Z"
+          },
+          {
             "title": "GITOPS-11058 use argocd-redis secret by default",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1320",
             "repo": "redhat-developer/gitops-operator",
@@ -12889,6 +14216,14 @@
             "number": 2412,
             "author": "Pratik-Redhat-Tech",
             "engaged_at": "2026-10-27T12:13:49Z"
+          },
+          {
+            "title": "feat(cli): implement OAuth 2.0 Device Authorization Grant (Beta)",
+            "url": "https://github.com/argoproj/argo-cd/pull/29198",
+            "repo": "argoproj/argo-cd",
+            "number": 29198,
+            "author": "dkarpele",
+            "engaged_at": "2026-10-22T15:41:14Z"
           },
           {
             "title": "chore: move some safe sequential E2E tests to parallel",
@@ -12939,6 +14274,14 @@
             "engaged_at": "2026-10-13T09:21:24Z"
           },
           {
+            "title": "feat(SyncWindow): CRD for sync window",
+            "url": "https://github.com/argoproj/argo-cd/pull/28840",
+            "repo": "argoproj/argo-cd",
+            "number": 28840,
+            "author": "adityaraj178",
+            "engaged_at": "2026-10-13T06:57:42Z"
+          },
+          {
             "title": "feat(e2e): Rerun failing ginkgo tests to spot flakes easily",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1346",
             "repo": "redhat-developer/gitops-operator",
@@ -12985,6 +14328,180 @@
             "number": 1294,
             "author": "olivergondza",
             "engaged_at": "2026-09-30T06:38:00Z"
+          }
+        ]
+      },
+      {
+        "login": "chetan-rns",
+        "reviews": 21,
+        "prs": [
+          {
+            "title": "fix: send GPG key delete event to agents when ConfigMap was deleted before they connected",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1245",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1245,
+            "author": "jparsai",
+            "engaged_at": "2026-12-17T10:49:08Z"
+          },
+          {
+            "title": "fix: deliver a refresh to an application without annotations in autonomous mode",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1280",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1280,
+            "author": "alex00010",
+            "engaged_at": "2026-12-03T12:18:38Z"
+          },
+          {
+            "title": "fix(principal): do not crash on proxy responses when the proxy is disabled",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1277",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1277,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-02T11:20:33Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/wI2L/jsondiff from 0.7.1 to 0.7.2",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1284",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1284,
+            "author": "dependabot",
+            "engaged_at": "2026-12-01T12:53:02Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/alicebob/miniredis/v2 from 2.40.0 to 2.41.0",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1283",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1283,
+            "author": "dependabot",
+            "engaged_at": "2026-12-01T12:52:25Z"
+          },
+          {
+            "title": "docs: clarify application-controller placement on the control plane",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1248",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1248,
+            "author": "yashwanthkumarsuruneni",
+            "engaged_at": "2026-11-23T13:09:30Z"
+          },
+          {
+            "title": "chore: upgrade to newer go version and packages [0.7.x]",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1249",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1249,
+            "author": "jgwest",
+            "engaged_at": "2026-11-23T11:13:11Z"
+          },
+          {
+            "title": "build(deps): Bump github.com/klauspost/compress from 1.18.0 to 1.18.7 in /hack/sync-consistency-util",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1236",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1236,
+            "author": "dependabot",
+            "engaged_at": "2026-11-17T14:45:46Z"
+          },
+          {
+            "title": "build(deps): Bump sigstore/cosign-installer from 4.1.0 to 4.1.3",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1221",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1221,
+            "author": "dependabot",
+            "engaged_at": "2026-11-17T14:08:46Z"
+          },
+          {
+            "title": "fix(principal): add the refresh annotation to an application that has no annotations",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1230",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1230,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-17T11:13:36Z"
+          },
+          {
+            "title": "feat: add build/release of argocd-agent-cli windows binaries",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1233",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1233,
+            "author": "jgwest",
+            "engaged_at": "2026-11-17T10:40:20Z"
+          },
+          {
+            "title": "fix(agent): mark a managed deletion as expected when the update before it fails",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1229",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1229,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-17T06:28:24Z"
+          },
+          {
+            "title": "fix(principal): serialize Send on the Subscribe stream",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1175",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1175,
+            "author": "xperrotti",
+            "engaged_at": "2026-11-12T08:45:50Z"
+          },
+          {
+            "title": "chore: Fix up go.mod tidiness",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1219",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1219,
+            "author": "jannfis",
+            "engaged_at": "2026-11-11T04:08:47Z"
+          },
+          {
+            "title": "chore: Upgrade golang to 1.27.3",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1209",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1209,
+            "author": "jannfis",
+            "engaged_at": "2026-11-10T04:22:36Z"
+          },
+          {
+            "title": "chore: Add Route/FRP-based Reverse Tunnel",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1162",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1162,
+            "author": "jgwest",
+            "engaged_at": "2026-11-02T11:23:26Z"
+          },
+          {
+            "title": "ci(e2e): pin goreman and use the go.mod toolchain in the e2e job",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1177",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1177,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-11-02T10:40:29Z"
+          },
+          {
+            "title": "fix: stop leaking redis subscription goroutines in agent and principal",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1173",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1173,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-10-27T12:22:48Z"
+          },
+          {
+            "title": "feat(tls): Configure TLS Curve Preferences for Openshift 5.1 Goals",
+            "url": "https://github.com/redhat-developer/gitops-backend/pull/73",
+            "repo": "redhat-developer/gitops-backend",
+            "number": 73,
+            "author": "akhilnittala",
+            "engaged_at": "2026-10-09T10:53:12Z"
+          },
+          {
+            "title": "feat: support custom labels in self-registration cluster secret",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1124",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1124,
+            "author": "jparsai",
+            "engaged_at": "2026-10-07T06:50:35Z"
+          },
+          {
+            "title": "docs: remove applicationset warning and fix typos in migration doc",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1128",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1128,
+            "author": "jgwest",
+            "engaged_at": "2026-09-30T12:38:57Z"
           }
         ]
       },
@@ -13148,7 +14665,7 @@
       },
       {
         "login": "jparsai",
-        "reviews": 13,
+        "reviews": 17,
         "prs": [
           {
             "title": "feat(helm/principal): add deploymentAnnotations value for Deployment metadata annotations",
@@ -13199,12 +14716,28 @@
             "engaged_at": "2026-11-30T11:35:17Z"
           },
           {
+            "title": "feat: Reject private keys in the agent's root CA configuration",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1256",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1256,
+            "author": "jgwest",
+            "engaged_at": "2026-11-27T07:25:21Z"
+          },
+          {
             "title": "fix(install): default principal.auth to the explicit mtls:subject: form",
             "url": "https://github.com/argoproj-labs/argocd-agent/pull/1246",
             "repo": "argoproj-labs/argocd-agent",
             "number": 1246,
             "author": "yellowhat",
             "engaged_at": "2026-11-25T14:49:33Z"
+          },
+          {
+            "title": "chore: upgrade to Argo CD v3.6.3 [0.11.x]",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1261",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1261,
+            "author": "jgwest",
+            "engaged_at": "2026-11-25T12:10:55Z"
           },
           {
             "title": "Update to latest commit of argo-rollouts-manager 'e3de64a389749d2564f21e9ac25487b730cb4d14'",
@@ -13231,6 +14764,14 @@
             "engaged_at": "2026-11-04T14:39:00Z"
           },
           {
+            "title": "chore: switch to gcr.io-hosted redis",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1164",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1164,
+            "author": "jgwest",
+            "engaged_at": "2026-10-26T13:50:18Z"
+          },
+          {
             "title": "Upgrade to Argo Rollouts v1.10.1",
             "url": "https://github.com/argoproj-labs/argo-rollouts-manager/pull/148",
             "repo": "argoproj-labs/argo-rollouts-manager",
@@ -13247,12 +14788,224 @@
             "engaged_at": "2026-10-13T14:06:58Z"
           },
           {
+            "title": "fix: restrict resource proxy NetworkPolicy to Argo CD server",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1129",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1129,
+            "author": "Rizwana777",
+            "engaged_at": "2026-10-08T14:43:25Z"
+          },
+          {
             "title": "chore: use port-forward to login to argocd server in E2E Tests",
             "url": "https://github.com/redhat-developer/gitops-operator/pull/1315",
             "repo": "redhat-developer/gitops-operator",
             "number": 1315,
             "author": "jgwest",
             "engaged_at": "2026-10-07T13:29:31Z"
+          }
+        ]
+      },
+      {
+        "login": "cjcocokrisp",
+        "reviews": 12,
+        "prs": [
+          {
+            "title": "chore: update promoter to 0.35.3",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1659",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1659,
+            "author": "dkarpele",
+            "engaged_at": "2026-12-18T16:47:18Z"
+          },
+          {
+            "title": "docs(proposal): Use Multiple DrySources for Source Hydrator",
+            "url": "https://github.com/argoproj/argo-cd/pull/31783",
+            "repo": "argoproj/argo-cd",
+            "number": 31783,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-17T13:38:47Z"
+          },
+          {
+            "title": "docs: proposal for multiple drySources in source hydrator (#26804)",
+            "url": "https://github.com/argoproj/argo-cd/pull/28182",
+            "repo": "argoproj/argo-cd",
+            "number": 28182,
+            "author": "frankkerschbaumer",
+            "engaged_at": "2026-12-16T15:29:28Z"
+          },
+          {
+            "title": "docs: add proposal to restrict the default AppProject ",
+            "url": "https://github.com/argoproj/argo-cd/pull/31571",
+            "repo": "argoproj/argo-cd",
+            "number": 31571,
+            "author": "nitishfy",
+            "engaged_at": "2026-12-11T20:14:06Z"
+          },
+          {
+            "title": "chore(dependabot): Prevent suggesting upgrade to replaced or manually-synced deps",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1653",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1653,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-08T14:00:04Z"
+          },
+          {
+            "title": "tests: Fix tests for 1.23 RC",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1640",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1640,
+            "author": "varshab1210",
+            "engaged_at": "2026-12-04T14:12:28Z"
+          },
+          {
+            "title": "chore: switch from taiki-e/install-action to bash script",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1297",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1297,
+            "author": "jgwest",
+            "engaged_at": "2026-12-03T17:55:06Z"
+          },
+          {
+            "title": "fix(resource): handle Elasticsearch health phases",
+            "url": "https://github.com/argoproj/argo-cd/pull/30341",
+            "repo": "argoproj/argo-cd",
+            "number": 30341,
+            "author": "rupneel",
+            "engaged_at": "2026-11-15T19:02:02Z"
+          },
+          {
+            "title": "feat(tls): Configure TLS PQC work for gitops promoter",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1517",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1517,
+            "author": "akhilnittala",
+            "engaged_at": "2026-11-13T13:28:53Z"
+          },
+          {
+            "title": "feat(agent): reload client TLS certificate without restart",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1168",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1168,
+            "author": "sathwick-p",
+            "engaged_at": "2026-11-09T18:11:18Z"
+          },
+          {
+            "title": "fix: handle missing cluster info and improve stats summary output",
+            "url": "https://github.com/argoproj/argo-cd/pull/30335",
+            "repo": "argoproj/argo-cd",
+            "number": 30335,
+            "author": "afzal442",
+            "engaged_at": "2026-10-23T13:30:37Z"
+          },
+          {
+            "title": "chore: update go.mod dependecies to latest",
+            "url": "https://github.com/argoproj-labs/argo-rollouts-manager/pull/147",
+            "repo": "argoproj-labs/argo-rollouts-manager",
+            "number": 147,
+            "author": "jgwest",
+            "engaged_at": "2026-10-02T12:24:05Z"
+          }
+        ]
+      },
+      {
+        "login": "nodari-dev",
+        "reviews": 12,
+        "prs": [
+          {
+            "title": "chore(deps): Update go to pick latest security updates (1.21)",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1646",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1646,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-16T13:34:49Z"
+          },
+          {
+            "title": "chore(deps): Update go to pick latest security updates (1.20)",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1652",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1652,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-16T13:33:07Z"
+          },
+          {
+            "title": "chore(dependabot): Prevent suggesting upgrade to replaced or manually-synced deps",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1653",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1653,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-16T13:32:39Z"
+          },
+          {
+            "title": "Cover the GitOps Observe dashboards from All Projects",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1678",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1678,
+            "author": "trdoyle81",
+            "engaged_at": "2026-12-16T12:58:07Z"
+          },
+          {
+            "title": "Keep the Playwright UI tests passing on GitOps 1.20 through 1.23",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1639",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1639,
+            "author": "trdoyle81",
+            "engaged_at": "2026-12-10T09:57:06Z"
+          },
+          {
+            "title": "chore(deps): let renovate bump pnpm in `ui/package.json`",
+            "url": "https://github.com/argoproj/argo-cd/pull/31567",
+            "repo": "argoproj/argo-cd",
+            "number": 31567,
+            "author": "blakepettersson",
+            "engaged_at": "2026-12-08T13:55:13Z"
+          },
+          {
+            "title": "feat: Expose API server warnings in Argo CD UI",
+            "url": "https://github.com/argoproj/argo-cd/pull/28849",
+            "repo": "argoproj/argo-cd",
+            "number": 28849,
+            "author": "toVersus",
+            "engaged_at": "2026-12-07T11:13:45Z"
+          },
+          {
+            "title": "feat(appset): add replicas to be able to scale applicationset from argocd CR",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1583",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1583,
+            "author": "ranakan19",
+            "engaged_at": "2026-12-04T23:53:11Z"
+          },
+          {
+            "title": "Add UI test for Monitoring observibility and test harness",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1586",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1586,
+            "author": "trdoyle81",
+            "engaged_at": "2026-12-01T10:36:09Z"
+          },
+          {
+            "title": "Gitops 9691 filter at scale",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1522",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1522,
+            "author": "trdoyle81",
+            "engaged_at": "2026-11-12T15:26:15Z"
+          },
+          {
+            "title": "App-history-and-ui-rollback-ui-test",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1497",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1497,
+            "author": "trdoyle81",
+            "engaged_at": "2026-11-11T13:49:25Z"
+          },
+          {
+            "title": "chore: Upgrade to Argo CD 3.6",
+            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1210",
+            "repo": "argoproj-labs/argocd-agent",
+            "number": 1210,
+            "author": "jannfis",
+            "engaged_at": "2026-11-10T14:56:52Z"
           }
         ]
       },
@@ -13335,154 +15088,6 @@
         ]
       },
       {
-        "login": "nodari-dev",
-        "reviews": 9,
-        "prs": [
-          {
-            "title": "chore(deps): Update go to pick latest security updates (1.21)",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1646",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1646,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-16T13:34:49Z"
-          },
-          {
-            "title": "chore(deps): Update go to pick latest security updates (1.20)",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1652",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1652,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-16T13:33:07Z"
-          },
-          {
-            "title": "chore(dependabot): Prevent suggesting upgrade to replaced or manually-synced deps",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1653",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1653,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-16T13:32:39Z"
-          },
-          {
-            "title": "Cover the GitOps Observe dashboards from All Projects",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1678",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1678,
-            "author": "trdoyle81",
-            "engaged_at": "2026-12-16T12:58:07Z"
-          },
-          {
-            "title": "Keep the Playwright UI tests passing on GitOps 1.20 through 1.23",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1639",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1639,
-            "author": "trdoyle81",
-            "engaged_at": "2026-12-10T09:57:06Z"
-          },
-          {
-            "title": "feat(appset): add replicas to be able to scale applicationset from argocd CR",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1583",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1583,
-            "author": "ranakan19",
-            "engaged_at": "2026-12-04T23:53:11Z"
-          },
-          {
-            "title": "Add UI test for Monitoring observibility and test harness",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1586",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1586,
-            "author": "trdoyle81",
-            "engaged_at": "2026-12-01T10:36:09Z"
-          },
-          {
-            "title": "Gitops 9691 filter at scale",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1522",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1522,
-            "author": "trdoyle81",
-            "engaged_at": "2026-11-12T15:26:15Z"
-          },
-          {
-            "title": "App-history-and-ui-rollback-ui-test",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1497",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1497,
-            "author": "trdoyle81",
-            "engaged_at": "2026-11-11T13:49:25Z"
-          }
-        ]
-      },
-      {
-        "login": "cjcocokrisp",
-        "reviews": 8,
-        "prs": [
-          {
-            "title": "chore: update promoter to 0.35.3",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1659",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1659,
-            "author": "dkarpele",
-            "engaged_at": "2026-12-18T16:47:18Z"
-          },
-          {
-            "title": "docs(proposal): Use Multiple DrySources for Source Hydrator",
-            "url": "https://github.com/argoproj/argo-cd/pull/31783",
-            "repo": "argoproj/argo-cd",
-            "number": 31783,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-17T13:38:47Z"
-          },
-          {
-            "title": "chore(dependabot): Prevent suggesting upgrade to replaced or manually-synced deps",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1653",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1653,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-08T14:00:04Z"
-          },
-          {
-            "title": "tests: Fix tests for 1.23 RC",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1640",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1640,
-            "author": "varshab1210",
-            "engaged_at": "2026-12-04T14:12:28Z"
-          },
-          {
-            "title": "fix(resource): handle Elasticsearch health phases",
-            "url": "https://github.com/argoproj/argo-cd/pull/30341",
-            "repo": "argoproj/argo-cd",
-            "number": 30341,
-            "author": "rupneel",
-            "engaged_at": "2026-11-15T19:02:02Z"
-          },
-          {
-            "title": "feat(tls): Configure TLS PQC work for gitops promoter",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1517",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1517,
-            "author": "akhilnittala",
-            "engaged_at": "2026-11-13T13:28:53Z"
-          },
-          {
-            "title": "fix: handle missing cluster info and improve stats summary output",
-            "url": "https://github.com/argoproj/argo-cd/pull/30335",
-            "repo": "argoproj/argo-cd",
-            "number": 30335,
-            "author": "afzal442",
-            "engaged_at": "2026-10-23T13:30:37Z"
-          },
-          {
-            "title": "chore: update go.mod dependecies to latest",
-            "url": "https://github.com/argoproj-labs/argo-rollouts-manager/pull/147",
-            "repo": "argoproj-labs/argo-rollouts-manager",
-            "number": 147,
-            "author": "jgwest",
-            "engaged_at": "2026-10-02T12:24:05Z"
-          }
-        ]
-      },
-      {
         "login": "akhilnittala",
         "reviews": 5,
         "prs": [
@@ -13525,98 +15130,6 @@
             "number": 1446,
             "author": "chengfang",
             "engaged_at": "2026-10-22T10:04:58Z"
-          }
-        ]
-      },
-      {
-        "login": "chetan-rns",
-        "reviews": 5,
-        "prs": [
-          {
-            "title": "fix: send GPG key delete event to agents when ConfigMap was deleted before they connected",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1245",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1245,
-            "author": "jparsai",
-            "engaged_at": "2026-12-17T10:49:08Z"
-          },
-          {
-            "title": "fix: deliver a refresh to an application without annotations in autonomous mode",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1280",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1280,
-            "author": "alex00010",
-            "engaged_at": "2026-12-03T12:18:38Z"
-          },
-          {
-            "title": "fix(agent): mark a managed deletion as expected when the update before it fails",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1229",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1229,
-            "author": "Gabrielandre02",
-            "engaged_at": "2026-11-17T06:28:24Z"
-          },
-          {
-            "title": "feat(tls): Configure TLS Curve Preferences for Openshift 5.1 Goals",
-            "url": "https://github.com/redhat-developer/gitops-backend/pull/73",
-            "repo": "redhat-developer/gitops-backend",
-            "number": 73,
-            "author": "akhilnittala",
-            "engaged_at": "2026-10-09T10:53:12Z"
-          },
-          {
-            "title": "feat: support custom labels in self-registration cluster secret",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1124",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1124,
-            "author": "jparsai",
-            "engaged_at": "2026-10-07T06:50:35Z"
-          }
-        ]
-      },
-      {
-        "login": "jannfis",
-        "reviews": 5,
-        "prs": [
-          {
-            "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
-            "url": "https://github.com/argoproj/argo-cd/pull/30965",
-            "repo": "argoproj/argo-cd",
-            "number": 30965,
-            "author": "blakepettersson",
-            "engaged_at": "2026-12-11T20:52:39Z"
-          },
-          {
-            "title": "feat: add option to enable tracking annotation/label for CRDs",
-            "url": "https://github.com/argoproj/argo-cd/pull/27907",
-            "repo": "argoproj/argo-cd",
-            "number": 27907,
-            "author": "cjcocokrisp",
-            "engaged_at": "2026-12-10T17:03:40Z"
-          },
-          {
-            "title": "chore(deps): bump Argo CD to v3.6.1 and Image Updater to v1.5.0",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1550",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1550,
-            "author": "chengfang",
-            "engaged_at": "2026-11-12T22:59:24Z"
-          },
-          {
-            "title": "feat(resourceproxy): run requests as the impersonated service account",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1225",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1225,
-            "author": "Gabrielandre02",
-            "engaged_at": "2026-11-12T19:12:41Z"
-          },
-          {
-            "title": "feat: make destination-based mapping the default",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1186",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1186,
-            "author": "Gabrielandre02",
-            "engaged_at": "2026-11-05T01:16:46Z"
           }
         ]
       },
@@ -13751,6 +15264,20 @@
             "number": 1639,
             "author": "trdoyle81",
             "engaged_at": "2026-12-15T07:24:37Z"
+          }
+        ]
+      },
+      {
+        "login": "kuci-JK",
+        "reviews": 1,
+        "prs": [
+          {
+            "title": "fix(cli): accept write-repositories in 'argocd admin settings rbac can' (#30457)",
+            "url": "https://github.com/argoproj/argo-cd/pull/30458",
+            "repo": "argoproj/argo-cd",
+            "number": 30458,
+            "author": "jhansireddy01",
+            "engaged_at": "2026-10-26T10:12:54Z"
           }
         ]
       },
