@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:06:19.796513881Z",
+  "generated_at": "2026-12-30T23:05:47.89610696Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7800,7 +7800,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-01T22:04:32Z",
+    "since": "2026-10-01T23:04:01Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -11214,7 +11214,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 87,
+        "reviews": 86,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -11903,14 +11903,6 @@
             "number": 1825,
             "author": "pujitha24",
             "engaged_at": "2026-10-02T14:36:09Z"
-          },
-          {
-            "title": "fix(controller): keep Argo CD client out of shared reconciler config",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1831",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1831,
-            "author": "rishabhvenu",
-            "engaged_at": "2026-10-01T22:26:59Z"
           }
         ]
       },
