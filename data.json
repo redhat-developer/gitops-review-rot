@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:09:07.191682464Z",
+  "generated_at": "2026-12-30T01:07:12.837461334Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -452,7 +452,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-02-19T05:48:47Z",
-      "updated_at": "2026-12-29T04:53:34Z",
+      "updated_at": "2026-12-30T00:57:49Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -544,7 +544,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-02-25T09:36:13Z",
-      "updated_at": "2026-12-23T05:55:49Z",
+      "updated_at": "2026-12-30T00:58:04Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -636,7 +636,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-05-05T22:24:25Z",
-      "updated_at": "2026-12-29T04:45:24Z",
+      "updated_at": "2026-12-30T00:47:28Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -659,7 +659,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-05-05T22:30:16Z",
-      "updated_at": "2026-12-29T04:46:29Z",
+      "updated_at": "2026-12-30T00:48:40Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "SUCCESS",
@@ -751,7 +751,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/in/296509?v=4"
       },
       "created_at": "2026-05-06T07:01:53Z",
-      "updated_at": "2026-12-28T04:41:56Z",
+      "updated_at": "2026-12-30T00:46:38Z",
       "is_draft": false,
       "is_automated": true,
       "ci_status": "FAILURE",
@@ -7461,7 +7461,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-01T00:07:18Z",
+    "since": "2026-10-01T01:05:29Z",
     "reviewers": [
       {
         "login": "jgwest",
