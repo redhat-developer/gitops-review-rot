@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:05:49.642918839Z",
+  "generated_at": "2026-12-30T14:07:23.394212462Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7006,16 +7006,580 @@
       "labels": []
     },
     {
-      "title": "fix: update yarn.lock with correct dependencies and  CI workflows to use Go 1.25 for v1.9.0",
-      "url": "https://github.com/argoproj/argo-rollouts/pull/4763",
-      "number": 4763,
-      "repo": "argoproj/argo-rollouts",
+      "title": "docs: Proposal for multi-tenant repository servers",
+      "url": "https://github.com/argoproj/argo-cd/pull/12123",
+      "number": 12123,
+      "repo": "argoproj/argo-cd",
       "author": {
-        "login": "Rizwana777",
-        "avatar_url": "https://avatars.githubusercontent.com/u/76523858?u=cfd6a8cab5391bcf5c7647179fe5ef2a70639539\u0026v=4"
+        "login": "jannfis",
+        "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
       },
-      "created_at": "2026-06-02T10:07:56Z",
-      "updated_at": "2026-11-05T05:28:19Z",
+      "created_at": "2023-01-24T21:38:42Z",
+      "updated_at": "2025-09-04T13:33:32Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 3,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 3,
+      "labels": []
+    },
+    {
+      "title": "docs: Proposal for managing cluster secrets outside argocd namespace",
+      "url": "https://github.com/argoproj/argo-cd/pull/16490",
+      "number": 16490,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "chetan-rns",
+        "avatar_url": "https://avatars.githubusercontent.com/u/21128732?u=4c36eed8613d77ab5740609fa73286ab4945e169\u0026v=4"
+      },
+      "created_at": "2023-11-30T09:12:37Z",
+      "updated_at": "2026-12-07T21:56:09Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 7,
+        "approved_count": 3,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
+      "title": "chore: Simplify Procfile",
+      "url": "https://github.com/argoproj/argo-cd/pull/17612",
+      "number": 17612,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "jannfis",
+        "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
+      },
+      "created_at": "2024-03-25T13:13:05Z",
+      "updated_at": "2025-09-04T13:33:29Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix(reposerver): Setting env GIT_HTTP_PROXY_AUTHMETHOD when using http url with proxy",
+      "url": "https://github.com/argoproj/argo-cd/pull/18138",
+      "number": 18138,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "anandf",
+        "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
+      },
+      "created_at": "2024-05-09T07:13:29Z",
+      "updated_at": "2025-09-04T13:33:29Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
+      "title": "fix: periodically detect and update cluster connection status",
+      "url": "https://github.com/argoproj/argo-cd/pull/18143",
+      "number": 18143,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "chetan-rns",
+        "avatar_url": "https://avatars.githubusercontent.com/u/21128732?u=4c36eed8613d77ab5740609fa73286ab4945e169\u0026v=4"
+      },
+      "created_at": "2024-05-09T12:57:52Z",
+      "updated_at": "2026-04-05T21:20:45Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 2,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "fix: Application controller can run out of disk space on '/dev/shm' (#19201)",
+      "url": "https://github.com/argoproj/argo-cd/pull/19202",
+      "number": 19202,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "jgwest",
+        "avatar_url": "https://avatars.githubusercontent.com/u/7594762?u=cc2e94a7b0179ab5da214f8065544c403343bb61\u0026v=4"
+      },
+      "created_at": "2024-07-24T21:03:31Z",
+      "updated_at": "2026-04-02T18:03:20Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 2,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 3,
+      "labels": []
+    },
+    {
+      "title": "feat: Add observedAt field in application health status to indicate status freshness",
+      "url": "https://github.com/argoproj/argo-cd/pull/21120",
+      "number": 21120,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "svghadi",
+        "avatar_url": "https://avatars.githubusercontent.com/u/61187612?u=a33ae0a2ddfd13b25b3bcb47783668d745c4216b\u0026v=4"
+      },
+      "created_at": "2024-12-10T15:45:32Z",
+      "updated_at": "2026-11-06T17:07:16Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 3,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
+      "title": "feat(appcontroller): Using impersonation when an application is deleted",
+      "url": "https://github.com/argoproj/argo-cd/pull/21800",
+      "number": 21800,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "anandf",
+        "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
+      },
+      "created_at": "2025-02-06T04:31:57Z",
+      "updated_at": "2026-04-03T22:02:52Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "feat(webhook): WIP Initial commit for supporting changed file list in Azure Devops",
+      "url": "https://github.com/argoproj/argo-cd/pull/22496",
+      "number": 22496,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "anandf",
+        "avatar_url": "https://avatars.githubusercontent.com/u/6103351?v=4"
+      },
+      "created_at": "2025-03-27T10:03:50Z",
+      "updated_at": "2026-04-06T16:24:47Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "chore(sonar): Silence and justify some Sonar security warnings",
+      "url": "https://github.com/argoproj/argo-cd/pull/23255",
+      "number": 23255,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "olivergondza",
+        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
+      },
+      "created_at": "2025-06-04T09:58:28Z",
+      "updated_at": "2026-03-01T00:07:00Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 3,
+      "labels": [
+        "Stale"
+      ]
+    },
+    {
+      "title": "chore(refact): Refactor kustomize.Build ",
+      "url": "https://github.com/argoproj/argo-cd/pull/23327",
+      "number": 23327,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "olivergondza",
+        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
+      },
+      "created_at": "2025-06-09T13:52:34Z",
+      "updated_at": "2026-04-04T18:48:17Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "chore: use $DOCKER to allow use of docker or podman",
+      "url": "https://github.com/argoproj/argo-cd/pull/24731",
+      "number": 24731,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "ranakan19",
+        "avatar_url": "https://avatars.githubusercontent.com/u/46766610?u=1b4a6ea1d1fb1cfded2ea3afc4ba955c1f868e0f\u0026v=4"
+      },
+      "created_at": "2025-09-24T19:11:43Z",
+      "updated_at": "2026-02-11T00:13:01Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "Stale"
+      ]
+    },
+    {
+      "title": "docs(proposal): handling progressive sync's syncing out of order due to cache delays.",
+      "url": "https://github.com/argoproj/argo-cd/pull/24757",
+      "number": 24757,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "ranakan19",
+        "avatar_url": "https://avatars.githubusercontent.com/u/46766610?u=1b4a6ea1d1fb1cfded2ea3afc4ba955c1f868e0f\u0026v=4"
+      },
+      "created_at": "2025-09-26T22:15:23Z",
+      "updated_at": "2026-02-11T00:12:51Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 4,
+        "approved_count": 0,
+        "has_new_commits": true
+      },
+      "unresolved_conversations": 5,
+      "labels": [
+        "Stale"
+      ]
+    },
+    {
+      "title": "feat(gitops-engine): show and format detailed field changes in StatefulSet immutable field errors",
+      "url": "https://github.com/argoproj/argo-cd/pull/25171",
+      "number": 25171,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "aali309",
+        "avatar_url": "https://avatars.githubusercontent.com/u/56743004?u=3222329a3b1c66ff034ce7e0d4fbca2285ea848e\u0026v=4"
+      },
+      "created_at": "2025-11-04T21:23:30Z",
+      "updated_at": "2026-12-13T07:58:15Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "Stale"
+      ]
+    },
+    {
+      "title": "current bot details Signed-off-by: github-actions[bot] \u003cgithub-action…",
+      "url": "https://github.com/argoproj/argo-cd/pull/26241",
+      "number": 26241,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "ranakan19",
+        "avatar_url": "https://avatars.githubusercontent.com/u/46766610?u=1b4a6ea1d1fb1cfded2ea3afc4ba955c1f868e0f\u0026v=4"
+      },
+      "created_at": "2026-02-03T17:36:00Z",
+      "updated_at": "2026-07-07T00:25:29Z",
+      "is_draft": true,
+      "is_automated": false,
+      "ci_status": null,
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "Stale"
+      ]
+    },
+    {
+      "title": "feat: add option to enable tracking annotation/label for CRDs",
+      "url": "https://github.com/argoproj/argo-cd/pull/27907",
+      "number": 27907,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "cjcocokrisp",
+        "avatar_url": "https://avatars.githubusercontent.com/u/60888380?u=35d9149c895e3350a68dd328a1d7e7ad2ffd8862\u0026v=4"
+      },
+      "created_at": "2026-05-18T19:49:54Z",
+      "updated_at": "2026-12-23T21:29:13Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 3,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 4,
+      "labels": []
+    },
+    {
+      "title": "fix(source-integrity): Case-insensitive repo URL matching",
+      "url": "https://github.com/argoproj/argo-cd/pull/28551",
+      "number": 28551,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "olivergondza",
+        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
+      },
+      "created_at": "2026-07-02T13:32:56Z",
+      "updated_at": "2026-12-07T22:59:16Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 2,
+        "approved_count": 0,
+        "has_new_commits": true
+      },
+      "unresolved_conversations": 1,
+      "labels": []
+    },
+    {
+      "title": "feat(apps-in-any-namespace): source-namespace label for deploying applications to labeled namespaces (#28594)",
+      "url": "https://github.com/argoproj/argo-cd/pull/28702",
+      "number": 28702,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "cjcocokrisp",
+        "avatar_url": "https://avatars.githubusercontent.com/u/60888380?u=35d9149c895e3350a68dd328a1d7e7ad2ffd8862\u0026v=4"
+      },
+      "created_at": "2026-07-13T19:06:59Z",
+      "updated_at": "2026-12-09T02:22:30Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": true
+      },
+      "unresolved_conversations": 0,
+      "labels": []
+    },
+    {
+      "title": "chore(deps): bump form-data to 4.0.6 in /ui for fixing CVE-2026-12143",
+      "url": "https://github.com/argoproj/argo-cd/pull/28838",
+      "number": 28838,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "alkakumari016",
+        "avatar_url": "https://avatars.githubusercontent.com/u/48486620?u=ee8cb285448e593a8c4be972d3765ee55a64115f\u0026v=4"
+      },
+      "created_at": "2026-07-21T13:45:50Z",
+      "updated_at": "2026-10-20T00:05:55Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 2,
+        "approved_count": 1,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 0,
+      "labels": [
+        "Stale"
+      ]
+    },
+    {
+      "title": "feat(appset): add metrics for appset to measure rollout durations for progressive sync",
+      "url": "https://github.com/argoproj/argo-cd/pull/29322",
+      "number": 29322,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "ranakan19",
+        "avatar_url": "https://avatars.githubusercontent.com/u/46766610?u=1b4a6ea1d1fb1cfded2ea3afc4ba955c1f868e0f\u0026v=4"
+      },
+      "created_at": "2026-08-22T05:29:37Z",
+      "updated_at": "2026-12-21T22:42:59Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 2,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 4,
+      "labels": []
+    },
+    {
+      "title": "feat(util): add signedRevisionOnly option for source integrity",
+      "url": "https://github.com/argoproj/argo-cd/pull/30033",
+      "number": 30033,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "nodari-dev",
+        "avatar_url": "https://avatars.githubusercontent.com/u/32438959?u=fe451e4f44637ed6a3a7b117f7ef286e40f664ec\u0026v=4"
+      },
+      "created_at": "2026-10-06T11:39:06Z",
+      "updated_at": "2026-12-24T22:36:16Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "FAILURE",
+      "size": null,
+      "reviews": {
+        "count": 2,
+        "approved_count": 0,
+        "has_new_commits": true
+      },
+      "unresolved_conversations": 22,
+      "labels": []
+    },
+    {
+      "title": "chore: Migrate Redis to Valkey",
+      "url": "https://github.com/argoproj/argo-cd/pull/30339",
+      "number": 30339,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "jannfis",
+        "avatar_url": "https://avatars.githubusercontent.com/u/3942683?u=038f901f9541001e86f098745d541daaaf7f2974\u0026v=4"
+      },
+      "created_at": "2026-10-21T16:57:59Z",
+      "updated_at": "2026-12-20T22:13:02Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 3,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 7,
+      "labels": []
+    },
+    {
+      "title": "chore(appset): Applicationset controller k8s update call consolidation",
+      "url": "https://github.com/argoproj/argo-cd/pull/31178",
+      "number": 31178,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "nodari-dev",
+        "avatar_url": "https://avatars.githubusercontent.com/u/32438959?u=fe451e4f44637ed6a3a7b117f7ef286e40f664ec\u0026v=4"
+      },
+      "created_at": "2026-11-23T11:36:31Z",
+      "updated_at": "2026-12-26T03:12:58Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 0,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 6,
+      "labels": []
+    },
+    {
+      "title": "docs(proposal): Use Multiple DrySources for Source Hydrator",
+      "url": "https://github.com/argoproj/argo-cd/pull/31783",
+      "number": 31783,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "olivergondza",
+        "avatar_url": "https://avatars.githubusercontent.com/u/206841?v=4"
+      },
+      "created_at": "2026-12-16T11:54:24Z",
+      "updated_at": "2026-12-19T12:41:15Z",
+      "is_draft": false,
+      "is_automated": false,
+      "ci_status": "SUCCESS",
+      "size": null,
+      "reviews": {
+        "count": 1,
+        "approved_count": 0,
+        "has_new_commits": false
+      },
+      "unresolved_conversations": 7,
+      "labels": []
+    },
+    {
+      "title": "chore(deps): bump golang.org/x/net to 0.65",
+      "url": "https://github.com/argoproj/argo-cd/pull/31802",
+      "number": 31802,
+      "repo": "argoproj/argo-cd",
+      "author": {
+        "login": "alkakumari016",
+        "avatar_url": "https://avatars.githubusercontent.com/u/48486620?u=ee8cb285448e593a8c4be972d3765ee55a64115f\u0026v=4"
+      },
+      "created_at": "2026-12-17T09:58:10Z",
+      "updated_at": "2026-12-29T13:29:38Z",
       "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
@@ -7031,7 +7595,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-01T13:03:54Z",
+    "since": "2026-10-01T14:05:28Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -11832,548 +12396,6 @@
         ]
       },
       {
-        "login": "dkarpele",
-        "reviews": 67,
-        "prs": [
-          {
-            "title": "tests(E2E): Unify parallel unique tests",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1575",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1575,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-18T15:34:29Z"
-          },
-          {
-            "title": "chore(deps): Update go to pick latest security updates (1.20)",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1652",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1652,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-18T15:31:44Z"
-          },
-          {
-            "title": "chore(deps): Update go to pick latest security updates (1.21)",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1646",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1646,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-18T15:28:22Z"
-          },
-          {
-            "title": "chore(dependabot): Prevent suggesting upgrade to replaced or manually-synced deps",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1653",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1653,
-            "author": "olivergondza",
-            "engaged_at": "2026-12-18T15:27:51Z"
-          },
-          {
-            "title": "fix: CVE: golang.org/x/net/html: DoS via HTML input (#12133)",
-            "url": "https://github.com/redhat-developer/gitops-backend/pull/78",
-            "repo": "redhat-developer/gitops-backend",
-            "number": 78,
-            "author": "keithchong",
-            "engaged_at": "2026-12-08T19:24:48Z"
-          },
-          {
-            "title": "fix(namespace-management): enqueue the instance when consent is withdrawn",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1613",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1613,
-            "author": "Gabrielandre02",
-            "engaged_at": "2026-12-03T19:10:59Z"
-          },
-          {
-            "title": "fix: CVE-2026-78659 HTTP/2 trailer header memory exhaustion",
-            "url": "https://github.com/redhat-developer/gitops-backend/pull/77",
-            "repo": "redhat-developer/gitops-backend",
-            "number": 77,
-            "author": "keithchong",
-            "engaged_at": "2026-12-01T16:10:15Z"
-          },
-          {
-            "title": "chore(deps): bump image-updater from 1.5.0 to 1.5.1",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1590",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1590,
-            "author": "chengfang",
-            "engaged_at": "2026-11-27T20:05:00Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.4.14 to 3.4.15",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1977",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1977,
-            "author": "chengfang",
-            "engaged_at": "2026-11-25T09:17:00Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.8 to 3.5.9",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1976",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1976,
-            "author": "chengfang",
-            "engaged_at": "2026-11-25T09:16:47Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.8 to 3.5.9",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1975",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1975,
-            "author": "chengfang",
-            "engaged_at": "2026-11-25T09:16:32Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.6.2 to 3.6.3",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1974",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1974,
-            "author": "chengfang",
-            "engaged_at": "2026-11-25T09:16:09Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.6.2 to 3.6.3",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1973",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1973,
-            "author": "chengfang",
-            "engaged_at": "2026-11-25T09:15:20Z"
-          },
-          {
-            "title": "chore(ci): Increase timeout for create-release-draft workflow [skip ci]",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1964",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1964,
-            "author": "chengfang",
-            "engaged_at": "2026-11-24T20:11:34Z"
-          },
-          {
-            "title": "chore(deps): bump golang.org/x/net to v0.62.0 for CVE-2026-78661",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1960",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1960,
-            "author": "chengfang",
-            "engaged_at": "2026-11-24T13:43:42Z"
-          },
-          {
-            "title": "chore(deps): bump golang.org/x/net to v0.62.0 for CVE-2026-78661",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1959",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1959,
-            "author": "chengfang",
-            "engaged_at": "2026-11-24T13:43:17Z"
-          },
-          {
-            "title": "chore(deps): bump golang.org/x/net to v0.62.0 for CVE-2026-78661",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1958",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1958,
-            "author": "chengfang",
-            "engaged_at": "2026-11-24T13:42:54Z"
-          },
-          {
-            "title": "fix: do not revert concurrent Application spec changes with argocd write-back (#1926)",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1938",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1938,
-            "author": "chengfang",
-            "engaged_at": "2026-11-23T13:48:19Z"
-          },
-          {
-            "title": "fix: do not revert concurrent Application spec changes with argocd write-back (#1926)",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1937",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1937,
-            "author": "chengfang",
-            "engaged_at": "2026-11-23T13:47:59Z"
-          },
-          {
-            "title": "fix: build with patched Go toolchain and x/net for CVE-2026-78659",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1954",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1954,
-            "author": "chengfang",
-            "engaged_at": "2026-11-20T09:20:58Z"
-          },
-          {
-            "title": "fix: build with patched Go toolchain and x/net for CVE-2026-78659",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1953",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1953,
-            "author": "chengfang",
-            "engaged_at": "2026-11-20T09:20:41Z"
-          },
-          {
-            "title": "fix: build with patched Go toolchain for CVE-2026-78659",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1952",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1952,
-            "author": "chengfang",
-            "engaged_at": "2026-11-20T09:20:20Z"
-          },
-          {
-            "title": "fix: build with patched Go toolchain for CVE-2026-78659",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1951",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1951,
-            "author": "chengfang",
-            "engaged_at": "2026-11-20T09:20:02Z"
-          },
-          {
-            "title": "fix: build with patched Go toolchain for CVE-2026-78659",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1950",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1950,
-            "author": "chengfang",
-            "engaged_at": "2026-11-20T09:19:45Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.6.1 to 3.6.2",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1944",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1944,
-            "author": "chengfang",
-            "engaged_at": "2026-11-19T14:31:11Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.6.1 to 3.6.2",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1945",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1945,
-            "author": "chengfang",
-            "engaged_at": "2026-11-19T14:30:50Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.7 to 3.5.8",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1946",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1946,
-            "author": "chengfang",
-            "engaged_at": "2026-11-19T14:30:35Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.7 to 3.5.8",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1947",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1947,
-            "author": "chengfang",
-            "engaged_at": "2026-11-19T14:30:20Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.4.13 to 3.4.14",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1948",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1948,
-            "author": "chengfang",
-            "engaged_at": "2026-11-19T14:30:05Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.3.19 to v3.3.20-0.20261116162109-d6de2f779004",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1949",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1949,
-            "author": "chengfang",
-            "engaged_at": "2026-11-19T14:29:48Z"
-          },
-          {
-            "title": "fix: do not revert concurrent Application spec changes with argocd write-back",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1927",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1927,
-            "author": "chengfang",
-            "engaged_at": "2026-11-13T16:03:46Z"
-          },
-          {
-            "title": "task: Backport dashboard overview changes to release-4.18 branch",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/322",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 322,
-            "author": "keithchong",
-            "engaged_at": "2026-11-12T19:22:29Z"
-          },
-          {
-            "title": "chore(deps): bump argo-cd from v3.5.7 to v3.6.1",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1918",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1918,
-            "author": "chengfang",
-            "engaged_at": "2026-11-11T14:33:38Z"
-          },
-          {
-            "title": "feat: support Image Updater webhook configuration in the ArgoCD CR",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1485",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1485,
-            "author": "chengfang",
-            "engaged_at": "2026-11-10T15:06:12Z"
-          },
-          {
-            "title": "feat: Add Needs Attention, Recent Operations, Infrastructure cards to Dashboard (#11627)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/313",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 313,
-            "author": "keithchong",
-            "engaged_at": "2026-11-09T18:06:33Z"
-          },
-          {
-            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1917",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1917,
-            "author": "chengfang",
-            "engaged_at": "2026-11-04T17:56:03Z"
-          },
-          {
-            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1916",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1916,
-            "author": "chengfang",
-            "engaged_at": "2026-11-04T17:55:39Z"
-          },
-          {
-            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1915",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1915,
-            "author": "chengfang",
-            "engaged_at": "2026-11-04T17:55:20Z"
-          },
-          {
-            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1914",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1914,
-            "author": "chengfang",
-            "engaged_at": "2026-11-04T17:54:54Z"
-          },
-          {
-            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1913",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1913,
-            "author": "chengfang",
-            "engaged_at": "2026-11-04T17:51:49Z"
-          },
-          {
-            "title": "fix: restore SSH repository fetch through a SOCKS5 proxy (applying the same fix from argo-cd release-3.6 branch)",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1906",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1906,
-            "author": "chengfang",
-            "engaged_at": "2026-11-03T16:34:42Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.6 to 3.5.7 (#1907)",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1908",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1908,
-            "author": "chengfang",
-            "engaged_at": "2026-11-03T16:31:45Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.6 to 3.5.7",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1907",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1907,
-            "author": "chengfang",
-            "engaged_at": "2026-11-03T10:09:40Z"
-          },
-          {
-            "title": "fix: grant serviceaccounts/token create for Dex TokenRequest",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2412",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2412,
-            "author": "Pratik-Redhat-Tech",
-            "engaged_at": "2026-10-26T16:00:42Z"
-          },
-          {
-            "title": "fix(helmvalues): stop rewriting Helm image parameters the updater did not resolve (#1876)",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1885",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1885,
-            "author": "chengfang",
-            "engaged_at": "2026-10-23T08:55:15Z"
-          },
-          {
-            "title": "chore(deps): bump registry-scanner from 1.3.0 to 1.4.0",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1882",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1882,
-            "author": "chengfang",
-            "engaged_at": "2026-10-22T08:26:09Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.5 to 3.5.6",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1881",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1881,
-            "author": "chengfang",
-            "engaged_at": "2026-10-21T19:21:06Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.5 to 3.5.6",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1880",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1880,
-            "author": "chengfang",
-            "engaged_at": "2026-10-21T19:20:41Z"
-          },
-          {
-            "title": "fix(helmvalues): stop rewriting Helm image parameters the updater did not resolve",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1876",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1876,
-            "author": "chengfang",
-            "engaged_at": "2026-10-15T17:01:01Z"
-          },
-          {
-            "title": "feat: Add tests for redhat-developer/gitops-must-gather#51",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1375",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1375,
-            "author": "olivergondza",
-            "engaged_at": "2026-10-14T12:33:46Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.4 to 3.5.5",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1875",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1875,
-            "author": "chengfang",
-            "engaged_at": "2026-10-13T18:59:12Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.4 to 3.5.5",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1874",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1874,
-            "author": "chengfang",
-            "engaged_at": "2026-10-13T18:58:47Z"
-          },
-          {
-            "title": "chore(deps): configure dependabot to upgrade across all go modules at once",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1866",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1866,
-            "author": "chengfang",
-            "engaged_at": "2026-10-12T18:25:25Z"
-          },
-          {
-            "title": "fix(ImageUpdater): GITOPS-11648 zombie Git processes when the operator starts /manager as PID 1",
-            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2408",
-            "repo": "argoproj-labs/argocd-operator",
-            "number": 2408,
-            "author": "chengfang",
-            "engaged_at": "2026-10-09T19:49:51Z"
-          },
-          {
-            "title": "chore(deps): Update argocd-image-updater to version 1.3.1 in test/ginkgo",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1864",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1864,
-            "author": "chengfang",
-            "engaged_at": "2026-10-09T15:10:28Z"
-          },
-          {
-            "title": "fix(argocd): persist Helm/Kustomize/Plugin merges for SourceHydrator apps (#1810)",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1860",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1860,
-            "author": "chengfang",
-            "engaged_at": "2026-10-08T09:10:12Z"
-          },
-          {
-            "title": "fix(webhook): relax TLS validation to match crypto/tls semantics (#1851)",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1861",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1861,
-            "author": "chengfang",
-            "engaged_at": "2026-10-08T09:09:32Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.3 to 3.5.4",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1858",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1858,
-            "author": "chengfang",
-            "engaged_at": "2026-10-07T08:05:17Z"
-          },
-          {
-            "title": "chore(deps): bump argocd from 3.5.3 to 3.5.4",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1857",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1857,
-            "author": "chengfang",
-            "engaged_at": "2026-10-07T08:05:01Z"
-          },
-          {
-            "title": "fix(webhook): relax TLS validation to match crypto/tls semantics",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1851",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1851,
-            "author": "chengfang",
-            "engaged_at": "2026-10-06T15:54:34Z"
-          },
-          {
-            "title": "test(e2e): capture RBAC state on failure and let 1-012 retry",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1852",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1852,
-            "author": "chengfang",
-            "engaged_at": "2026-10-06T15:26:37Z"
-          },
-          {
-            "title": "test(e2e): wait for image updater RBAC before creating ImageUpdater CRs",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1849",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1849,
-            "author": "chengfang",
-            "engaged_at": "2026-10-05T16:25:20Z"
-          },
-          {
-            "title": "fix: cherry-pick: 1.20: return null from rollout decorator so Topology URL links render (#11176)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/303",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 303,
-            "author": "keithchong",
-            "engaged_at": "2026-10-05T15:51:18Z"
-          },
-          {
-            "title": "fix: cherry-pick: 1.21: return null from rollout decorator so Topology URL links render (#11176)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/302",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 302,
-            "author": "keithchong",
-            "engaged_at": "2026-10-05T15:51:04Z"
-          },
-          {
-            "title": "fix: cherry-pick: 1.20: Enable Delete ApplicationSet (and apps) for namespace-scoped users(#10780)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/293",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 293,
-            "author": "keithchong",
-            "engaged_at": "2026-10-05T15:49:49Z"
-          },
-          {
-            "title": "fix: cherry-pick: 1.21: Enable Delete ApplicationSet (and apps) for namespace-scoped users(#10780)",
-            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/292",
-            "repo": "redhat-developer/gitops-console-plugin",
-            "number": 292,
-            "author": "keithchong",
-            "engaged_at": "2026-10-05T15:49:26Z"
-          },
-          {
-            "title": "test(e2e): add ginkgo tests for custom ca certificates for registry connection",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1829",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1829,
-            "author": "chengfang",
-            "engaged_at": "2026-10-01T13:17:36Z"
-          }
-        ]
-      },
-      {
         "login": "aali309",
         "reviews": 66,
         "prs": [
@@ -12904,6 +12926,540 @@
             "number": 307,
             "author": "dkarpele",
             "engaged_at": "2026-10-16T13:29:42Z"
+          }
+        ]
+      },
+      {
+        "login": "dkarpele",
+        "reviews": 66,
+        "prs": [
+          {
+            "title": "tests(E2E): Unify parallel unique tests",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1575",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1575,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-18T15:34:29Z"
+          },
+          {
+            "title": "chore(deps): Update go to pick latest security updates (1.20)",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1652",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1652,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-18T15:31:44Z"
+          },
+          {
+            "title": "chore(deps): Update go to pick latest security updates (1.21)",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1646",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1646,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-18T15:28:22Z"
+          },
+          {
+            "title": "chore(dependabot): Prevent suggesting upgrade to replaced or manually-synced deps",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1653",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1653,
+            "author": "olivergondza",
+            "engaged_at": "2026-12-18T15:27:51Z"
+          },
+          {
+            "title": "fix: CVE: golang.org/x/net/html: DoS via HTML input (#12133)",
+            "url": "https://github.com/redhat-developer/gitops-backend/pull/78",
+            "repo": "redhat-developer/gitops-backend",
+            "number": 78,
+            "author": "keithchong",
+            "engaged_at": "2026-12-08T19:24:48Z"
+          },
+          {
+            "title": "fix(namespace-management): enqueue the instance when consent is withdrawn",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1613",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1613,
+            "author": "Gabrielandre02",
+            "engaged_at": "2026-12-03T19:10:59Z"
+          },
+          {
+            "title": "fix: CVE-2026-78659 HTTP/2 trailer header memory exhaustion",
+            "url": "https://github.com/redhat-developer/gitops-backend/pull/77",
+            "repo": "redhat-developer/gitops-backend",
+            "number": 77,
+            "author": "keithchong",
+            "engaged_at": "2026-12-01T16:10:15Z"
+          },
+          {
+            "title": "chore(deps): bump image-updater from 1.5.0 to 1.5.1",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1590",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1590,
+            "author": "chengfang",
+            "engaged_at": "2026-11-27T20:05:00Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.4.14 to 3.4.15",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1977",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1977,
+            "author": "chengfang",
+            "engaged_at": "2026-11-25T09:17:00Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.8 to 3.5.9",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1976",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1976,
+            "author": "chengfang",
+            "engaged_at": "2026-11-25T09:16:47Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.8 to 3.5.9",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1975",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1975,
+            "author": "chengfang",
+            "engaged_at": "2026-11-25T09:16:32Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.6.2 to 3.6.3",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1974",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1974,
+            "author": "chengfang",
+            "engaged_at": "2026-11-25T09:16:09Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.6.2 to 3.6.3",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1973",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1973,
+            "author": "chengfang",
+            "engaged_at": "2026-11-25T09:15:20Z"
+          },
+          {
+            "title": "chore(ci): Increase timeout for create-release-draft workflow [skip ci]",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1964",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1964,
+            "author": "chengfang",
+            "engaged_at": "2026-11-24T20:11:34Z"
+          },
+          {
+            "title": "chore(deps): bump golang.org/x/net to v0.62.0 for CVE-2026-78661",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1960",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1960,
+            "author": "chengfang",
+            "engaged_at": "2026-11-24T13:43:42Z"
+          },
+          {
+            "title": "chore(deps): bump golang.org/x/net to v0.62.0 for CVE-2026-78661",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1959",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1959,
+            "author": "chengfang",
+            "engaged_at": "2026-11-24T13:43:17Z"
+          },
+          {
+            "title": "chore(deps): bump golang.org/x/net to v0.62.0 for CVE-2026-78661",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1958",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1958,
+            "author": "chengfang",
+            "engaged_at": "2026-11-24T13:42:54Z"
+          },
+          {
+            "title": "fix: do not revert concurrent Application spec changes with argocd write-back (#1926)",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1938",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1938,
+            "author": "chengfang",
+            "engaged_at": "2026-11-23T13:48:19Z"
+          },
+          {
+            "title": "fix: do not revert concurrent Application spec changes with argocd write-back (#1926)",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1937",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1937,
+            "author": "chengfang",
+            "engaged_at": "2026-11-23T13:47:59Z"
+          },
+          {
+            "title": "fix: build with patched Go toolchain and x/net for CVE-2026-78659",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1954",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1954,
+            "author": "chengfang",
+            "engaged_at": "2026-11-20T09:20:58Z"
+          },
+          {
+            "title": "fix: build with patched Go toolchain and x/net for CVE-2026-78659",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1953",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1953,
+            "author": "chengfang",
+            "engaged_at": "2026-11-20T09:20:41Z"
+          },
+          {
+            "title": "fix: build with patched Go toolchain for CVE-2026-78659",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1952",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1952,
+            "author": "chengfang",
+            "engaged_at": "2026-11-20T09:20:20Z"
+          },
+          {
+            "title": "fix: build with patched Go toolchain for CVE-2026-78659",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1951",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1951,
+            "author": "chengfang",
+            "engaged_at": "2026-11-20T09:20:02Z"
+          },
+          {
+            "title": "fix: build with patched Go toolchain for CVE-2026-78659",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1950",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1950,
+            "author": "chengfang",
+            "engaged_at": "2026-11-20T09:19:45Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.6.1 to 3.6.2",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1944",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1944,
+            "author": "chengfang",
+            "engaged_at": "2026-11-19T14:31:11Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.6.1 to 3.6.2",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1945",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1945,
+            "author": "chengfang",
+            "engaged_at": "2026-11-19T14:30:50Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.7 to 3.5.8",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1946",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1946,
+            "author": "chengfang",
+            "engaged_at": "2026-11-19T14:30:35Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.7 to 3.5.8",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1947",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1947,
+            "author": "chengfang",
+            "engaged_at": "2026-11-19T14:30:20Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.4.13 to 3.4.14",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1948",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1948,
+            "author": "chengfang",
+            "engaged_at": "2026-11-19T14:30:05Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.3.19 to v3.3.20-0.20261116162109-d6de2f779004",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1949",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1949,
+            "author": "chengfang",
+            "engaged_at": "2026-11-19T14:29:48Z"
+          },
+          {
+            "title": "fix: do not revert concurrent Application spec changes with argocd write-back",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1927",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1927,
+            "author": "chengfang",
+            "engaged_at": "2026-11-13T16:03:46Z"
+          },
+          {
+            "title": "task: Backport dashboard overview changes to release-4.18 branch",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/322",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 322,
+            "author": "keithchong",
+            "engaged_at": "2026-11-12T19:22:29Z"
+          },
+          {
+            "title": "chore(deps): bump argo-cd from v3.5.7 to v3.6.1",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1918",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1918,
+            "author": "chengfang",
+            "engaged_at": "2026-11-11T14:33:38Z"
+          },
+          {
+            "title": "feat: support Image Updater webhook configuration in the ArgoCD CR",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1485",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1485,
+            "author": "chengfang",
+            "engaged_at": "2026-11-10T15:06:12Z"
+          },
+          {
+            "title": "feat: Add Needs Attention, Recent Operations, Infrastructure cards to Dashboard (#11627)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/313",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 313,
+            "author": "keithchong",
+            "engaged_at": "2026-11-09T18:06:33Z"
+          },
+          {
+            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1917",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1917,
+            "author": "chengfang",
+            "engaged_at": "2026-11-04T17:56:03Z"
+          },
+          {
+            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1916",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1916,
+            "author": "chengfang",
+            "engaged_at": "2026-11-04T17:55:39Z"
+          },
+          {
+            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1915",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1915,
+            "author": "chengfang",
+            "engaged_at": "2026-11-04T17:55:20Z"
+          },
+          {
+            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1914",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1914,
+            "author": "chengfang",
+            "engaged_at": "2026-11-04T17:54:54Z"
+          },
+          {
+            "title": "fix: bump klauspost/compress to v1.20.2 for CVE-2026-116591",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1913",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1913,
+            "author": "chengfang",
+            "engaged_at": "2026-11-04T17:51:49Z"
+          },
+          {
+            "title": "fix: restore SSH repository fetch through a SOCKS5 proxy (applying the same fix from argo-cd release-3.6 branch)",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1906",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1906,
+            "author": "chengfang",
+            "engaged_at": "2026-11-03T16:34:42Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.6 to 3.5.7 (#1907)",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1908",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1908,
+            "author": "chengfang",
+            "engaged_at": "2026-11-03T16:31:45Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.6 to 3.5.7",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1907",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1907,
+            "author": "chengfang",
+            "engaged_at": "2026-11-03T10:09:40Z"
+          },
+          {
+            "title": "fix: grant serviceaccounts/token create for Dex TokenRequest",
+            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2412",
+            "repo": "argoproj-labs/argocd-operator",
+            "number": 2412,
+            "author": "Pratik-Redhat-Tech",
+            "engaged_at": "2026-10-26T16:00:42Z"
+          },
+          {
+            "title": "fix(helmvalues): stop rewriting Helm image parameters the updater did not resolve (#1876)",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1885",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1885,
+            "author": "chengfang",
+            "engaged_at": "2026-10-23T08:55:15Z"
+          },
+          {
+            "title": "chore(deps): bump registry-scanner from 1.3.0 to 1.4.0",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1882",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1882,
+            "author": "chengfang",
+            "engaged_at": "2026-10-22T08:26:09Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.5 to 3.5.6",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1881",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1881,
+            "author": "chengfang",
+            "engaged_at": "2026-10-21T19:21:06Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.5 to 3.5.6",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1880",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1880,
+            "author": "chengfang",
+            "engaged_at": "2026-10-21T19:20:41Z"
+          },
+          {
+            "title": "fix(helmvalues): stop rewriting Helm image parameters the updater did not resolve",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1876",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1876,
+            "author": "chengfang",
+            "engaged_at": "2026-10-15T17:01:01Z"
+          },
+          {
+            "title": "feat: Add tests for redhat-developer/gitops-must-gather#51",
+            "url": "https://github.com/redhat-developer/gitops-operator/pull/1375",
+            "repo": "redhat-developer/gitops-operator",
+            "number": 1375,
+            "author": "olivergondza",
+            "engaged_at": "2026-10-14T12:33:46Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.4 to 3.5.5",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1875",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1875,
+            "author": "chengfang",
+            "engaged_at": "2026-10-13T18:59:12Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.4 to 3.5.5",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1874",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1874,
+            "author": "chengfang",
+            "engaged_at": "2026-10-13T18:58:47Z"
+          },
+          {
+            "title": "chore(deps): configure dependabot to upgrade across all go modules at once",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1866",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1866,
+            "author": "chengfang",
+            "engaged_at": "2026-10-12T18:25:25Z"
+          },
+          {
+            "title": "fix(ImageUpdater): GITOPS-11648 zombie Git processes when the operator starts /manager as PID 1",
+            "url": "https://github.com/argoproj-labs/argocd-operator/pull/2408",
+            "repo": "argoproj-labs/argocd-operator",
+            "number": 2408,
+            "author": "chengfang",
+            "engaged_at": "2026-10-09T19:49:51Z"
+          },
+          {
+            "title": "chore(deps): Update argocd-image-updater to version 1.3.1 in test/ginkgo",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1864",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1864,
+            "author": "chengfang",
+            "engaged_at": "2026-10-09T15:10:28Z"
+          },
+          {
+            "title": "fix(argocd): persist Helm/Kustomize/Plugin merges for SourceHydrator apps (#1810)",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1860",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1860,
+            "author": "chengfang",
+            "engaged_at": "2026-10-08T09:10:12Z"
+          },
+          {
+            "title": "fix(webhook): relax TLS validation to match crypto/tls semantics (#1851)",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1861",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1861,
+            "author": "chengfang",
+            "engaged_at": "2026-10-08T09:09:32Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.3 to 3.5.4",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1858",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1858,
+            "author": "chengfang",
+            "engaged_at": "2026-10-07T08:05:17Z"
+          },
+          {
+            "title": "chore(deps): bump argocd from 3.5.3 to 3.5.4",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1857",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1857,
+            "author": "chengfang",
+            "engaged_at": "2026-10-07T08:05:01Z"
+          },
+          {
+            "title": "fix(webhook): relax TLS validation to match crypto/tls semantics",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1851",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1851,
+            "author": "chengfang",
+            "engaged_at": "2026-10-06T15:54:34Z"
+          },
+          {
+            "title": "test(e2e): capture RBAC state on failure and let 1-012 retry",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1852",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1852,
+            "author": "chengfang",
+            "engaged_at": "2026-10-06T15:26:37Z"
+          },
+          {
+            "title": "test(e2e): wait for image updater RBAC before creating ImageUpdater CRs",
+            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1849",
+            "repo": "argoproj-labs/argocd-image-updater",
+            "number": 1849,
+            "author": "chengfang",
+            "engaged_at": "2026-10-05T16:25:20Z"
+          },
+          {
+            "title": "fix: cherry-pick: 1.20: return null from rollout decorator so Topology URL links render (#11176)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/303",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 303,
+            "author": "keithchong",
+            "engaged_at": "2026-10-05T15:51:18Z"
+          },
+          {
+            "title": "fix: cherry-pick: 1.21: return null from rollout decorator so Topology URL links render (#11176)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/302",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 302,
+            "author": "keithchong",
+            "engaged_at": "2026-10-05T15:51:04Z"
+          },
+          {
+            "title": "fix: cherry-pick: 1.20: Enable Delete ApplicationSet (and apps) for namespace-scoped users(#10780)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/293",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 293,
+            "author": "keithchong",
+            "engaged_at": "2026-10-05T15:49:49Z"
+          },
+          {
+            "title": "fix: cherry-pick: 1.21: Enable Delete ApplicationSet (and apps) for namespace-scoped users(#10780)",
+            "url": "https://github.com/redhat-developer/gitops-console-plugin/pull/292",
+            "repo": "redhat-developer/gitops-console-plugin",
+            "number": 292,
+            "author": "keithchong",
+            "engaged_at": "2026-10-05T15:49:26Z"
           }
         ]
       },
