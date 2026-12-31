@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:05:50.133076448Z",
+  "generated_at": "2026-12-31T20:06:27.525131317Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7800,7 +7800,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-02T19:04:02Z",
+    "since": "2026-10-02T20:04:49Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -13598,7 +13598,7 @@
       },
       {
         "login": "ranakan19",
-        "reviews": 45,
+        "reviews": 44,
         "prs": [
           {
             "title": "feat(sandbox): Support scaling down components to zero when Idler adds annotation (#1607)",
@@ -13951,14 +13951,6 @@
             "number": 1338,
             "author": "olivergondza",
             "engaged_at": "2026-10-05T15:58:51Z"
-          },
-          {
-            "title": "chore: Add security reporting guidelines",
-            "url": "https://github.com/redhat-developer/gitops-operator/pull/1326",
-            "repo": "redhat-developer/gitops-operator",
-            "number": 1326,
-            "author": "olivergondza",
-            "engaged_at": "2026-10-02T19:52:08Z"
           }
         ]
       },
