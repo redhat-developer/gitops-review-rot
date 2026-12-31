@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:07:04.716803929Z",
+  "generated_at": "2026-12-31T19:05:50.133076448Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7800,7 +7800,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-02T18:05:23Z",
+    "since": "2026-10-02T19:04:02Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -10456,7 +10456,7 @@
       },
       {
         "login": "jannfis",
-        "reviews": 90,
+        "reviews": 89,
         "prs": [
           {
             "title": "feat(oci): verify Helm chart provenance for oci:// sources (#3833)",
@@ -11169,14 +11169,6 @@
             "number": 1131,
             "author": "dependabot",
             "engaged_at": "2026-10-06T12:21:16Z"
-          },
-          {
-            "title": "fix: avoid orphaned resources when deletions race",
-            "url": "https://github.com/argoproj-labs/argocd-agent/pull/1127",
-            "repo": "argoproj-labs/argocd-agent",
-            "number": 1127,
-            "author": "chetan-rns",
-            "engaged_at": "2026-10-02T19:03:36Z"
           }
         ]
       },
