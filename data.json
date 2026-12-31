@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:05:47.89610696Z",
+  "generated_at": "2026-12-31T00:09:07.722917857Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -2893,7 +2893,7 @@
       "updated_at": "2026-12-30T20:28:10Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -2919,7 +2919,7 @@
       "updated_at": "2026-12-30T20:41:29Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -2971,7 +2971,7 @@
       "updated_at": "2026-12-30T20:54:14Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -2997,7 +2997,7 @@
       "updated_at": "2026-12-30T21:00:50Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "PENDING",
+      "ci_status": "SUCCESS",
       "size": null,
       "reviews": {
         "count": 0,
@@ -4927,7 +4927,7 @@
       "updated_at": "2026-06-03T19:04:10Z",
       "is_draft": false,
       "is_automated": false,
-      "ci_status": "FAILURE",
+      "ci_status": null,
       "size": null,
       "reviews": {
         "count": 1,
@@ -7800,7 +7800,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-01T23:04:01Z",
+    "since": "2026-10-02T00:07:20Z",
     "reviewers": [
       {
         "login": "jgwest",
