@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:05:31.727808076Z",
+  "generated_at": "2026-12-31T15:05:57.973038581Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7213,7 +7213,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-02T14:03:53Z",
+    "since": "2026-10-02T15:04:08Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -10595,7 +10595,7 @@
       },
       {
         "login": "chengfang",
-        "reviews": 86,
+        "reviews": 85,
         "prs": [
           {
             "title": "fix: deduplicate PRs for applications sharing a kustomization target",
@@ -11276,14 +11276,6 @@
             "number": 1284,
             "author": "trdoyle81",
             "engaged_at": "2026-10-05T00:29:48Z"
-          },
-          {
-            "title": "fix(git-writeback): release PR target reservation when nothing was pushed",
-            "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1825",
-            "repo": "argoproj-labs/argocd-image-updater",
-            "number": 1825,
-            "author": "pujitha24",
-            "engaged_at": "2026-10-02T14:36:09Z"
           }
         ]
       },
