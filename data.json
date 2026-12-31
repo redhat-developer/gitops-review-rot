@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:07:00.305802862Z",
+  "generated_at": "2026-12-31T17:06:20.238569327Z",
   "ui_settings": {
     "title": "OpenShift GitOps Review Rot",
     "logo": "images/GITOPS-logo.png",
@@ -7174,8 +7174,8 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/48382717?u=7f23f157a00c6b2c92340d1cb8b3f6881f18fb3b\u0026v=4"
       },
       "created_at": "2026-12-26T14:48:23Z",
-      "updated_at": "2026-12-27T00:51:52Z",
-      "is_draft": true,
+      "updated_at": "2026-12-31T16:45:19Z",
+      "is_draft": false,
       "is_automated": false,
       "ci_status": "SUCCESS",
       "size": null,
@@ -7800,7 +7800,7 @@
   ],
   "leaderboard": {
     "window_days": 90,
-    "since": "2026-10-02T16:05:09Z",
+    "since": "2026-10-02T17:04:35Z",
     "reviewers": [
       {
         "login": "jgwest",
@@ -13972,7 +13972,7 @@
       },
       {
         "login": "keithchong",
-        "reviews": 41,
+        "reviews": 40,
         "prs": [
           {
             "title": "tests(E2E): Unify parallel unique tests",
@@ -14293,14 +14293,6 @@
             "number": 301,
             "author": "trdoyle81",
             "engaged_at": "2026-10-05T19:04:28Z"
-          },
-          {
-            "title": "fix(ui): reduce Applications virtual-scroll flicker on scroll (cherry-pick #29935 for 3.6)",
-            "url": "https://github.com/argoproj/argo-cd/pull/29972",
-            "repo": "argoproj/argo-cd",
-            "number": 29972,
-            "author": "argo-cd-cherry-pick-bot",
-            "engaged_at": "2026-10-02T16:32:57Z"
           }
         ]
       },
